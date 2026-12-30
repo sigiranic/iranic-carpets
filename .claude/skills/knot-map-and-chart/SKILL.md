@@ -1,0 +1,55 @@
+---
+name: knot-map-and-chart
+description: Turn a restored carpet design into a knot map, colour palette and printable weaving chart, and check it with hashes. Use for one-pixel-per-knot maps, weaving charts, cartoons, wool counts, or verifying that a map has not changed.
+---
+
+# Knot map and weaving chart
+
+The knot map is the master file. The restored picture and the chart are always made from it, so they cannot disagree.
+
+## The map
+
+- `map/knot-map.png`: one pixel is one knot, no smoothing, only colours listed in `carpet.json`.
+- Top row of the image is the top of the carpet. Chart rows count from the **bottom**, where weaving starts.
+- An odd width gives a single centre column, which makes mirroring simple.
+- Never resize it or save it as JPEG. Either one adds colours that are not wool.
+
+### Choosing the grid
+
+The thinnest line in the photo should be one knot wide. Count the knots per 10 cm on the back of the real carpet if you can. Without that, the grid is a **design grid**, and `carpet.json` must say so.
+
+## From picture to knots (`carpetkit/knots.py`)
+
+1. `classify()` gives each pixel the nearest wool. Thin dark lines are found separately, because blurring pulls them towards their neighbours.
+2. `vote()` gives each knot the colour that fills most of it. Outlines get 15% extra so one-knot lines survive.
+3. `clean()` removes stray patches under 3 knots, and `absorb()` merges flecks of a related shade. Look before cleaning: a red dot in a petal may be real and only 4 knots big.
+4. Fold along the true mirror lines and assemble field, borders and corners.
+
+Zoom in at 5 pixels per knot. Look for faces or other accidental shapes on mirror lines, broken vines, brown halos on navy, and motifs cut where two pieces meet.
+
+## Palette
+
+Each colour has a one-letter code, a name and a hex value. Use 8 to 12. Two shades that a weaver cannot tell apart in the basket should be one. The order in `carpet.json` is the colour's number in the map hash, so do not reorder it.
+
+## Chart
+
+```bash
+python3 tools/make_chart.py carpets/ID
+```
+
+It prints 58 x 86 knots per A4 page with a letter in every square, a thick line every 10 knots, a colour key and a page map. If the map is an exact left-right mirror, only the left half is printed. Finished size in cm is knots / knots per 10 cm x 10. Wool weights are rough, so tell weavers to make a sample first.
+
+## Hashes
+
+`python3 tools/verify.py` recomputes these and compares them with `carpet.json`:
+
+| Value | What it proves |
+|---|---|
+| `files_sha256` | The file is byte for byte the one we recorded. Protects the original |
+| `map_sha256` | The design is the same, knot for knot. Uses size and palette numbers, so changing a wool's hex value or re-saving the PNG does not alter it |
+| `original_dhash` | Similar pictures get similar values. Finds duplicates, proves nothing |
+| `knots_per_colour`, `mirror_*` | Quick sense checks |
+
+After a wanted change, run `verify.py --update carpets/ID` and say in the commit what changed. If `map_sha256` changes when you did not mean to touch the design, stop and find out why. Never update a hash just to make the check pass. A changed hash for `original/` is always an error.
+
+Hashes were added when this archive was set up. They check the restoration and take no part in making it.
