@@ -20,8 +20,10 @@ e = lambda s: html.escape(str(s), quote=True)
 
 FILES = [('original', 'Original photo'), ('restored', 'Restored design'), ('map', 'Knot map, one pixel per knot'), ('chart', 'Weaving chart for A4')]
 STEPS = {
+    'field-left-half': 'The left half of the field, cut from the photo and straightened.',
+    'field-right-half-turned': 'The right half, turned over and laid on the left one.',
     'field-repeats': 'Every copy of the field pattern, cut from the photo, straightened and turned the same way. Some are worn, others are clear.',
-    'field-merged': 'All copies laid over each other. Where one is worn, the clear ones win.',
+    'field-merged': 'The copies laid over each other. Where one is worn, a clearer one fills in.',
     'border-horizontal-repeats': 'The same for the flowers of the top and bottom border.',
     'border-horizontal-merged': 'One clean border flower.',
     'corner-repeats': 'The four corners.',
@@ -158,7 +160,7 @@ def main():
         shutil.copyfile(ROOT / 'site' / f, out / f)
     cards = ''.join(carpet_page(p.parent, out) for p in sorted((ROOT / 'carpets').glob('*/carpet.json')))
     body = f'''<h1>Carpets of Iran and its neighbours, restored knot by knot</h1>
-<p>The first carpet is restored: compare it with the old photo and download the pattern to weave it yourself. The others are waiting for their turn.</p>
+<p>Some carpets are restored: compare them with the old photo and download the pattern to weave them yourself. The others are waiting for their turn.</p>
 <section><div class="gallery">{cards}</div></section>
 <section><h2>More carpets to add</h2><p>Carpets we have found but not added yet. Origins are the museums' own wording.</p>
 <div class="scroll"><table><tr><th>Carpet</th><th>Origin and date</th><th>Image rights</th><th>Museum page</th></tr>{candidates()}</table></div></section>'''
