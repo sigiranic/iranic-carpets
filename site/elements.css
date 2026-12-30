@@ -1,0 +1,49 @@
+@font-face { font-family: 'Reem Kufi'; font-weight: 700; font-display: swap; src: url(reem-kufi-700.woff2) format('woff2'); }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+body { margin: 0; font: 400 1.0625rem/1.55 'Segoe UI', system-ui, sans-serif; background: #1a1412; color: #fff3da; color-scheme: dark; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+h1, h2, h3 { font-family: 'Reem Kufi', 'Segoe UI', sans-serif; font-weight: 700; line-height: 1.05; margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 58ch; }
+img { display: block; image-rendering: pixelated; max-width: 100%; }
+.nav { background: #1a1412; color: #fff3da; display: flex; gap: 4px; overflow-x: auto; padding: 8px max(3vw, 12px); position: sticky; top: 0; z-index: 5; }
+.nav a { flex: none; display: flex; align-items: center; min-height: 44px; padding: 0 13px; text-decoration: none; border-radius: 4px; }
+.nav a:hover { background: #ffffff20; }
+.nav a[aria-current] { background: #fff3da; color: #1a1412; }
+.ground { background: var(--g); color: var(--i); padding: clamp(28px, 5vw, 72px) max(5vw, 16px); }
+.ground > * { max-width: 1240px; margin-inline: auto; }
+.head h1 { font-size: clamp(2.6rem, 8vw, 6rem); margin-bottom: 14px; }
+.head p { font-size: 1.2rem; margin: 0; }
+.motif { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 20px clamp(24px, 5vw, 72px); align-items: center; margin-top: clamp(36px, 6vw, 80px) !important; }
+.motif h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+.motif .fa { font-style: italic; margin: 4px 0 0; }
+.motif p { margin-top: 10px; }
+.src { font-size: .95rem; }
+.crops { display: flex; flex-wrap: wrap; gap: clamp(12px, 2vw, 26px); align-items: center; }
+.crops a { display: block; box-shadow: 0 10px 26px #0006; transition: transform .25s; }
+.crops a:hover { transform: scale(1.04); }
+.wanted { margin-top: clamp(40px, 7vw, 90px) !important; }
+.wanted > h2 { font-size: 1.5rem; margin-bottom: 14px; }
+.wanted ul { list-style: none; margin: 0; padding: 0; }
+.wanted li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 6px 32px; align-items: baseline; padding: 16px 0; border-top: 2px solid color-mix(in srgb, var(--i) 45%, transparent); }
+.wanted h3 { font-size: clamp(1.6rem, 4vw, 3rem); }
+.mosaic { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.mosaic a { grid-column: span 2; min-height: clamp(230px, 32vw, 430px); position: relative; overflow: hidden; background: var(--g); color: var(--i); text-decoration: none; display: flex; align-items: end; padding: clamp(14px, 2vw, 26px); }
+.mosaic a.wide { grid-column: span 6; min-height: clamp(150px, 18vw, 240px); }
+.mosaic a > img { position: absolute; width: 100%; height: 100%; inset: 0; object-fit: cover; transition: transform .5s; }
+.mosaic a:hover > img { transform: scale(1.06); }
+.mosaic span { position: relative; background: var(--g); padding: 8px 14px; font: 700 clamp(1.3rem, 2.8vw, 2.3rem)/1.1 'Reem Kufi', 'Segoe UI', sans-serif; }
+.mosaic small { display: block; font: 400 1rem/1.4 'Segoe UI', system-ui, sans-serif; margin-top: 4px; }
+.mosaic .bands { position: absolute; inset: 0; display: flex; }
+.mosaic .bands i { flex: var(--n); }
+.colour { background: var(--g); color: var(--i); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 20px clamp(24px, 6vw, 90px); align-items: center; padding: clamp(24px, 4vw, 54px) max(5vw, 16px); }
+.colour h2 { font-size: clamp(2rem, 5vw, 3.8rem); }
+.colour p { margin-top: 10px; }
+.colour img { width: 100%; }
+@media (max-width: 720px) {
+  .motif, .colour, .wanted li { grid-template-columns: minmax(0, 1fr); }
+  .mosaic a { grid-column: span 3; }
+  .mosaic a:nth-of-type(1), .mosaic a.wide { grid-column: span 6; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

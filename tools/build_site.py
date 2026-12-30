@@ -13,6 +13,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from carpetkit import io
+from tools import build_elements
 
 REPO = 'https://github.com/sigiranic/iranic-carpets'
 e = lambda s: html.escape(str(s), quote=True)
@@ -40,7 +41,7 @@ def page(title, body, up='', script=False):
 </head>
 <body>
 <header class="top"><div class="wrap"><b><a href="{up or './'}">Iranic carpets</a></b>
-<nav><a href="{REPO}">GitHub</a><a href="https://sigiranic.github.io">SIG Iranic</a></nav></div></header>
+<nav><a href="{up}elements/">Elements</a><a href="{REPO}">GitHub</a><a href="https://sigiranic.github.io">SIG Iranic</a></nav></div></header>
 <main class="wrap">
 {body}
 </main>
@@ -155,6 +156,7 @@ def main():
 <section><h2>Carpets to restore next</h2><p>Museum carpets we have found but not added yet. Origins are the museums' own wording.</p>
 <div class="scroll"><table><tr><th>Carpet</th><th>Origin and date</th><th>Image rights</th><th>Museum page</th></tr>{candidates()}</table></div></section>'''
     (out / 'index.html').write_text(page('Iranic carpets', body), encoding='utf-8')
+    build_elements.build(out)
     print('built', out)
 
 

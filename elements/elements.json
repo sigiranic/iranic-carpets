@@ -1,0 +1,109 @@
+{
+  "sources": {
+    "iranica-designs": ["Encyclopaedia Iranica, Carpets iv: designs, motifs and patterns", "https://www.iranicaonline.org/articles/carpets-iv/"],
+    "iranica-dyes": ["Encyclopaedia Iranica, Carpets xiv", "https://www.iranicaonline.org/articles/carpets-xiv"],
+    "met-dyes": ["Dye study by The Met, Heritage Science 2015", "https://link.springer.com/content/pdf/10.1186%2Fs40494-015-0037-2.pdf"],
+    "guimaraes": ["Study of the Guimarães carpets", "https://core.ac.uk/download/157622643.pdf"],
+    "ardabil": ["Carpet from the Ardabil shrine, The Met 445995", "https://www.metmuseum.org/art/collection/search/445995"],
+    "emperor": ["The Emperor's Carpet, The Met 43.121.1", "https://metmuseum.org/toah/works-of-art/43.121.1"],
+    "lahore": ["Carpet with Palm Trees, Ibexes, and Birds, The Met 446999", "https://www.metmuseum.org/art/collection/search/446999"],
+    "chelsea": ["The Chelsea Carpet, V&A O85144", "https://collections.vam.ac.uk/item/O85144"],
+    "va-animals": ["Safavid animal carpet, V&A O98838", "https://collections.vam.ac.uk/item/O98838"],
+    "wagner": ["Dawn, on the Wagner Garden Carpet", "https://www.dawn.com/news/1423060"]
+  },
+  "pages": [
+    {
+      "id": "flowers", "title": "Flowers", "ground": "#a32b22", "ink": "#fff3da",
+      "intro": "Flowers in a carpet are drawn as if cut open or seen from above, then turned into pattern.",
+      "items": [
+        {"name": "Palmette", "fa": "gol-e eslīmī", "text": "A stylised, fan-shaped flower, a little like a lotus cut down the middle.", "source": "iranica-designs",
+         "crops": [["0001", 228, 446, 274, 500], ["0001", 223, 348, 267, 398], ["0001", 168, 394, 227, 439]]},
+        {"name": "Rosette", "text": "A fully open flower seen from above.", "source": "iranica-designs",
+         "crops": [["0001", 230, 404, 264, 436], ["0001", 129, 30, 157, 58], ["0001", 36, 36, 115, 115]]},
+        {"name": "Great rosette", "text": "In carpet 0001, two kinds take turns down the centre: one with a ring of small gold flowers, one with ivory petals like a star. The name is ours.",
+         "crops": [["0001", 296, 286, 397, 377], ["0001", 296, 466, 397, 557]]},
+        {"name": "Four-lobed flower", "text": "Four blue lobes around an ivory rosette, each lobe with a flower of its own. It fills the navy border of carpet 0001. The name is ours.",
+         "crops": [["0001", 130, 29, 265, 120]]}
+      ]
+    },
+    {
+      "id": "leaves", "title": "Leaves and vines", "ground": "#34574f", "ink": "#f7efd9",
+      "intro": "The vine is what holds a floral carpet together. Follow it and you find the hidden grid.",
+      "items": [
+        {"name": "Vine lattice", "text": "Ivory stems loop around each small rosette and link flower to flower.", "crops": [["0001", 213, 383, 285, 455]]},
+        {"name": "Wavy branch", "fa": "šāḵa-ye mawwāj", "text": "A stem of short S-curves, usually found in borders. It is also called tāk, the vine.", "source": "iranica-designs", "crops": [["0001", 22, 0, 124, 22]]},
+        {"name": "Leaves", "text": "Ivory leaves with a forked edge, and leaves split into blue and gold.", "crops": [["0001", 216, 337, 236, 357], ["0001", 162, 362, 182, 382], ["0001", 314, 389, 334, 409]]},
+        {"name": "Buds", "text": "Red and gold buds fill the gaps in the navy border.", "crops": [["0001", 157, 32, 173, 50], ["0001", 104, 102, 122, 120]]}
+      ],
+      "wanted": [
+        {"name": "Bota", "where": "A leaf with a curved tip, known in the West as the paisley.", "source": "iranica-designs"},
+        {"name": "Sickle leaf", "where": "Long and toothed. In the herātī pattern it is called māhī, the fish.", "source": "iranica-designs"},
+        {"name": "Arabesque, šāḵa-ye eslīmī", "where": "A scroll whose leaves split in two.", "source": "iranica-designs"}
+      ]
+    },
+    {
+      "id": "animals", "title": "Animals", "ground": "#d6a24c", "ink": "#24170a",
+      "intro": "Safavid weavers put real and imaginary animals among the flowers. None of our restored carpets has one yet.",
+      "items": [],
+      "wanted": [
+        {"name": "Lion", "where": "In pairs, attacking stags.", "source": "ardabil"},
+        {"name": "Tiger, hare, bear, fox and wolf", "where": "Running across a field of vines and blossoms.", "source": "ardabil"},
+        {"name": "Spotted stag", "where": "Alone and in combat.", "source": "emperor"},
+        {"name": "Pheasant-like bird", "where": "Among the flowers of a spring garden.", "source": "emperor"},
+        {"name": "Dragon and qilin", "where": "Imaginary beasts, shown beside real ones.", "source": "emperor"},
+        {"name": "Leopard and goat", "where": "Hunter and hunted.", "source": "chelsea"},
+        {"name": "Ibex", "where": "On a carpet probably from Lahore. The museum traces the animal to Safavid Persian art.", "source": "lahore"},
+        {"name": "Fish and butterfly", "where": "In the water and beds of a woven garden.", "source": "wagner"}
+      ]
+    },
+    {
+      "id": "trees", "title": "Trees", "ground": "#1f2745", "ink": "#f7efd9",
+      "intro": "Trees turn a carpet into a garden with an up and a down. We are looking for the first one to restore.",
+      "items": [],
+      "wanted": [
+        {"name": "Cypress", "where": "Lines the plots of a 17th-century garden carpet from Kirman.", "source": "wagner"},
+        {"name": "Cypress with flowering plants", "where": "On a silk carpet from Qom dated 1662.", "source": "iranica-designs"},
+        {"name": "Blossoming tree", "where": "White flowers on a red field full of animals.", "source": "chelsea"},
+        {"name": "Palm", "where": "On a carpet probably from Lahore.", "source": "lahore"}
+      ]
+    },
+    {
+      "id": "fruits", "title": "Fruits", "ground": "#8c3f17", "ink": "#fff3da",
+      "intro": "Fruit can be in the picture and in the wool: pomegranate rind is also a yellow dye.",
+      "items": [],
+      "wanted": [
+        {"name": "Pomegranate on the tree", "where": "Ripe fruit among birds and hunting animals.", "source": "chelsea"},
+        {"name": "Pomegranate in the dye pot", "where": "The rind, pūst-e anār, gives yellow.", "source": "iranica-dyes"},
+        {"name": "Walnut in the dye pot", "where": "The shell, pūst-e gerdū, gives yellow too.", "source": "iranica-dyes"},
+        {"name": "Grape leaves in the dye pot", "where": "The leaves, barg-e mow, are another yellow.", "source": "iranica-dyes"}
+      ]
+    },
+    {
+      "id": "patterns", "title": "Lines and borders", "ground": "#4a1712", "ink": "#fff3da",
+      "intro": "Small patterns that frame everything else. In carpet 0001 we redrew these lines by rule, so they are a reconstruction.",
+      "items": [
+        {"name": "Dotted line", "text": "Gold and brown blocks between two red lines, around the outside of the main border.", "crops": [["0001", 60, 21, 130, 29]]},
+        {"name": "Rope line", "text": "Ivory and brown slanting stripes, like twisted cord, around the red field.", "crops": [["0001", 200, 145, 270, 151]]},
+        {"name": "Corner", "text": "How the borders meet decides how careful a carpet looks. Here a sun-like flower closes the turn.", "crops": [["0001", 0, 0, 124, 124]]}
+      ],
+      "wanted": [
+        {"name": "Medallion, toranj", "where": "One large ornament in the middle of the field, with lobed or stepped edges.", "source": "iranica-designs"},
+        {"name": "Cloud band", "where": "A ribbon-like motif that came from Chinese art.", "source": "iranica-designs"},
+        {"name": "Madāḵel, doorways", "where": "A border of trefoils that interlock, one colour with the next.", "source": "iranica-designs"},
+        {"name": "Herātī", "where": "A rosette in a diamond, with palmettes and four curved leaves.", "source": "iranica-designs"}
+      ]
+    }
+  ],
+  "colours": {
+    "title": "Colours", "carpet": "0001",
+    "intro": "Every colour in carpet 0001, shown alone. The carpet's own wool has not been tested, so the dyes below are what Persian weavers are known to have used, not what is in this carpet.",
+    "notes": {
+      "R": [["Madder root, rūnās (Rubia tinctorum).", "iranica-dyes"], ["Lac, a red from insects, is also found in many Persian carpets.", "met-dyes"]],
+      "N": [["Indigo, nīl (Indigofera tinctoria), which usually had to be bought or traded for.", "iranica-dyes"]],
+      "B": [["Indigo, nīl, as for navy.", "iranica-dyes"]],
+      "G": [["Yellow and indigo together, found in the greens of the carpets studied in Guimarães.", "guimaraes"]],
+      "Y": [["Weld, esparak. Also turmeric, grape leaves, pomegranate rind and walnut shell.", "iranica-dyes"]],
+      "O": [["Yellow with a madder red, found in the oranges of the carpets studied in Guimarães.", "guimaraes"]]
+    }
+  }
+}

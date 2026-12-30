@@ -42,6 +42,10 @@ python3 tools/new_carpet.py photo.jpg --name "Blue medallion" --holder "Museum" 
 
 This copies the photo, starts the record and warns if the archive already has a similar picture. The `Fetch from The Met` action does the same for a Met object number.
 
+## Elements
+
+`elements/elements.json` lists what the carpets are made of: flowers, leaves and vines, animals, trees, fruits, lines and colours. Each entry is a name, a short text, a source and one or more crops, written as `[carpet, left, top, right, bottom]` in knots on that carpet's map. The website turns each group into its own page. If no restored carpet shows an element yet, it goes under `wanted` with a link to a museum carpet that does. Meanings need a source.
+
 ## Skills
 
 `.claude/skills/` holds the method, for people and for Claude Code:
