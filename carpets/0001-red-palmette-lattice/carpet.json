@@ -1,0 +1,125 @@
+{
+  "id": "0001",
+  "name": "Red palmette lattice",
+  "status": "charted",
+  "original": {
+    "file": "original/photo.png",
+    "source_url": null,
+    "holder": null,
+    "rights": "unknown",
+    "condition": "Worn to the foundation in patches: top of the field, right border, lower right."
+  },
+  "attribution": {
+    "origin": null,
+    "date": null,
+    "confidence": "unconfirmed",
+    "design_family": "Red ground with palmettes on a mirrored vine lattice, navy main border",
+    "reasons": [
+      "Based on one photo of the front only. Knot type, foundation and back have not been seen."
+    ],
+    "compare_with": [
+      "https://www.metmuseum.org/art/collection/search/461452",
+      "https://www.metmuseum.org/art/collection/search/446998",
+      "https://collections.mfa.org/objects/49162/persian-carpet"
+    ]
+  },
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A32B22"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1F2745"
+    },
+    {
+      "code": "B",
+      "name": "Mid blue",
+      "hex": "#4C7391"
+    },
+    {
+      "code": "G",
+      "name": "Blue-green",
+      "hex": "#34574F"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#D6A24C"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E3D2AE"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#2F2823"
+    },
+    {
+      "code": "O",
+      "name": "Rust orange",
+      "hex": "#C2602C"
+    },
+    {
+      "code": "P",
+      "name": "Peach cream",
+      "hex": "#EDC5A0"
+    },
+    {
+      "code": "D",
+      "name": "Dusty rose",
+      "hex": "#B97378"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "design grid chosen from the photo, not a count of the original knots",
+    "redrawn_by_rule": [
+      "narrow green borders",
+      "striped edging lines",
+      "corner rosette centre and one bud",
+      "small flowers in side motif B (copied from side motif A)"
+    ]
+  },
+  "computed": {
+    "files_sha256": {
+      "chart/weaving-chart.pdf": "870777ad37bdcb321d1cd54d9e986d39643e20a311cd5abd21f25a919928cb6e",
+      "map/knot-map.png": "168d965df89e23188ba98124cb573e21bbaa9e6ea6091760ffa65c9f5557a389",
+      "matched/border-horizontal-merged.png": "5c03db55ae04bb074af097b797598589c918e17d28e2794ff29b4f0d700777c6",
+      "matched/border-horizontal-repeats.jpg": "70927739add25b6e868df33b0cc48208ea9868b48c754d6a21416b5fe5610728",
+      "matched/border-side-a-merged.png": "d8eeaa377e103f24d8087dd24f167ddcfc4c5f76254a85896b9d9281ea914e57",
+      "matched/border-side-a-repeats.jpg": "6d68d516c41419f7f7a8114ab7cb845d3755d0c8d89370c006525476c0700c62",
+      "matched/border-side-b-merged.png": "7367cad43e374bc6cbf582ce0b99859eb724c86d0e34fe29beb7fd186d4cc714",
+      "matched/border-side-b-repeats.jpg": "e28cf37a6b1ee808b3ee7df02cfe0c9559fc4330aaa17ae864f572da7ee6eb90",
+      "matched/corner-merged.png": "ca1a964c4245f49437787bae519f8c0f7b9c38b5c75edd8e29fc40abef88144e",
+      "matched/corner-repeats.jpg": "adb94518e0468db025ed4fedf6eee68616dfcbd2726dc22c1fa063c344192fcf",
+      "matched/field-merged.png": "7848309a7ee5778bb3b495967d1aec2a4c614a5211aa9d971c1a6846e8e30da5",
+      "matched/field-repeats.jpg": "c340aa196a026d35e889654c1e8455efaf85a5a9fb038bb904ef1e5b477395d2",
+      "original/photo.png": "c14327bc4fa84aee4fdc197956b9b1cae4ba370872f19668f25b739fbd2bd8b4",
+      "restored/restored.png": "0084a51abb381ef668d2b15d4aa195ae704c440dfdffbf79870aef7aa267c743"
+    },
+    "original_dhash": "e4e5adeeeee6ec64",
+    "map_sha256": "5a951f943e819aa9e567b1cb286cbacfe319407ad151af8609e9b60b3573e1c3",
+    "knots_wide": 693,
+    "rows": 1023,
+    "knots_total": 708939,
+    "knots_per_colour": {
+      "R": 201345,
+      "N": 151374,
+      "B": 51132,
+      "G": 87144,
+      "Y": 42320,
+      "I": 83288,
+      "K": 56828,
+      "O": 16696,
+      "P": 14328,
+      "D": 4484
+    },
+    "mirror_left_right": true,
+    "mirror_top_bottom": false
+  }
+}
