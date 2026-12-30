@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Build the website from the carpet folders: python tools/build_site.py --out _site"""
+import argparse
+import html
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from carpetkit import io
+
+REPO = 'https://github.com/sigiranic/iranic-carpets'
+e = lambda s: html.escape(str(s), quote=True)
+
+FILES = [('original', 'Original photo'), ('restored', 'Restored design'), ('map', 'Knot map, one pixel per knot'), ('chart', 'Weaving chart for A4')]
+STEPS = {
+    'field-repeats': 'Every copy of the field pattern, cut from the photo, straightened and turned the same way. Some are worn, others are clear.',
+    'field-merged': 'All copies laid over each other. Where one is worn, the clear ones win.',
+    'border-horizontal-repeats': 'The same for the flowers of the top and bottom border.',
+    'border-horizontal-merged': 'One clean border flower.',
+    'corner-repeats': 'The four corners.',
+    'corner-merged': 'The merged corner, before the last redrawing.',
+}
+CONFIDENCE = {'unknown': 'Not studied yet', 'unconfirmed': 'Not confirmed', 'likely': 'Likely', 'documented': 'Stated by the holder'}
+
+
+def page(title, body, up='', script=False):
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<link rel="stylesheet" href="{up}style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><b><a href="{up or './'}">Iranic carpets</a></b>
+<nav><a href="{REPO}">GitHub</a><a href="https://sigiranic.github.io">SIG Iranic</a></nav></div></header>
+<main class="wrap">
+{body}
+</main>
+<footer><div class="wrap">Code under the MIT licence. Photos keep the rights stated on each carpet's page.</div></footer>
+{f'<script src="{up}carpet.js"></script>' if script else ''}
+</body>
+</html>
+'''
+
+
+def web(src, dst, box):
+    im = Image.open(src).convert('RGB')
+    im.thumbnail(box, Image.LANCZOS)
+    im.save(dst, quality=86, optimize=True)
+    return im.size
+
+
+def size(p):
+    b = p.stat().st_size
+    return f'{b / 1e6:.1f} MB' if b >= 1e6 else f'{max(1, round(b / 1e3))} KB'
+
+
+def carpet_page(folder, out):
+    rec = io.load(folder)
+    d = out / folder.name
+    (d / 'files').mkdir(parents=True)
+    comp, att, org = rec.get('computed', {}), rec['attribution'], rec['original']
+    photo = folder / org['file']
+    W, H = web(photo, d / 'before.jpg', (1200, 1800))
+    after = folder / 'restored' / 'restored.png'
+    downloads = []
+    for sub, label in FILES:
+        for p in sorted((folder / sub).glob('*')) if (folder / sub).is_dir() else []:
+            name = f"{folder.name}-{p.name}"
+            shutil.copyfile(p, d / 'files' / name)
+            downloads.append(f'<li><a href="files/{e(name)}" download>{label}<span>{p.suffix[1:].upper()}, {size(p)}</span></a></li>')
+    if after.exists():
+        Image.open(after).convert('RGB').resize((W, H), Image.LANCZOS).save(d / 'after.jpg', quality=86, optimize=True)
+        picture = f'''<div class="compare" style="aspect-ratio:{W}/{H}"><img src="before.jpg" alt="The carpet as photographed, with worn patches"><img class="new" src="after.jpg" alt="The restored design"><div class="bar"></div>
+<input type="range" min="0" max="100" value="50" aria-label="Slide between the photo and the restoration"></div><div class="ends"><span>Photo</span><span>Restored</span></div>'''
+    else:
+        picture = '<img src="before.jpg" alt="The carpet as photographed">'
+
+    facts = [('Origin', att.get('origin') or 'Not known'), ('Date', att.get('date') or 'Not known'),
+             ('Attribution', CONFIDENCE.get(att['confidence'], att['confidence'])),
+             ('Design', att.get('design_family')), ('Held by', org.get('holder') or 'Not known'),
+             ('Photo rights', 'Not known yet' if org['rights'] == 'unknown' else org['rights']), ('Condition', org.get('condition')),
+             ('Size in knots', f"{comp['knots_wide']:,} wide x {comp['rows']:,} rows" if rec.get('map') else None)]
+    rows = ''.join(f'<tr><th scope="row">{k}</th><td>{e(v)}</td></tr>' for k, v in facts if v)
+    if org.get('source_url'):
+        rows += f'<tr><th scope="row">Source</th><td><a href="{e(org["source_url"])}">Museum or source page</a></td></tr>'
+    body = f'''<h1>{e(rec['name'])}</h1>
+<div class="split"><div>{picture}</div>
+<div><h2>Downloads</h2><ul class="files">{''.join(downloads)}</ul>
+<p style="margin-top:14px"><a href="{REPO}/tree/main/carpets/{folder.name}">All files and scripts on GitHub</a></p>
+<h2 style="margin-top:36px">About this carpet</h2><table>{rows}</table></div></div>'''
+
+    if rec.get('map'):
+        names = {p['hex'].upper(): p['name'] for p in rec['palette']}
+        shutil.copyfile(folder / rec['map']['file'], d / 'map.png')
+        body += f'''<section><h2>Knot map</h2><p>Zoom in to see single knots. Row 1 is at the bottom, where weaving starts.</p>
+<div class="tools"><button type="button" data-in>Zoom in</button><button type="button" data-out>Zoom out</button><button type="button" data-fit>Whole carpet</button><output></output></div>
+<div class="map" data-src="map.png" data-colours="{e(json.dumps(names))}"><canvas role="img" aria-label="Knot map of the whole carpet"></canvas></div></section>'''
+        tot = comp['knots_total']
+        body += '<section><h2>Wool colours</h2><div class="scroll"><table><tr><th>Colour</th><th>Chart letter</th><th>Screen colour</th><th class="num">Knots</th><th class="num">Share</th></tr>' + ''.join(
+            f'<tr><td><span class="sw" style="background:{p["hex"]}"></span>{e(p["name"])}</td><td>{p["code"]}</td><td>{p["hex"]}</td><td class="num">{comp["knots_per_colour"][p["code"]]:,}</td><td class="num">{comp["knots_per_colour"][p["code"]] / tot * 100:.1f}%</td></tr>'
+            for p in rec['palette']) + '</table></div></section>'
+    figs = ''
+    for stem, text in STEPS.items():
+        for p in (folder / 'matched').glob(stem + '.*') if (folder / 'matched').is_dir() else []:
+            w, h = web(p, d / f'{stem}.jpg', (1500, 1100))
+            figs += f'<figure><img loading="lazy" width="{w}" height="{h}" src="{stem}.jpg" alt=""><figcaption>{text}</figcaption></figure>'
+    if figs:
+        body += f'<section class="steps"><h2>How it was restored</h2>{figs}</section>'
+    (d / 'index.html').write_text(page(f"{rec['name']} | Iranic carpets", body, '../', True), encoding='utf-8')
+
+    web(photo, d / 'thumb-before.jpg', (700, 1050))
+    imgs = '<img src="{0}/thumb-before.jpg" alt="">'
+    if after.exists():
+        web(after, d / 'thumb-after.jpg', (700, 1050))
+        imgs += '<img src="{0}/thumb-after.jpg" alt="">'
+    status = {'collected': 'Photo collected', 'restored': 'Restored', 'charted': 'Restored, with weaving chart'}[rec['status']]
+    return f'''<a href="{folder.name}/"><div class="pair{'' if after.exists() else ' one'}">{imgs.format(folder.name)}</div><h3>{e(rec['name'])}</h3><span class="soft">{status}</span></a>'''
+
+
+def candidates():
+    """Rows of the candidate table in docs/SOURCES.md, so there is one list to maintain."""
+    text = (ROOT / 'docs' / 'SOURCES.md').read_text(encoding='utf-8').split('## Candidates')[1]
+    rows = [[c.strip() for c in l.strip('|').split('|')] for l in text.splitlines() if l.startswith('| ')][1:]
+    out = ''
+    for name, origin, rights, link in rows:
+        label, url = re.fullmatch(r'\[(.+?)\]\((.+?)\)', link).groups()
+        out += f'<tr><td>{e(name)}</td><td>{e(origin)}</td><td>{e(rights)}</td><td><a href="{e(url)}">{e(label)}</a></td></tr>'
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--out', type=Path, default=ROOT / '_site')
+    out = ap.parse_args().out
+    if out.exists():
+        if not (out / 'carpet.js').exists() and any(out.iterdir()):
+            sys.exit(f'{out} exists and is not a built site')
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    for f in ('style.css', 'carpet.js'):
+        shutil.copyfile(ROOT / 'site' / f, out / f)
+    cards = ''.join(carpet_page(p.parent, out) for p in sorted((ROOT / 'carpets').glob('*/carpet.json')))
+    body = f'''<h1>Carpets of Iran and its neighbours, restored knot by knot</h1>
+<p>Open a carpet to compare the old photo with its restored design, and to download the pattern to weave it yourself.</p>
+<section><div class="gallery">{cards}</div></section>
+<section><h2>Carpets to restore next</h2><p>Museum carpets we have found but not added yet. Origins are the museums' own wording.</p>
+<div class="scroll"><table><tr><th>Carpet</th><th>Origin and date</th><th>Image rights</th><th>Museum page</th></tr>{candidates()}</table></div></section>'''
+    (out / 'index.html').write_text(page('Iranic carpets', body), encoding='utf-8')
+    print('built', out)
+
+
+if __name__ == '__main__':
+    main()
