@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Make the printable weaving chart and the restored picture from a knot map.
+
+  python tools/make_chart.py carpets/0001-red-palmette-lattice
+"""
+import argparse
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image
+from reportlab.lib.units import mm
+from reportlab.lib.utils import ImageReader
+from reportlab.pdfgen import canvas
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from carpetkit import io
+
+COLS, ROWS, CELL = 58, 86, 3.1  # knots per A4 page, square size in mm
+LUMA = np.array([.3, .59, .11])
+
+
+def restored(A, RGB, s=6):
+    """Picture of the finished carpet: soft pile and a slight colour change from row to row."""
+    H, W = A.shape
+    v = cv2.GaussianBlur(np.repeat(np.repeat(RGB[A].astype(np.float32), s, 0), s, 1), (0, 0), 1.9)
+    rng = np.random.default_rng(3)
+    t = (1 + rng.normal(0, .045, (H, W))) * (1 + cv2.GaussianBlur(rng.normal(0, .09, (H, 1)), (0, 0), 4))
+    t = cv2.resize(t.astype(np.float32), (W * s, H * s), interpolation=cv2.INTER_LINEAR)
+    g = (1 - .13 * (np.arange(H * s) % s == s - 1))[:, None] * (1 - .08 * (np.arange(W * s) % s == s - 1))[None]
+    v = np.clip(v * (t * g)[..., None], 0, 255).astype(np.uint8)
+    return cv2.resize(v, (W * 4, H * 4), interpolation=cv2.INTER_AREA)
+
+
+def chart(path, rec, A, picture):
+    pal = rec['palette']
+    RGB = io.rgb(pal)
+    code = [p['code'] for p in pal]
+    H, W = A.shape
+    half = bool((A == A[:, ::-1]).all())
+    CW = (W + 1) // 2 if half else W
+    NX, NY = -(-CW // COLS), -(-H // ROWS)
+    n = np.bincount(A.ravel(), minlength=len(pal))
+    c = canvas.Canvas(str(path), pagesize=(210 * mm, 297 * mm), invariant=1)
+    c.setTitle(f"Weaving chart {rec['id']}: {rec['name']}")
+
+    def T(x, y, s, sz=10, b=0, al='l', col=(.12, .12, .12)):
+        c.setFillColorRGB(*col)
+        c.setFont('Helvetica-Bold' if b else 'Helvetica', sz)
+        {'l': c.drawString, 'c': c.drawCentredString, 'r': c.drawRightString}[al](x * mm, y * mm, s)
+
+    name = lambda i, j: (chr(65 + j) if j < 26 else 'A' + chr(39 + j)) + str(i + 1)
+
+    T(15, 277, f"{rec['id']}  {rec['name']}", 20, 1)
+    T(15, 269, f'{W} knots wide x {H} rows = {A.size:,} knots, {len(pal)} colours', 11)
+    k = min(248 / H, 180 / W)
+    c.drawImage(ImageReader(Image.fromarray(picture).resize((W * 2, H * 2))), (105 - W * k / 2) * mm, 14 * mm, W * k * mm, H * k * mm)
+    c.showPage()
+
+    T(15, 277, 'Colour key', 18, 1)
+    y, kg = 266, W * H / 160000 * 3
+    for x, s in ((15, 'Symbol'), (38, 'Colour'), (92, 'Screen colour'), (128, 'Knots'), (150, 'Share'), (170, 'Wool at 40x40 *')):
+        T(x, y, s, 9, 1)
+    for i, p in enumerate(pal):
+        y -= 8.5
+        c.setFillColorRGB(*(RGB[i] / 255))
+        c.rect(15 * mm, (y - 1.8) * mm, 14 * mm, 6.5 * mm, 0, 1)
+        T(22, y, code[i], 10, 1, 'c', (1, 1, 1) if RGB[i] @ LUMA < 130 else (0, 0, 0))
+        T(38, y, p['name']); T(92, y, p['hex']); T(141, y, f'{n[i]:,}', 10, 0, 'r')
+        T(150, y, f'{n[i] / A.size * 100:.1f}%'); T(170, y, f'{kg * n[i] / A.size:.1f} kg')
+    y -= 7
+    T(15, y, '* Rough: assumes 3 kg of pile wool per square metre, no spare. Weave and weigh a sample before you buy.', 8.5)
+    y -= 13
+    T(15, y, 'Finished size depends on your knot density', 14, 1)
+    y -= 8
+    for x, s in ((15, 'Knots per 10 cm'), (60, 'Width x length'), (110, 'Knots per sq. inch')):
+        T(x, y, s, 9, 1)
+    for d in (30, 40, 50, 60):
+        y -= 6.5
+        T(15, y, f'{d} x {d}'); T(60, y, f'{W / d * 10:.0f} x {H / d * 10:.0f} cm'); T(110, y, f'about {round((d * .254) ** 2)}')
+    y -= 13
+    T(15, y, 'How to read the chart', 14, 1)
+    lines = ['One square is one knot. Row 1 is the bottom of the carpet, where you begin.']
+    if half:
+        last = CW - 1 if W % 2 else CW
+        lines += [f'The chart shows the left half, columns 1 to {CW}.',
+                  f'Weave columns 1 to {CW}, then go back from {last} to 1 for the right half.'
+                  + (f' Do not repeat {CW}.' if W % 2 else '')]
+    lines += ['Thick lines mark every 10 knots. The page map is on the next page.',
+              f'You need {W} knots across, plus your selvedge warps on both sides.',
+              'Weave the plain foundation (kilim end) before row 1 and after the last row.',
+              'Keep the density equal both ways. If you beat the rows tighter, the pattern gets shorter.']
+    for l in lines:
+        y -= 6.5
+        T(15, y, '-  ' + l)
+    c.showPage()
+
+    T(15, 277, 'Page map' + (' (left half)' if half else ''), 18, 1)
+    T(15, 269, 'Start with page A1 at the bottom left. Each box is one chart page.')
+    k = min(250 / H, 175 / CW)
+    x0, y0 = (210 - CW * k) / 2, 12
+    c.drawImage(ImageReader(Image.fromarray(RGB[A[:, :CW]]).resize((CW * 3, H * 3), 0)), x0 * mm, y0 * mm, CW * k * mm, H * k * mm)
+    pages = [(i, j, i * COLS, min(CW, (i + 1) * COLS), j * ROWS, min(H, (j + 1) * ROWS)) for j in range(NY) for i in range(NX)]
+    for i, j, a, b, p, q in pages:
+        c.setStrokeColorRGB(1, 1, 1); c.setLineWidth(1.2)
+        c.rect((x0 + a * k) * mm, (y0 + p * k) * mm, (b - a) * k * mm, (q - p) * k * mm)
+        cx, cy = x0 + (a + b) / 2 * k, y0 + (p + q) / 2 * k
+        c.setFillColorRGB(1, 1, 1)
+        c.roundRect((cx - 4.5) * mm, (cy - 2.6) * mm, 9 * mm, 5.4 * mm, 1 * mm, 0, 1)
+        T(cx, cy - 1.4, name(i, j), 9, 1, 'c')
+        if i == 0:
+            T(x0 - 2, y0 + p * k + .5, str(p + 1), 7, 0, 'r')
+    c.showPage()
+
+    up = A[::-1]  # row 0 = bottom of the carpet
+    X, Y = 17, 11
+    pale = RGB * .72 + 255 * .28
+    white = pale @ LUMA < 140
+    for i, j, a, b, p, q in pages:
+        T(X, 290.5, name(i, j), 13, 1)
+        T(X + 14, 290.5, f'Columns {a + 1}-{b}   Rows {p + 1}-{q}' + ('   (last column = centre)' if half and W % 2 and b == CW else ''), 9)
+        T(200, 290.5, 'Row 1 is at the bottom', 8, 0, 'r')
+        for r in range(p, q):
+            x = a
+            while x < b:
+                e = x
+                while e < b and up[r, e] == up[r, x]:
+                    e += 1
+                c.setFillColorRGB(*(pale[up[r, x]] / 255))
+                c.rect((X + (x - a) * CELL) * mm, (Y + (r - p) * CELL) * mm, (e - x) * CELL * mm, CELL * mm, 0, 1)
+                x = e
+        c.setFont('Helvetica', 5.4)
+        for w in (False, True):
+            c.setFillColorRGB(*((1, 1, 1) if w else (.1, .1, .1)))
+            for r in range(p, q):
+                for x in range(a, b):
+                    if white[up[r, x]] == w:
+                        c.drawCentredString((X + (x - a + .5) * CELL) * mm, (Y + (r - p + .5) * CELL) * mm - 1.9, code[up[r, x]])
+        for v in range(a, b + 1):
+            m = v % 10 == 0
+            c.setStrokeColorRGB(*((0,) * 3 if m else (.35,) * 3)); c.setLineWidth(.9 if m else .15)
+            px = X + (v - a) * CELL
+            c.line(px * mm, Y * mm, px * mm, (Y + (q - p) * CELL) * mm)
+            if m and v > a:
+                T(px - CELL / 2, Y - 3.5, str(v), 6.5, 0, 'c'); T(px - CELL / 2, Y + (q - p) * CELL + 1.2, str(v), 6.5, 0, 'c')
+        for v in range(p, q + 1):
+            m = v % 10 == 0
+            c.setStrokeColorRGB(*((0,) * 3 if m else (.35,) * 3)); c.setLineWidth(.9 if m else .15)
+            py = Y + (v - p) * CELL
+            c.line(X * mm, py * mm, (X + (b - a) * CELL) * mm, py * mm)
+            if m and v > p:
+                T(X - 1.2, py - CELL + .7, str(v), 6.5, 0, 'r')
+        T(X, 2.8, '   '.join(f"{q_['code']} {q_['name']}" for q_ in pal), 6.5)
+        c.showPage()
+    c.save()
+    return len(pages) + 3
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('folder', type=Path)
+    f = ap.parse_args().folder
+    rec = io.load(f)
+    A = io.read_map(f / rec['map']['file'], rec['palette'])
+    for d in ('restored', 'chart'):
+        (f / d).mkdir(exist_ok=True)
+    pic = restored(A, io.rgb(rec['palette']))
+    Image.fromarray(pic).save(f / 'restored' / 'restored.png')
+    print('chart pages:', chart(f / 'chart' / 'weaving-chart.pdf', rec, A, pic))
+
+
+if __name__ == '__main__':
+    main()
