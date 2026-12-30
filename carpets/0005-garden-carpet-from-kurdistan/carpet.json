@@ -3,8 +3,7 @@
   "name": "Garden carpet from Kurdistan",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       2367,
       3938
@@ -30,8 +29,8 @@
   "computed": {
     "files_sha256": {
       "details/plants.jpg": "c3d9c0e31e13f8775abc6bedc7463f6be257bfa5f751ea9029e0d1c22976fab4",
-      "original/preview.jpg": "0e9d37bb0f7470172441e06285df95fa47ca4c740df106f936f42d439ca62700"
+      "original/photo.jpg": "d40da229175cfedf7309bf3aa011710858e2fd04516569efccb4d82cf4825678"
     },
-    "original_dhash": "1317132b2b171717"
+    "original_dhash": "1313132b2b171717"
   }
 }

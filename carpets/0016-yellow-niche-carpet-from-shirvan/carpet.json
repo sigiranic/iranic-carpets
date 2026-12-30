@@ -3,8 +3,7 @@
   "name": "Yellow niche carpet from Shirvan",
   "status": "charted",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       2538,
       3400
@@ -77,7 +76,7 @@
     "files_sha256": {
       "chart/weaving-chart.pdf": "9f2aaa18e1ea3c42873e5b6c5f44315f57a7225c12983114ebbf28a2f874a7c1",
       "map/knot-map.png": "8fcbcc9629a2342b1ba22880c086478cff2a2fb3bb0293bbf700328a7e75a0a2",
-      "original/preview.jpg": "7655c4ea45fe70a5f6210c46d4e7e77b9e7fd673bbbc8ca7b6c6e544cd489749",
+      "original/photo.jpg": "d938186c444ed9a4c29d717a1b8617fc7ba63f94cbf127579cb09cdf9d941e08",
       "restored/restored.png": "955ba34ad82fab5da462ec709408126552e4030665a5a0d72b2dcdd8cc92d052"
     },
     "original_dhash": "1569697169696933",

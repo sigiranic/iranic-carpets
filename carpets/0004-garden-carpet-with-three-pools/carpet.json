@@ -3,8 +3,7 @@
   "name": "Garden carpet with three pools",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       1716,
       3965
@@ -29,8 +28,8 @@
   "map": null,
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "7d62ac5944a0da30d76b7cf93f71241c0dae37d1bae50567e0cc90676036ba29"
+      "original/photo.jpg": "014fe13a9ceb3a94f3bf6c9af83eba0aabb2e6b54d128936cbf37258a4fb8d08"
     },
-    "original_dhash": "45574c554d554f4d"
+    "original_dhash": "45574d554d554d4d"
   }
 }

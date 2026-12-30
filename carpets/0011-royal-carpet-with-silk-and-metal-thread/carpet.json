@@ -3,8 +3,7 @@
   "name": "Royal carpet with silk and metal thread",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       2239,
       3400
@@ -29,8 +28,8 @@
   "map": null,
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "0b791035bbc8100863c496a9ef863388a95aa5669edc97059ac142cdb82f6d80"
+      "original/photo.jpg": "89e5bf57933287b90e1bd838972aefd74cddb16de6a23619ef8aef6bca066b12"
     },
-    "original_dhash": "4155615561554931"
+    "original_dhash": "4155615571514931"
   }
 }

@@ -3,8 +3,7 @@
   "name": "Polonaise carpet",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       3400,
       1474
@@ -29,8 +28,8 @@
   "map": null,
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "ea88c7150ea09f542ea1b6752adb054d9b77e2008ff459998aadbc2220e7717c"
+      "original/photo.jpg": "8d2cc89a8e6cd1ced92ce6888c1cd26d5e1b4dd38e9cb687114a5dfd647e438e"
     },
-    "original_dhash": "f55d5d31717d797d"
+    "original_dhash": "75555535717d797d"
   }
 }

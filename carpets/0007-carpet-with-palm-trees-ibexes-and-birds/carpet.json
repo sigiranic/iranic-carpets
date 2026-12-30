@@ -3,8 +3,7 @@
   "name": "Carpet with palm trees, ibexes and birds",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       1336,
       3971
@@ -31,8 +30,8 @@
     "files_sha256": {
       "details/palm-and-animals.jpg": "148d765ff4ed033e4f821f265ba90dac30b45eb73e536890da84d3ee8a120c18",
       "details/trees-and-birds.jpg": "355a2b000314aaa0fae3aa50e89d8a532935793b691dd74c1bc1e0f4dc767c83",
-      "original/preview.jpg": "7abbc63585d21ca9a8fb769dae80a166b8e02096f246c54beac0f7ac86b09680"
+      "original/photo.jpg": "9b825cf28a32d496790355b7d352675c23d615ddd10f334282f483f432cb124f"
     },
-    "original_dhash": "4d171b130f13134f"
+    "original_dhash": "4d171b130f13134d"
   }
 }

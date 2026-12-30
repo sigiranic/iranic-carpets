@@ -3,8 +3,7 @@
   "name": "Fragment with animals from Rayy",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       2132,
       3248
@@ -29,8 +28,8 @@
   "map": null,
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "63b3d524fd8c72201e917d9a99bdfea0f7202e3c913d30c9f871e9e64b4e1d53"
+      "original/photo.jpg": "35c8e460112d3f98f11167f42bd8934a9c083eae0e8e843ff39a35b405ec90a6"
     },
-    "original_dhash": "2717251733652537"
+    "original_dhash": "27172517336d2d37"
   }
 }

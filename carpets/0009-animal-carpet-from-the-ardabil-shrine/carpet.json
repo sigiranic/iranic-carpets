@@ -3,8 +3,7 @@
   "name": "Animal carpet from the Ardabil shrine",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       512,
       768
@@ -30,8 +29,8 @@
   "computed": {
     "files_sha256": {
       "details/lions-and-stags.jpg": "f9d0115f35d1cab24cc59cd6d2a109327e337170eb598b2a45d0fac310f13cc9",
-      "original/preview.jpg": "62ad9e56e85bce87e553caeaedb33893a628b13bbe5af3c8499c3edb47da9a75"
+      "original/photo.jpg": "5fc95914f809ebc4f8995f15bbc8e3629190c50fa4571e8c666715618ed93c78"
     },
-    "original_dhash": "f0e8c8e8d0ccecc4"
+    "original_dhash": "f0e8c8e8d0ccccc4"
   }
 }

@@ -3,8 +3,7 @@
   "name": "Red trellis carpet from Lahore",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       1565,
       4000
@@ -29,8 +28,8 @@
   "map": null,
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "6710709737594889c70c5adc79387050d7025fd69de7f1d0323a63517d474a5c"
+      "original/photo.jpg": "13ae2dc511304bc894c147cc7b17a0cd976502d0b9927afd078a5058025705a5"
     },
-    "original_dhash": "170f071707175715"
+    "original_dhash": "170f071707171715"
   }
 }

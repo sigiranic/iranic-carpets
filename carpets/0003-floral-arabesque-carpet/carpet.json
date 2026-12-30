@@ -3,8 +3,7 @@
   "name": "Floral arabesque carpet",
   "status": "collected",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       891,
       1980
@@ -29,8 +28,8 @@
   "map": null,
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "f73d203a57b7e6e292f0472e1cea63e875196f1850c19ffa3532844c4bdb90a7"
+      "original/photo.jpg": "6a9b04e8944430037f560f8013e0db63c433988bab0cc6c37b9a28944ac0d8ee"
     },
-    "original_dhash": "4151514555515105"
+    "original_dhash": "4351514555515115"
   }
 }

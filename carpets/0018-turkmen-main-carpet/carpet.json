@@ -3,8 +3,7 @@
   "name": "Turkmen main carpet",
   "status": "charted",
   "original": {
-    "file": "original/preview.jpg",
-    "preview": true,
+    "file": "original/photo.jpg",
     "full_size": [
       3400,
       1877
@@ -81,7 +80,7 @@
     "files_sha256": {
       "chart/weaving-chart.pdf": "5e2bce3a16f4102beb97f4a035553b4893a81d50139b1629c36504f099e56645",
       "map/knot-map.png": "7a65e8566f50a19d454ca13dc4f6f7f25ebd08d0a05ed6dc2ec70f3d8daa1fe7",
-      "original/preview.jpg": "b9d849d3e6442b368d6ad5dc70daa84f0d9a9ea7515cae00bde0712d4a3e2c1e",
+      "original/photo.jpg": "c21d9c996eb6d104afd899508c1e353a8d96e1605f93005ce0f01d2e70da5f8e",
       "restored/restored.png": "c5e246bdddf3971571af9b4bbfeb01ec763f0d36643439586a8b37845f7fadd7"
     },
     "original_dhash": "1d71717171654501",
