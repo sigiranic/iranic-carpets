@@ -3,3 +3,4 @@ scipy
 opencv-python-headless
 pillow
 reportlab
+scikit-image

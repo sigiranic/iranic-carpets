@@ -92,3 +92,60 @@ def absorb(k, col, into, largest):
         r = ring(k, y, x)
         if len(y) <= largest and r[into] >= .45 * r.sum():
             k[y, x] = into
+
+
+def drop_flecks(k, colours, ground, largest, share=.85):
+    """Worn spots show as flecks of light foundation. Give small ones back to the ground."""
+    for y, x in list(comps(np.isin(k, colours))):
+        if len(y) <= largest:
+            r = ring(k, y, x)
+            if r[ground] >= share * r.sum():
+                k[y, x] = ground
+
+
+def one_shade(k, family, share=.7, small=10):
+    """Wear splits one wool into several shades. Inside each patch made only of `family`
+    colours, use the main shade if it clearly leads, and always recolour tiny spots."""
+    for y, x in list(comps(np.isin(k, family))):
+        n = np.bincount(k[y, x], minlength=10)
+        if n.max() >= share * n.sum():
+            k[y, x] = n.argmax()
+    for col in family:
+        for y, x in list(comps(k == col)):
+            if len(y) <= small:
+                r = ring(k, y, x)
+                kin = np.zeros(10, int)
+                kin[family] = r[family]
+                kin[col] = 0
+                if kin.sum() >= .5 * r.sum():
+                    k[y, x] = kin.argmax()
+
+
+def shade_by_mean(k, u, refs, smallest):
+    """Give each large patch made of the colours in refs one colour, judged from its average in the photo.
+
+    refs: {palette number: (L, a, b)}; u: the merged tile.
+    """
+    m = np.isin(k, list(refs))
+    t = cv2.resize(u, k.shape[::-1], interpolation=cv2.INTER_AREA)
+    ids, val = list(refs), np.float32(list(refs.values()))
+    for y, x in list(comps(m)):
+        if len(y) >= smallest:
+            d = ((np.median(t[y, x], 0) - val) ** 2 * np.float32([.3, 1.3, 1.6])).sum(1)
+            k[y, x] = ids[d.argmin()]
+
+
+def restore_outline(k, col, line, ground, evidence=.12, core=5):
+    """Solid shapes of colour `col` that still show traces of a one-knot outline get the whole outline back."""
+    solid = nd.binary_opening(k == col, np.ones((core, core)))
+    body = nd.binary_dilation(solid, NB8, iterations=2) & (k == col)
+    done = 0
+    for y, x in list(comps(body)):
+        m = np.zeros(k.shape, bool)
+        m[y, x] = True
+        edge = nd.binary_dilation(m, NB8) & ~m
+        if np.isin(k[edge], line).mean() >= evidence:
+            rim = m & nd.binary_dilation(k == ground, NB8)
+            k[rim] = line[0]
+            done += 1
+    return done

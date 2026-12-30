@@ -27,6 +27,13 @@ The thinnest line in the photo should be one knot wide. Count the knots per 10 c
 
 Zoom in at 5 pixels per knot. Look for faces or other accidental shapes on mirror lines, broken vines, brown halos on navy, and motifs cut where two pieces meet.
 
+### Vines, outlines and blotches (0010)
+
+- `vines.trace()` finds one-knot stems and `bridge()` closes short gaps. If a net of lines appears on worn ground, raise `light` and `red`: every line must have real wool colour under it. Compare with the photo side by side.
+- `restore_outline()` completes a one-knot outline only where the photo still shows traces of it.
+- `shade_by_mean()` gives a large blotchy shape one colour from its average in the photo.
+- `stitch.knot_pitch()` measures thread spacing. Then check the grid: columns divided by threads per cm should give the museum's width.
+
 ## Palette
 
 Each colour has a one-letter code, a name and a hex value. Use 8 to 12. Two shades that a weaver cannot tell apart in the basket should be one. The order in `carpet.json` is the colour's number in the map hash, so do not reorder it.

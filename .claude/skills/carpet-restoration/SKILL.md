@@ -43,6 +43,17 @@ Put the sharpest copy first, because it is the starting reference. Look at the r
 | Petals melted together | You folded a flower on a line that is not its mirror line. Merge whole flowers, fold later |
 | Streaks at an edge | Margin missing or too small |
 
+### Only two copies: a left and a right half
+
+Pictorial carpets often mirror only once. A median of two copies is useless, so use `carpetkit/mirror.py`:
+
+- `grid_warp()` straightens each half through a grid of measured points. List the right half's points from the outer edge inwards, which turns it over.
+- `merge_pair(a, b)` keeps the sharper half `a` and takes `b` only where `a` is clearly more worn. Do not average, and keep `smooth` at 14 or more, or the second half smears.
+- Check that colours match across the mirror line. Some carpets mirror the shapes but swap the colours, and then only the shapes can be shared.
+- Borders that never repeat are read once from the photo. Say so in the README.
+
+Worked example: `carpets/0010-animal-and-tree-carpet/pipeline/`.
+
 ## 4. Colours
 
 - Work in Lab. Wear moves brightness first, so hue counts more: weights 1, 1.3 and 1.6 for L, a and b.

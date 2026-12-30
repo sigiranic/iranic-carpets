@@ -69,7 +69,7 @@ def _grey(t):
     return np.clip(g, 0, 255).astype(np.uint8)
 
 
-def align(ref, t):
+def align(ref, t, smooth=7):
     """Bend tile t so that it lies on ref (dense optical flow, coarse to fine)."""
     d = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
     d.setFinestScale(1)
@@ -77,7 +77,7 @@ def align(ref, t):
     f = None
     for s in (9, 5, 3):
         f = d.calc(_grey(cv2.GaussianBlur(ref, (0, 0), s)), _grey(cv2.GaussianBlur(t, (0, 0), s)), f)
-    f = cv2.GaussianBlur(f, (0, 0), 7)  # cloth bends smoothly
+    f = cv2.GaussianBlur(f, (0, 0), smooth)  # cloth bends smoothly
     h, w = t.shape[:2]
     X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
     return cv2.remap(t, X + f[..., 0], Y + f[..., 1], cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)

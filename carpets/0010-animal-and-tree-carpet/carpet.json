@@ -1,7 +1,7 @@
 {
   "id": "0010",
   "name": "Animal and tree carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/preview.jpg",
     "preview": true,
@@ -25,17 +25,103 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A62F25"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1B2440"
+    },
+    {
+      "code": "B",
+      "name": "Mid blue",
+      "hex": "#3F7089"
+    },
+    {
+      "code": "G",
+      "name": "Blue-green",
+      "hex": "#3F6653"
+    },
+    {
+      "code": "T",
+      "name": "Pale blue-green",
+      "hex": "#86A596"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#BC8B41"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E4D6B4"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#CDAE7C"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#3A2A20"
+    },
+    {
+      "code": "P",
+      "name": "Dusty pink",
+      "hex": "#C08D77"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "Columns follow the vertical threads visible in the museum photo (2.85 pixels apart). Rows are not visible, so they use the same spacing.",
+    "redrawn_by_rule": [
+      "thin stripes between border and field",
+      "red outer edge",
+      "gaps in vines",
+      "missing parts of pale outlines around red shapes"
+    ]
+  },
   "computed": {
     "files_sha256": {
+      "chart/weaving-chart.pdf": "2f428d8ae351dff906609d4294ebcc087a6bd404c21abb087c6c68f35c322f25",
       "details/birds.jpg": "32e0b51c9910e270282790d1e02f923b2d95395f75d1eb8b111e01c1b62e3573",
       "details/blossoming-tree.jpg": "a929c16759ef84ed6be98ade486eea8748b55edda7bdbbf61f91bd381837e1e3",
       "details/cypress.jpg": "782aaed4a4666e7d3b11183e8bad69a31e01ecf9b2878865e00e24ad897e8801",
       "details/horned-animal.jpg": "8e4cb4fc37c5c7978123da6d132d0bed13cb6457d6bf420019f8a654b763c324",
       "details/lion.jpg": "8cacb1bffcba89df83958ff095ae556acac2df2e59ac5b481a0f64a0850be59e",
-      "original/preview.jpg": "ecebed25cd3e6a8ce1542bc38ecd8316780dd3c8175af77af9bc86403bd25798"
+      "map/knot-map.png": "3a52f9b71df2706afebbefc8f0511c642c52e1846cc4844db5bf154cb05097b0",
+      "matched/field-left-half.jpg": "5ba63101951ab8e9b208b1504d63687f0c3fd118af71bf5f832f2684f8187795",
+      "matched/field-merged.jpg": "41f47d43b44643d4b8c983705b4ae80c4e267aae696c8df9611578028842cd35",
+      "matched/field-right-half-turned.jpg": "ec3d0a26d86ee18e5e85c38ba3494a4679458870a3e6b4084e3e034ac94be946",
+      "original/preview.jpg": "ecebed25cd3e6a8ce1542bc38ecd8316780dd3c8175af77af9bc86403bd25798",
+      "restored/restored.png": "cdb5a038c630aa72be5ee21d25d1bb3752d0b6804f2b0a9958fc03ce014689e0"
     },
-    "original_dhash": "054d1551393b510d"
-  }
+    "original_dhash": "054d1551393b510d",
+    "map_sha256": "9348683cd551613ba8bdf455b74161b6c4c65a563f2a90207b77928ea31dc372",
+    "knots_wide": 1127,
+    "rows": 555,
+    "knots_total": 625485,
+    "knots_per_colour": {
+      "R": 120200,
+      "N": 245054,
+      "B": 30532,
+      "G": 29879,
+      "T": 39182,
+      "Y": 11062,
+      "I": 96571,
+      "C": 23542,
+      "K": 11958,
+      "P": 17505
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
+  },
+  "medium": "Wool and cotton, jufti knot",
+  "dimensions": "89 x 185.5 cm (average)"
 }

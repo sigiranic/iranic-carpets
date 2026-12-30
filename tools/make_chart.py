@@ -56,7 +56,7 @@ def chart(path, rec, A, picture):
     T(15, 277, f"{rec['id']}  {rec['name']}", 20, 1)
     T(15, 269, f'{W} knots wide x {H} rows = {A.size:,} knots, {len(pal)} colours', 11)
     k = min(248 / H, 180 / W)
-    c.drawImage(ImageReader(Image.fromarray(picture).resize((W * 2, H * 2))), (105 - W * k / 2) * mm, 14 * mm, W * k * mm, H * k * mm)
+    c.drawImage(ImageReader(Image.fromarray(picture).resize((W * 2, H * 2))), (105 - W * k / 2) * mm, (262 - H * k) * mm, W * k * mm, H * k * mm)
     c.showPage()
 
     T(15, 277, 'Colour key', 18, 1)
@@ -100,7 +100,8 @@ def chart(path, rec, A, picture):
     T(15, 277, 'Page map' + (' (left half)' if half else ''), 18, 1)
     T(15, 269, 'Start with page A1 at the bottom left. Each box is one chart page.')
     k = min(250 / H, 175 / CW)
-    x0, y0 = (210 - CW * k) / 2, 12
+    x0, y0 = (210 - CW * k) / 2, 262 - H * k
+    small = COLS * k < 11
     c.drawImage(ImageReader(Image.fromarray(RGB[A[:, :CW]]).resize((CW * 3, H * 3), 0)), x0 * mm, y0 * mm, CW * k * mm, H * k * mm)
     pages = [(i, j, i * COLS, min(CW, (i + 1) * COLS), j * ROWS, min(H, (j + 1) * ROWS)) for j in range(NY) for i in range(NX)]
     for i, j, a, b, p, q in pages:
@@ -108,8 +109,8 @@ def chart(path, rec, A, picture):
         c.rect((x0 + a * k) * mm, (y0 + p * k) * mm, (b - a) * k * mm, (q - p) * k * mm)
         cx, cy = x0 + (a + b) / 2 * k, y0 + (p + q) / 2 * k
         c.setFillColorRGB(1, 1, 1)
-        c.roundRect((cx - 4.5) * mm, (cy - 2.6) * mm, 9 * mm, 5.4 * mm, 1 * mm, 0, 1)
-        T(cx, cy - 1.4, name(i, j), 9, 1, 'c')
+        c.roundRect((cx - (3.4 if small else 4.5)) * mm, (cy - (1.8 if small else 2.6)) * mm, (6.8 if small else 9) * mm, (3.6 if small else 5.4) * mm, 1 * mm, 0, 1)
+        T(cx, cy - (.9 if small else 1.4), name(i, j), 6.5 if small else 9, 1, 'c')
         if i == 0:
             T(x0 - 2, y0 + p * k + .5, str(p + 1), 7, 0, 'r')
     c.showPage()
