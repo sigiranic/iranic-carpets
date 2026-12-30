@@ -1,0 +1,27 @@
+name: Fetch from The Met
+on:
+  workflow_dispatch:
+    inputs:
+      objects:
+        description: Met object numbers, separated by spaces (for example 446998 452066)
+        required: true
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.txt
+      - name: Fetch
+        env:
+          OBJECTS: ${{ inputs.objects }}
+        run: for o in $OBJECTS; do python tools/fetch_met.py "$o" || echo "::warning::object $o was not added"; done
+      - name: Commit
+        run: |
+          git config user.name glot-builder
+          git config user.email commonglot@gmail.com
+          git add carpets
+          git diff --cached --quiet || { git commit -m "Add carpets from The Met"; git push; }
