@@ -2,9 +2,26 @@
 
 An archive of carpets from Iran and related weaving traditions. For each one we keep the original photo, the repeats we matched, the restored design, a knot map and a chart you can weave from.
 
-| No. | Carpet | Status | Size in knots |
+| No. | Carpet | Origin and date, as the holder states them | Status |
 |---|---|---|---|
-| [0001](carpets/0001-red-palmette-lattice/) | Red palmette lattice | charted | 693 x 1,023 |
+| [0001](carpets/0001-red-palmette-lattice/) | Red palmette lattice | not known | charted |
+| [0002](carpets/0002-red-trellis-carpet-from-lahore/) | Red trellis carpet from Lahore | Made in Lahore, Pakistan, mid-17th century | collected |
+| [0003](carpets/0003-floral-arabesque-carpet/) | Floral arabesque carpet | Made in probably Iran, 17th century | collected |
+| [0004](carpets/0004-garden-carpet-with-three-pools/) | Garden carpet with three pools | Made in Northwestern Iran or Kurdistan, ca. 1800 | collected |
+| [0005](carpets/0005-garden-carpet-from-kurdistan/) | Garden carpet from Kurdistan | Made in Iran, Kurdistan, second half 18th century | collected |
+| [0006](carpets/0006-the-emperors-carpet/) | The Emperor's Carpet | Attributed to Iran, second half 16th century | collected |
+| [0007](carpets/0007-carpet-with-palm-trees-ibexes-and-birds/) | Carpet with palm trees, ibexes and birds | Probably made in Lahore, present-day Pakistan, late 16th-early 17th century | collected |
+| [0008](carpets/0008-vase-carpet-with-medallion/) | Vase carpet with medallion | Made in Iran, probably Kirman, 17th century | collected |
+| [0009](carpets/0009-animal-carpet-from-the-ardabil-shrine/) | Animal carpet from the Ardabil shrine | Made in Iran, 16th century | collected |
+| [0010](carpets/0010-animal-and-tree-carpet/) | Animal and tree carpet | Iran, Northwestern, 1600s | collected |
+| [0011](carpets/0011-royal-carpet-with-silk-and-metal-thread/) | Royal carpet with silk and metal thread | Iran, Isfahan, Safavid period, 1600-1625 | collected |
+| [0012](carpets/0012-vase-carpet-fragment-from-kerman/) | Vase carpet fragment from Kerman | Iran, Kerman (probably), 17th century | collected |
+| [0013](carpets/0013-palmette-carpet-from-herat/) | Palmette carpet from Herat | Iran, Herat, 1500s | collected |
+| [0014](carpets/0014-fragment-with-animals-from-rayy/) | Fragment with animals from Rayy | Iran, Rayy, late 1800s-early 1900s | collected |
+| [0015](carpets/0015-polonaise-carpet/) | Polonaise carpet | Iran, 17th century | collected |
+| [0016](carpets/0016-yellow-niche-carpet-from-shirvan/) | Yellow niche carpet from Shirvan | Iran, Shirvan, 1800s-1960 | collected |
+| [0017](carpets/0017-tree-carpet-from-near-mashhad/) | Tree carpet from near Mashhad | Iran, vicinity of Mashhad (Baluchistan), 1900s | collected |
+| [0018](carpets/0018-turkmen-main-carpet/) | Turkmen main carpet | Turkmenistan, Yomud tribe, mid-1850s | collected |
 
 [SOURCES.md](docs/SOURCES.md) lists museum carpets we want to add next.
 
@@ -14,11 +31,14 @@ An archive of carpets from Iran and related weaving traditions. For each one we 
 |---|---|
 | `carpet.json` | The record: source, rights, origin, colours, hashes, counts |
 | `original/` | The photo exactly as received. Never edited |
+| `details/` | Close-ups of single motifs, used on the elements pages |
 | `matched/` | Every repeat of a motif cut out and straightened, and the merged result |
 | `map/knot-map.png` | One pixel is one knot. The master file: everything below is made from it |
 | `restored/` | A picture of the design as it would look woven |
 | `chart/weaving-chart.pdf` | Printable A4 pages, one square per knot |
 | `pipeline/` | The scripts and measurements used for this carpet |
+
+Photos named `preview.jpg` are small copies. `tools/fetch_originals.py` replaces them with the museum's full-size photo, and the `Fetch full-size photos` action runs it.
 
 A carpet's status is `collected` (photo only), `restored`, or `charted` (map and chart ready).
 
@@ -44,7 +64,7 @@ This copies the photo, starts the record and warns if the archive already has a 
 
 ## Elements
 
-`elements/elements.json` lists what the carpets are made of: flowers, leaves and vines, animals, trees, fruits, lines and colours. Each entry is a name, a short text, a source and one or more crops, written as `[carpet, left, top, right, bottom]` in knots on that carpet's map. The website turns each group into its own page. If no restored carpet shows an element yet, it goes under `wanted` with a link to a museum carpet that does. Meanings need a source.
+`elements/elements.json` lists what the carpets are made of: flowers, leaves and vines, animals, trees, fruits, lines and colours. Each entry is a name, a short text, a source and one or more crops, written as `[carpet, left, top, right, bottom]` in knots on that carpet's map, or `[carpet, file]` for a close-up in its `details/` folder. The website turns each group into its own page. If no carpet in the archive shows an element yet, it goes under `wanted` with a link to a museum carpet that does. Meanings need a source.
 
 ## Skills
 

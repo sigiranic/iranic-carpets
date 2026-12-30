@@ -68,3 +68,5 @@ th { font-weight: 600; }
 .tools button:hover { border-color: var(--lapis); }
 .tools output { margin-left: auto; font-variant-numeric: tabular-nums; min-height: 1.6em; }
 footer { border-top: 1px solid var(--line); padding-block: 24px; color: var(--soft); }
+.close { display: flex; flex-wrap: wrap; gap: 20px; }
+.close img { max-height: 460px; width: auto; }

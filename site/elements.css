@@ -7,6 +7,8 @@ a:hover { text-decoration-thickness: 3px; }
 h1, h2, h3 { font-family: 'Reem Kufi', 'Segoe UI', sans-serif; font-weight: 700; line-height: 1.05; margin: 0; text-wrap: balance; }
 p { margin: 0; max-width: 58ch; }
 img { display: block; image-rendering: pixelated; max-width: 100%; }
+img.photo { image-rendering: auto; }
+.crops img.photo { width: auto; height: auto; max-height: 560px; }
 .nav { background: #1a1412; color: #fff3da; display: flex; gap: 4px; overflow-x: auto; padding: 8px max(3vw, 12px); position: sticky; top: 0; z-index: 5; }
 .nav a { flex: none; display: flex; align-items: center; min-height: 44px; padding: 0 13px; text-decoration: none; border-radius: 4px; }
 .nav a:hover { background: #ffffff20; }

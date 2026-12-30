@@ -1,0 +1,36 @@
+{
+  "id": "0017",
+  "name": "Tree carpet from near Mashhad",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      2163,
+      3400
+    ],
+    "source_url": "https://www.clevelandart.org/art/1961.385",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.385/1961.385_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1961.385",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran, vicinity of Mashhad (Baluchistan)",
+    "date": "1900s",
+    "confidence": "documented",
+    "design_family": "Tan ground with one geometric tree",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "4a9668ba3bca6d5c27e279d9758f283efbd465af85025e46a1eb0b2d05a033b1"
+    },
+    "original_dhash": "1131716971696971"
+  }
+}

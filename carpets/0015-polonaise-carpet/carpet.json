@@ -1,0 +1,36 @@
+{
+  "id": "0015",
+  "name": "Polonaise carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      3400,
+      1474
+    ],
+    "source_url": "https://www.clevelandart.org/art/1942.25",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1942.25/1942.25_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1942.25",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran",
+    "date": "17th century",
+    "confidence": "documented",
+    "design_family": "Pale compartments with palmettes",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "ea88c7150ea09f542ea1b6752adb054d9b77e2008ff459998aadbc2220e7717c"
+    },
+    "original_dhash": "f55d5d31717d797d"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "0011",
+  "name": "Royal carpet with silk and metal thread",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      2239,
+      3400
+    ],
+    "source_url": "https://www.clevelandart.org/art/1926.533",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1926.533/1926.533_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1926.533",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran, Isfahan, Safavid period",
+    "date": "1600-1625",
+    "confidence": "documented",
+    "design_family": "Large leaves and palmettes in silk and metal thread",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "0b791035bbc8100863c496a9ef863388a95aa5669edc97059ac142cdb82f6d80"
+    },
+    "original_dhash": "4155615561554931"
+  }
+}

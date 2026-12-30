@@ -1,0 +1,36 @@
+{
+  "id": "0003",
+  "name": "Floral arabesque carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      891,
+      1980
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/452066",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP169075.jpg",
+    "holder": "The Metropolitan Museum of Art",
+    "museum_number": "452066",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Made in probably Iran",
+    "date": "17th century",
+    "confidence": "documented",
+    "design_family": "Red ground with large light and dark blue arabesque bands",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "f73d203a57b7e6e292f0472e1cea63e875196f1850c19ffa3532844c4bdb90a7"
+    },
+    "original_dhash": "4151514555515105"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "0012",
+  "name": "Vase carpet fragment from Kerman",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      2437,
+      3400
+    ],
+    "source_url": "https://www.clevelandart.org/art/1922.349",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1922.349/1922.349_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1922.349",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran, Kerman (probably)",
+    "date": "17th century",
+    "confidence": "documented",
+    "design_family": "Navy ground with very large flowers and a vase",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "f4452a9cefa1156efc36bf51f2e70ffb31d093b3133cc8283ad4cd8c221c1025"
+    },
+    "original_dhash": "4d4d35357f4d4d77"
+  }
+}

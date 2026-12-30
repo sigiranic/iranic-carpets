@@ -19,7 +19,7 @@ def compute(folder, rec):
     files = {}
     for p in sorted(folder.rglob('*')):
         rel = p.relative_to(folder)
-        if p.is_file() and rel.parts[0] in ('original', 'matched', 'restored', 'map', 'chart'):
+        if p.is_file() and rel.parts[0] in ('original', 'details', 'matched', 'restored', 'map', 'chart'):
             files[rel.as_posix()] = io.file_sha256(p)
     out = {'files_sha256': files}
     if rec.get('original', {}).get('file'):

@@ -1,0 +1,36 @@
+{
+  "id": "0013",
+  "name": "Palmette carpet from Herat",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      3400,
+      1425
+    ],
+    "source_url": "https://www.clevelandart.org/art/1962.263",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1962.263/1962.263_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1962.263",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran, Herat",
+    "date": "1500s",
+    "confidence": "documented",
+    "design_family": "Red ground with palmettes, navy main border",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "be8de0c9df26fd9debaa16a59443de49e55145de572f1a39e85b1a55c87759eb"
+    },
+    "original_dhash": "6361616969616171"
+  }
+}

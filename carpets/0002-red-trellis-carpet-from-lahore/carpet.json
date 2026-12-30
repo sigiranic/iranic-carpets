@@ -1,0 +1,36 @@
+{
+  "id": "0002",
+  "name": "Red trellis carpet from Lahore",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      1565,
+      4000
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/446998",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP330736.jpg",
+    "holder": "The Metropolitan Museum of Art",
+    "museum_number": "446998",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Made in Lahore, Pakistan",
+    "date": "mid-17th century",
+    "confidence": "documented",
+    "design_family": "Red ground with palmettes and serrated leaves on a trellis",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "6710709737594889c70c5adc79387050d7025fd69de7f1d0323a63517d474a5c"
+    },
+    "original_dhash": "170f071707175715"
+  }
+}

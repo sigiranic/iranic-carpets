@@ -1,0 +1,41 @@
+{
+  "id": "0010",
+  "name": "Animal and tree carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      3400,
+      1757
+    ],
+    "source_url": "https://www.clevelandart.org/art/1953.128",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1953.128/1953.128_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1953.128",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran, Northwestern",
+    "date": "1600s",
+    "confidence": "documented",
+    "design_family": "Navy ground with cypresses, blossoming trees, birds and animals. Part of a larger carpet",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "details/birds.jpg": "32e0b51c9910e270282790d1e02f923b2d95395f75d1eb8b111e01c1b62e3573",
+      "details/blossoming-tree.jpg": "a929c16759ef84ed6be98ade486eea8748b55edda7bdbbf61f91bd381837e1e3",
+      "details/cypress.jpg": "782aaed4a4666e7d3b11183e8bad69a31e01ecf9b2878865e00e24ad897e8801",
+      "details/horned-animal.jpg": "8e4cb4fc37c5c7978123da6d132d0bed13cb6457d6bf420019f8a654b763c324",
+      "details/lion.jpg": "8cacb1bffcba89df83958ff095ae556acac2df2e59ac5b481a0f64a0850be59e",
+      "original/preview.jpg": "ecebed25cd3e6a8ce1542bc38ecd8316780dd3c8175af77af9bc86403bd25798"
+    },
+    "original_dhash": "054d1551393b510d"
+  }
+}

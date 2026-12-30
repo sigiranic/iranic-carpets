@@ -1,0 +1,37 @@
+{
+  "id": "0008",
+  "name": "Vase carpet with medallion",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      2912,
+      4000
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/452187",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP105391.jpg",
+    "holder": "The Metropolitan Museum of Art",
+    "museum_number": "452187",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Made in Iran, probably Kirman",
+    "date": "17th century",
+    "confidence": "documented",
+    "design_family": "Flowering plants around a medallion with four corner pieces",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "details/medallion.jpg": "abc417f8c58759c20a7966debe5c9ed66735f681e9f1e4247d71fd30f000992a",
+      "original/preview.jpg": "005a696abfa8594906591b144e7e847c914dbf8f50d4c3c4ba05ebaa91d85501"
+    },
+    "original_dhash": "2317232323333702"
+  }
+}

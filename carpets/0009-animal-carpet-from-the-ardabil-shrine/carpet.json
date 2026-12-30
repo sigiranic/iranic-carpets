@@ -1,0 +1,37 @@
+{
+  "id": "0009",
+  "name": "Animal carpet from the Ardabil shrine",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      512,
+      768
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/445995",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/SC152659.jpg",
+    "holder": "The Metropolitan Museum of Art",
+    "museum_number": "445995",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Made in Iran",
+    "date": "16th century",
+    "confidence": "documented",
+    "design_family": "Red ground with pairs of lions attacking stags",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "details/lions-and-stags.jpg": "f9d0115f35d1cab24cc59cd6d2a109327e337170eb598b2a45d0fac310f13cc9",
+      "original/preview.jpg": "62ad9e56e85bce87e553caeaedb33893a628b13bbe5af3c8499c3edb47da9a75"
+    },
+    "original_dhash": "f0e8c8e8d0ccecc4"
+  }
+}

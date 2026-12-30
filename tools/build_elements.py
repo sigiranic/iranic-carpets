@@ -4,7 +4,8 @@
   python tools/build_elements.py --out _site            separate pages under elements/
   python tools/build_elements.py --out preview --single  everything in one file
 
-A crop is [carpet number, left, top, right, bottom] in knots on that carpet's map.
+A crop is [carpet number, left, top, right, bottom] in knots on that carpet's map,
+or [carpet number, file name] for a close-up photo in that carpet's details folder.
 """
 import argparse
 import html
@@ -46,7 +47,17 @@ def build(out, single=False):
     link = lambda i: ('#' + i if i else '#start') if single else (i + '.html' if i else './')
     cite = lambda k: f'<a href="{e(src[k][1])}">{e(src[k][0])}</a>'
 
+    def photo(no, file):
+        folder = next((ROOT / 'carpets').glob(no + '-*'))
+        im = Image.open(folder / 'details' / file)
+        shutil.copyfile(folder / 'details' / file, d / 'img' / f'{no}-{file}')
+        return folder, im.size, f'img/{no}-{file}'
+
     def crop(c, name):
+        if len(c) == 2:
+            folder, (w, h), file = photo(*c)
+            to = io.load(folder)['original']['source_url'] if single else f'../{folder.name}/'
+            return f'<a href="{to}" title="Carpet {c[0]}"><img class="photo" src="{file}" width="{w}" height="{h}" alt="{e(name)}, close-up of carpet {c[0]}"></a>'
         no, x0, y0, x1, y1 = c
         folder, rec, m = carpets[no]
         if not (0 <= x0 < x1 <= m.shape[1] and 0 <= y0 < y1 <= m.shape[0]):
@@ -98,13 +109,15 @@ def build(out, single=False):
                 x0, y0, x1, y1 = art[p['id']]
                 Image.fromarray(io.rgb(rec['palette'])[m[y0:y1, x0:x1]]).resize(((x1 - x0) * 4, (y1 - y0) * 4), 0).save(d / 'img' / f'start-{p["id"]}.png', optimize=True)
                 pic = f'<img src="img/start-{p["id"]}.png" alt="">'
+            if p.get('cover'):
+                pic = f'<img class="photo" src="{photo(*p["cover"])[2]}" alt="">'
             n = sum(len(i['crops']) for i in p['items'])
             b += f'<a href="{link(p["id"])}" style="--g:{p["ground"]};--i:{p["ink"]}">{pic}<span>{e(p["title"])}<small>{f"{n} crops" if n else "No crops yet"}</small></span></a>'
         cnt = np.bincount(m.ravel(), minlength=len(rec['palette']))
         bands = ''.join(f'<i style="background:{p["hex"]};--n:{int(c)}"></i>' for p, c in zip(rec['palette'], cnt))
         b += f'<a class="wide" href="{link("colours")}" style="--g:#1a1412;--i:#fff3da"><div class="bands">{bands}</div><span>Colours<small>{len(cnt)} wools</small></span></a>'
         return ('<main><div class="ground" style="--g:#1a1412;--i:#fff3da"><div class="head"><h1>What Iranian carpets are made of</h1>'
-                f'<p>Flowers, leaves, animals, trees, fruits, lines and colours, cropped from the carpets we restore.</p></div></div><div class="mosaic">{b}</div></main>')
+                f'<p>Flowers, leaves, animals, trees, fruits, lines and colours, cropped from the carpets in our archive.</p></div></div><div class="mosaic">{b}</div></main>')
 
     views = [('', 'Elements', start())] + [(p['id'], p['title'], section(p)) for p in pages] + [('colours', col['title'], colours())]
     home = '' if single else '<a href="../">Carpets</a>'

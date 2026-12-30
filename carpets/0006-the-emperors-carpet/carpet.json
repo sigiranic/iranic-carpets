@@ -1,0 +1,37 @@
+{
+  "id": "0006",
+  "name": "The Emperor's Carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      1909,
+      4000
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/450509",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP245045.jpg",
+    "holder": "The Metropolitan Museum of Art",
+    "museum_number": "450509",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Attributed to Iran",
+    "date": "second half 16th century",
+    "confidence": "documented",
+    "design_family": "Red ground with palmettes and real and imaginary animals",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "details/animals.jpg": "73c4da16c513da69d3849755054f03568ce7cf8b7ac714d63d2ca30f52ddccb1",
+      "original/preview.jpg": "5c204d15d9a0aaf5a578bb95271cb9b5a9806d65ebf746993fd97c5aed3ef44b"
+    },
+    "original_dhash": "5555654545455575"
+  }
+}

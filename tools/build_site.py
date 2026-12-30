@@ -77,13 +77,15 @@ def carpet_page(folder, out):
         for p in sorted((folder / sub).glob('*')) if (folder / sub).is_dir() else []:
             name = f"{folder.name}-{p.name}"
             shutil.copyfile(p, d / 'files' / name)
+            if sub == 'original' and org.get('preview'):
+                label = 'Museum photo, small preview'
             downloads.append(f'<li><a href="files/{e(name)}" download>{label}<span>{p.suffix[1:].upper()}, {size(p)}</span></a></li>')
     if after.exists():
         Image.open(after).convert('RGB').resize((W, H), Image.LANCZOS).save(d / 'after.jpg', quality=86, optimize=True)
         picture = f'''<div class="compare" style="aspect-ratio:{W}/{H}"><img src="before.jpg" alt="The carpet as photographed, with worn patches"><img class="new" src="after.jpg" alt="The restored design"><div class="bar"></div>
 <input type="range" min="0" max="100" value="50" aria-label="Slide between the photo and the restoration"></div><div class="ends"><span>Photo</span><span>Restored</span></div>'''
     else:
-        picture = '<img src="before.jpg" alt="The carpet as photographed">'
+        picture = f'<img src="before.jpg" width="{W}" height="{H}" alt="{e(rec["name"])}">'
 
     facts = [('Origin', att.get('origin') or 'Not known'), ('Date', att.get('date') or 'Not known'),
              ('Attribution', CONFIDENCE.get(att['confidence'], att['confidence'])),
@@ -92,6 +94,8 @@ def carpet_page(folder, out):
              ('Size in knots', f"{comp['knots_wide']:,} wide x {comp['rows']:,} rows" if rec.get('map') else None)]
     rows = ''.join(f'<tr><th scope="row">{k}</th><td>{e(v)}</td></tr>' for k, v in facts if v)
     if org.get('source_url'):
+        if org.get('preview'):
+            rows += f'<tr><th scope="row">Full-size photo</th><td><a href="{e(org["image_url"])}">{org["full_size"][0]:,} x {org["full_size"][1]:,} pixels, at the museum</a></td></tr>'
         rows += f'<tr><th scope="row">Source</th><td><a href="{e(org["source_url"])}">Museum or source page</a></td></tr>'
     body = f'''<h1>{e(rec['name'])}</h1>
 <div class="split"><div>{picture}</div>
@@ -109,6 +113,9 @@ def carpet_page(folder, out):
         body += '<section><h2>Wool colours</h2><div class="scroll"><table><tr><th>Colour</th><th>Chart letter</th><th>Screen colour</th><th class="num">Knots</th><th class="num">Share</th></tr>' + ''.join(
             f'<tr><td><span class="sw" style="background:{p["hex"]}"></span>{e(p["name"])}</td><td>{p["code"]}</td><td>{p["hex"]}</td><td class="num">{comp["knots_per_colour"][p["code"]]:,}</td><td class="num">{comp["knots_per_colour"][p["code"]] / tot * 100:.1f}%</td></tr>'
             for p in rec['palette']) + '</table></div></section>'
+    close = ''.join(f'<img loading="lazy" src="{shutil.copyfile(p, d / ("detail-" + p.name)).name}" alt="{e(p.stem.replace("-", " "))}">' for p in sorted((folder / 'details').glob('*.jpg')))
+    if close:
+        body += f'<section><h2>Close-ups</h2><div class="close">{close}</div></section>'
     figs = ''
     for stem, text in STEPS.items():
         for p in (folder / 'matched').glob(stem + '.*') if (folder / 'matched').is_dir() else []:
@@ -151,9 +158,9 @@ def main():
         shutil.copyfile(ROOT / 'site' / f, out / f)
     cards = ''.join(carpet_page(p.parent, out) for p in sorted((ROOT / 'carpets').glob('*/carpet.json')))
     body = f'''<h1>Carpets of Iran and its neighbours, restored knot by knot</h1>
-<p>Open a carpet to compare the old photo with its restored design, and to download the pattern to weave it yourself.</p>
+<p>The first carpet is restored: compare it with the old photo and download the pattern to weave it yourself. The others are waiting for their turn.</p>
 <section><div class="gallery">{cards}</div></section>
-<section><h2>Carpets to restore next</h2><p>Museum carpets we have found but not added yet. Origins are the museums' own wording.</p>
+<section><h2>More carpets to add</h2><p>Carpets we have found but not added yet. Origins are the museums' own wording.</p>
 <div class="scroll"><table><tr><th>Carpet</th><th>Origin and date</th><th>Image rights</th><th>Museum page</th></tr>{candidates()}</table></div></section>'''
     (out / 'index.html').write_text(page('Iranic carpets', body), encoding='utf-8')
     build_elements.build(out)

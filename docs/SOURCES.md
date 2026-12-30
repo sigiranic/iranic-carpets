@@ -15,13 +15,10 @@ Origins are the museums' own wording. "Rights" says what we confirmed on the mus
 
 | Carpet | Origin and date | Rights | Link |
 |---|---|---|---|
-| Floral Arabesque Carpet | probably Iran, 17th century | public domain | [Met 452066](https://www.metmuseum.org/art/collection/search/452066) |
-| Carpet, red trellis with palmettes | Lahore, mid-17th century | public domain | [Met 446998](https://www.metmuseum.org/art/collection/search/446998) |
-| Royal Carpet with Silk and Metal Thread | Isfahan, 1600-1625 | CC0 | [Cleveland 1926.533](https://www.clevelandart.org/art/1926.533) |
-| Carpet | probably Kerman, 17th century | CC0 | [Cleveland 1922.349](https://www.clevelandart.org/art/1922.349) |
-| The Emperor's Carpet | attributed to Iran, second half 16th century | to check | [Met 450509](https://www.metmuseum.org/art/collection/search/450509) |
+| Carpet | Iran, Shirvan, 1800s-1960 | CC0 | [Cleveland 1961.392](https://www.clevelandart.org/art/1961.392) |
+| Two-faced Carpet Fragment | Iran ?, Seljuq period, 1100s | CC0 | [Cleveland 1966.132](https://www.clevelandart.org/art/1966.132) |
+| Vase Carpet | Iran, Isfahan or Kirman, late 16th-early 17th century | to check | [Met 450510](https://www.metmuseum.org/art/collection/search/450510) |
 | The Seley Carpet | Iran, late 16th century | to check | [Met 452921](https://www.metmuseum.org/art/collection/search/452921) |
-| Carpet from the shrine at Ardabil | Iran, 16th century | to check | [Met 445995](https://www.metmuseum.org/art/collection/search/445995) |
 | Carpet with a Compartment Design | Iran, first half 16th century | to check | [Met 445996](https://www.metmuseum.org/art/collection/search/445996) |
 | Vase-technique Carpet with Overlapping Cartouches | Iran, probably Kirman or Isfahan, 17th century | to check | [Met 451348](https://www.metmuseum.org/art/collection/search/451348) |
 | Indo-Persian carpet with vine scroll and palmettes | Indo-Persian, ca. 1625 or earlier | to check | [Met 461452](https://www.metmuseum.org/art/collection/search/461452) |

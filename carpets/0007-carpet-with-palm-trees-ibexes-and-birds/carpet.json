@@ -1,0 +1,38 @@
+{
+  "id": "0007",
+  "name": "Carpet with palm trees, ibexes and birds",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      1336,
+      3971
+    ],
+    "source_url": "https://www.metmuseum.org/art/collection/search/446999",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP215608.jpg",
+    "holder": "The Metropolitan Museum of Art",
+    "museum_number": "446999",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Probably made in Lahore, present-day Pakistan",
+    "date": "late 16th-early 17th century",
+    "confidence": "documented",
+    "design_family": "Pictorial red ground with trees, birds and animals",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "details/palm-and-animals.jpg": "148d765ff4ed033e4f821f265ba90dac30b45eb73e536890da84d3ee8a120c18",
+      "details/trees-and-birds.jpg": "355a2b000314aaa0fae3aa50e89d8a532935793b691dd74c1bc1e0f4dc767c83",
+      "original/preview.jpg": "7abbc63585d21ca9a8fb769dae80a166b8e02096f246c54beac0f7ac86b09680"
+    },
+    "original_dhash": "4d171b130f13134f"
+  }
+}

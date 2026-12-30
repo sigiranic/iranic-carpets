@@ -1,0 +1,36 @@
+{
+  "id": "0014",
+  "name": "Fragment with animals from Rayy",
+  "status": "collected",
+  "original": {
+    "file": "original/preview.jpg",
+    "preview": true,
+    "full_size": [
+      2132,
+      3248
+    ],
+    "source_url": "https://www.clevelandart.org/art/1988.243",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1988.243/1988.243_print.jpg",
+    "holder": "The Cleveland Museum of Art",
+    "museum_number": "1988.243",
+    "rights": "CC0"
+  },
+  "attribution": {
+    "origin": "Iran, Rayy",
+    "date": "late 1800s-early 1900s",
+    "confidence": "documented",
+    "design_family": "Pale ground with animals, birds and lettering",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "computed": {
+    "files_sha256": {
+      "original/preview.jpg": "63b3d524fd8c72201e917d9a99bdfea0f7202e3c913d30c9f871e9e64b4e1d53"
+    },
+    "original_dhash": "2717251733652537"
+  }
+}
