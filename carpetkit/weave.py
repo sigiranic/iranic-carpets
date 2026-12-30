@@ -81,13 +81,16 @@ def best_pitch(grey, lo, hi, axis, step=.02):
     return sorted(out)[::-1][:3]
 
 
-def carpet_edges(im, light=165, chroma=14):
+def carpet_edges(im, light=165, chroma=14, fill=False):
     """Left and right edge of the carpet per photo row, on a pale grey museum background."""
     lab = cv2.cvtColor(im.astype(np.float32) / 255, cv2.COLOR_BGR2LAB)
     m = ((lab[..., 0] < light / 2.55) | (np.hypot(lab[..., 1], lab[..., 2]) > chroma)) & (im.max(2) > 22)
     m = cv2.morphologyEx(m.astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 9)))
     n, l, st, _ = cv2.connectedComponentsWithStats(m)
     m = l == 1 + st[1:, 4].argmax()
+    if fill:  # for grounds so dark that they look like background
+        from scipy.ndimage import binary_fill_holes
+        m = binary_fill_holes(m)
     return m
 
 
@@ -135,9 +138,9 @@ def level_rows(shape, lines, py):
     return out
 
 
-def read_carpet(im, lab, px, py, lines=None):
+def read_carpet(im, lab, px, py, lines=None, fill=False):
     """Average Lab colour of every knot. Returns (knots, inside mask, x, y)."""
-    m = carpet_edges(im)
+    m = carpet_edges(im, fill=fill)
     g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
     g = np.where(m, g, int(np.median(g[m]))).astype(np.uint8)
     fx, _ = count_field(g, px, 1, m)
@@ -168,3 +171,17 @@ def square_up(c, need=.5):
     c = c[rows[0]:rows[-1] + 1, cols[0]:cols[-1] + 1]
     i = nd.distance_transform_edt(c < 0, return_distances=False, return_indices=True)
     return c[tuple(i)], (rows[0], cols[0])
+
+
+def hide_bare_warps(lab, wide=7, lift=9):
+    """Replace thin bright vertical threads, bare where pile is gone, by the darker wool beside them.
+
+    Returns (cleaned photo, share of bare thread around every pixel).
+    """
+    L = lab[..., 0]
+    bare = L > cv2.morphologyEx(L, cv2.MORPH_OPEN, np.ones((1, wide))) + lift
+    side = np.stack([np.roll(lab, s, 1) for s in (-3, -2, 2, 3)])
+    pick = side[..., 0].argmin(0)[None, ..., None]
+    out = lab.copy()
+    out[bare] = np.take_along_axis(side, pick, 0)[0][bare]
+    return out, cv2.GaussianBlur(bare.astype(np.float32), (0, 0), 2 * wide)

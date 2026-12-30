@@ -1,7 +1,7 @@
 {
   "id": "0012",
   "name": "Vase carpet fragment from Kerman",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/preview.jpg",
     "preview": true,
@@ -13,7 +13,13 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1922.349/1922.349_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1922.349",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0477,
+      0.03,
+      0.9535,
+      0.9688
+    ]
   },
   "attribution": {
     "origin": "Iran, Kerman (probably)",
@@ -25,12 +31,99 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#18203A"
+    },
+    {
+      "code": "D",
+      "name": "Deep blue",
+      "hex": "#1F4C70"
+    },
+    {
+      "code": "G",
+      "name": "Dark green-teal",
+      "hex": "#2C5E5A"
+    },
+    {
+      "code": "T",
+      "name": "Light teal",
+      "hex": "#5E9195"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#84926B"
+    },
+    {
+      "code": "Y",
+      "name": "Ochre",
+      "hex": "#BE9242"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E0D0A6"
+    },
+    {
+      "code": "O",
+      "name": "Apricot",
+      "hex": "#D1875A"
+    },
+    {
+      "code": "P",
+      "name": "Dusty rose",
+      "hex": "#BE7A6A"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#8F2D34"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#5E3F2C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "Columns follow the threads visible in the photo (2.95 pixels apart). Rows are not visible, so they use the same spacing.",
+    "redrawn_by_rule": [
+      "worn petals and small flowers filled with brown",
+      "outermost knot line"
+    ]
+  },
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "f4452a9cefa1156efc36bf51f2e70ffb31d093b3133cc8283ad4cd8c221c1025"
+      "chart/weaving-chart.pdf": "5fe628fa96a416978aee0e3f8a610b54877f252e03284e02cb068e72e1c27c37",
+      "map/knot-map.png": "83b67fd9f99754d8cc3d8a0b52988ab02818d84dc631e8b43963caf0f832a361",
+      "original/preview.jpg": "f4452a9cefa1156efc36bf51f2e70ffb31d093b3133cc8283ad4cd8c221c1025",
+      "restored/restored.png": "9a9ff00a74f8a9581c1f22cc593c4baff032214c9a2d2a72b574b3f2ceb7f1d7"
     },
-    "original_dhash": "4d4d35357f4d4d77"
-  }
+    "original_dhash": "4d4d35357f4d4d77",
+    "map_sha256": "23adc18831275cd2dc28f6c687fa5710f050cec49f3e8c38b72740d0071dbbc3",
+    "knots_wide": 528,
+    "rows": 759,
+    "knots_total": 400752,
+    "knots_per_colour": {
+      "N": 94869,
+      "D": 7801,
+      "G": 47906,
+      "T": 15688,
+      "S": 18105,
+      "Y": 18696,
+      "I": 65924,
+      "O": 14551,
+      "P": 46248,
+      "R": 25421,
+      "W": 45543
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
+  },
+  "dimensions": "114.3 x 80 cm",
+  "medium": "Senna knot; wool and cotton"
 }

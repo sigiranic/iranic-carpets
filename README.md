@@ -11,11 +11,11 @@ An archive of carpets from Iran and related weaving traditions. For each one we 
 | [0005](carpets/0005-garden-carpet-from-kurdistan/) | Garden carpet from Kurdistan | Made in Iran, Kurdistan, second half 18th century | collected |
 | [0006](carpets/0006-the-emperors-carpet/) | The Emperor's Carpet | Attributed to Iran, second half 16th century | collected |
 | [0007](carpets/0007-carpet-with-palm-trees-ibexes-and-birds/) | Carpet with palm trees, ibexes and birds | Probably made in Lahore, present-day Pakistan, late 16th-early 17th century | collected |
-| [0008](carpets/0008-vase-carpet-with-medallion/) | Vase carpet with medallion | Made in Iran, probably Kirman, 17th century | collected |
+| [0008](carpets/0008-vase-carpet-with-medallion/) | Vase carpet with medallion | Made in Iran, probably Kirman, 17th century | charted |
 | [0009](carpets/0009-animal-carpet-from-the-ardabil-shrine/) | Animal carpet from the Ardabil shrine | Made in Iran, 16th century | collected |
 | [0010](carpets/0010-animal-and-tree-carpet/) | Animal and tree carpet | Iran, Northwestern, 1600s | charted |
 | [0011](carpets/0011-royal-carpet-with-silk-and-metal-thread/) | Royal carpet with silk and metal thread | Iran, Isfahan, Safavid period, 1600-1625 | collected |
-| [0012](carpets/0012-vase-carpet-fragment-from-kerman/) | Vase carpet fragment from Kerman | Iran, Kerman (probably), 17th century | collected |
+| [0012](carpets/0012-vase-carpet-fragment-from-kerman/) | Vase carpet fragment from Kerman | Iran, Kerman (probably), 17th century | charted |
 | [0013](carpets/0013-palmette-carpet-from-herat/) | Palmette carpet from Herat | Iran, Herat, 1500s | collected |
 | [0014](carpets/0014-fragment-with-animals-from-rayy/) | Fragment with animals from Rayy | Iran, Rayy, late 1800s-early 1900s | collected |
 | [0015](carpets/0015-polonaise-carpet/) | Polonaise carpet | Iran, 17th century | collected |

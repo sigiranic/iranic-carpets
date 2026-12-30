@@ -1,7 +1,7 @@
 {
   "id": "0008",
   "name": "Vase carpet with medallion",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/preview.jpg",
     "preview": true,
@@ -13,7 +13,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP105391.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "452187",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0847,
+      0.0688,
+      0.9044,
+      0.9117
+    ]
   },
   "attribution": {
     "origin": "Made in Iran, probably Kirman",
@@ -25,13 +31,95 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Crimson",
+      "hex": "#A01E3A"
+    },
+    {
+      "code": "T",
+      "name": "Dark teal-blue",
+      "hex": "#1C4358"
+    },
+    {
+      "code": "N",
+      "name": "Blue-black",
+      "hex": "#171A2B"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#4A6B50"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#C79B57"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E6D2AC"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#C65A72"
+    },
+    {
+      "code": "O",
+      "name": "Salmon",
+      "hex": "#D5806A"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6E4B2C"
+    },
+    {
+      "code": "D",
+      "name": "Oxblood",
+      "hex": "#6A2028"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "Design grid: one knot is 2.4 pixels of the joined photo, about 41 per 10 cm. Not a count of the original knots.",
+    "redrawn_by_rule": [
+      "outermost knot line"
+    ]
+  },
   "computed": {
     "files_sha256": {
+      "chart/weaving-chart.pdf": "94126c60c93564d2dd898cfb8069a11ed5e77eb383c0ad7bb34b67d4062fc81e",
       "details/medallion.jpg": "abc417f8c58759c20a7966debe5c9ed66735f681e9f1e4247d71fd30f000992a",
-      "original/preview.jpg": "005a696abfa8594906591b144e7e847c914dbf8f50d4c3c4ba05ebaa91d85501"
+      "map/knot-map.png": "44e94854c8d0df609582045623c5f0be25a983208555f28291e325656fc5a7ab",
+      "matched/left-half.jpg": "323bc2e74105528fb5e2b75ff41e7e429654383bf81dc67238fe42f6cb51cf28",
+      "matched/merged-half.jpg": "96dc86ba4b8ed57ebebe1c90ff5195e4f6eb44a495f2ea99604df64b45bcff61",
+      "matched/right-half-turned.jpg": "deefeaaf7a8cea55a74b3070702ecd9266cf0fd98c074ae7e666ae799d1d6507",
+      "original/preview.jpg": "005a696abfa8594906591b144e7e847c914dbf8f50d4c3c4ba05ebaa91d85501",
+      "restored/restored.png": "c31d475e88f0507268ea6ae42a0715d9f2af643f6d3763635c9d82847a9bbced"
     },
-    "original_dhash": "2317232323333702"
-  }
+    "original_dhash": "2317232323333702",
+    "map_sha256": "68ff32d097db3f28881dcbd4dbbc7b87125ca3fed1ab513b1eead7ac3a48f5ff",
+    "knots_wide": 599,
+    "rows": 839,
+    "knots_total": 502561,
+    "knots_per_colour": {
+      "R": 203686,
+      "T": 104892,
+      "N": 25481,
+      "G": 17027,
+      "Y": 46620,
+      "I": 60596,
+      "P": 18672,
+      "O": 14507,
+      "W": 5310,
+      "D": 5770
+    },
+    "mirror_left_right": true,
+    "mirror_top_bottom": false
+  },
+  "dimensions": "207.6 x 146.7 cm"
 }
