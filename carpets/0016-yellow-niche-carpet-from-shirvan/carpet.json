@@ -1,7 +1,7 @@
 {
   "id": "0016",
   "name": "Yellow niche carpet from Shirvan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/preview.jpg",
     "preview": true,
@@ -13,7 +13,13 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1961.390/1961.390_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1961.390",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0477,
+      0.04,
+      0.9243,
+      0.9526
+    ]
   },
   "attribution": {
     "origin": "Iran, Shirvan",
@@ -25,12 +31,71 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#C79A4B"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E6D6B0"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#35261E"
+    },
+    {
+      "code": "R",
+      "name": "Brick red",
+      "hex": "#B5482E"
+    },
+    {
+      "code": "B",
+      "name": "Light blue",
+      "hex": "#7FA3A3"
+    },
+    {
+      "code": "G",
+      "name": "Olive",
+      "hex": "#8E8A5E"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.417,
+    "grid": "The real knots: columns and rows were followed one by one in the photo.",
+    "redrawn_by_rule": [
+      "olive and blue medallions refilled",
+      "yellow ground evened out",
+      "outer brown edge"
+    ]
+  },
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "7655c4ea45fe70a5f6210c46d4e7e77b9e7fd673bbbc8ca7b6c6e544cd489749"
+      "chart/weaving-chart.pdf": "9f2aaa18e1ea3c42873e5b6c5f44315f57a7225c12983114ebbf28a2f874a7c1",
+      "map/knot-map.png": "8fcbcc9629a2342b1ba22880c086478cff2a2fb3bb0293bbf700328a7e75a0a2",
+      "original/preview.jpg": "7655c4ea45fe70a5f6210c46d4e7e77b9e7fd673bbbc8ca7b6c6e544cd489749",
+      "restored/restored.png": "955ba34ad82fab5da462ec709408126552e4030665a5a0d72b2dcdd8cc92d052"
     },
-    "original_dhash": "1569697169696933"
-  }
+    "original_dhash": "1569697169696933",
+    "map_sha256": "fe2f0d8fdb7c8a075c4c2b9f42a12efddbb0ab22f7f38567ec5ccdf3212978cf",
+    "knots_wide": 286,
+    "rows": 572,
+    "knots_total": 163592,
+    "knots_per_colour": {
+      "Y": 45619,
+      "I": 26864,
+      "K": 33665,
+      "R": 31360,
+      "B": 13723,
+      "G": 12361
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
+  },
+  "medium": "Wool, Ghiordez knot",
+  "dimensions": "108.6 x 150.5 cm"
 }

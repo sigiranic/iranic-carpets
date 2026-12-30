@@ -19,9 +19,9 @@ An archive of carpets from Iran and related weaving traditions. For each one we 
 | [0013](carpets/0013-palmette-carpet-from-herat/) | Palmette carpet from Herat | Iran, Herat, 1500s | collected |
 | [0014](carpets/0014-fragment-with-animals-from-rayy/) | Fragment with animals from Rayy | Iran, Rayy, late 1800s-early 1900s | collected |
 | [0015](carpets/0015-polonaise-carpet/) | Polonaise carpet | Iran, 17th century | collected |
-| [0016](carpets/0016-yellow-niche-carpet-from-shirvan/) | Yellow niche carpet from Shirvan | Iran, Shirvan, 1800s-1960 | collected |
-| [0017](carpets/0017-tree-carpet-from-near-mashhad/) | Tree carpet from near Mashhad | Iran, vicinity of Mashhad (Baluchistan), 1900s | collected |
-| [0018](carpets/0018-turkmen-main-carpet/) | Turkmen main carpet | Turkmenistan, Yomud tribe, mid-1850s | collected |
+| [0016](carpets/0016-yellow-niche-carpet-from-shirvan/) | Yellow niche carpet from Shirvan | Iran, Shirvan, 1800s-1960 | charted |
+| [0017](carpets/0017-tree-carpet-from-near-mashhad/) | Tree carpet from near Mashhad | Iran, vicinity of Mashhad (Baluchistan), 1900s | charted |
+| [0018](carpets/0018-turkmen-main-carpet/) | Turkmen main carpet | Turkmenistan, Yomud tribe, mid-1850s | charted |
 
 [SOURCES.md](docs/SOURCES.md) lists museum carpets we want to add next.
 
@@ -75,6 +75,7 @@ This copies the photo, starts the record and warns if the archive already has a 
 | `carpetkit/mirror.py` | Merges a left and a right half when there are only two copies |
 | `carpetkit/knots.py` | Colours to knots, cleaning, outlines |
 | `carpetkit/vines.py` | Traces thin vines and closes gaps |
+| `carpetkit/weave.py` | Follows the real knot columns and rows in a sharp photo and reads each knot |
 | `carpetkit/io.py` | Records, maps and hashes |
 | `tools/gridview.py` | Enlarges parts of a photo with a pixel grid, for measuring |
 

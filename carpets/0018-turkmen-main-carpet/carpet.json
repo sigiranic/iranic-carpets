@@ -1,7 +1,7 @@
 {
   "id": "0018",
   "name": "Turkmen main carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/preview.jpg",
     "preview": true,
@@ -13,7 +13,14 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/2010.190/2010.190_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "2010.190",
-    "rights": "CC0"
+    "rights": "CC0",
+    "turn": 90,
+    "carpet_box": [
+      0.0376,
+      0.04,
+      0.9671,
+      0.9616
+    ]
   },
   "attribution": {
     "origin": "Turkmenistan, Yomud tribe",
@@ -25,12 +32,75 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "A",
+      "name": "Aubergine red",
+      "hex": "#5B1F22"
+    },
+    {
+      "code": "R",
+      "name": "Bright red",
+      "hex": "#B3202A"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E3D3A0"
+    },
+    {
+      "code": "K",
+      "name": "Black-brown",
+      "hex": "#1E1716"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#16364A"
+    },
+    {
+      "code": "G",
+      "name": "Blue-green",
+      "hex": "#2A5F58"
+    },
+    {
+      "code": "Y",
+      "name": "Yellow",
+      "hex": "#D69A3A"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.502,
+    "grid": "Columns are the real ones, followed in the photo. The real rows are finer than the photo shows, so this map uses 1.5 rows per column.",
+    "redrawn_by_rule": [
+      "ground colour at the sides"
+    ]
+  },
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "b9d849d3e6442b368d6ad5dc70daa84f0d9a9ea7515cae00bde0712d4a3e2c1e"
+      "chart/weaving-chart.pdf": "5e2bce3a16f4102beb97f4a035553b4893a81d50139b1629c36504f099e56645",
+      "map/knot-map.png": "7a65e8566f50a19d454ca13dc4f6f7f25ebd08d0a05ed6dc2ec70f3d8daa1fe7",
+      "original/preview.jpg": "b9d849d3e6442b368d6ad5dc70daa84f0d9a9ea7515cae00bde0712d4a3e2c1e",
+      "restored/restored.png": "c5e246bdddf3971571af9b4bbfeb01ec763f0d36643439586a8b37845f7fadd7"
     },
-    "original_dhash": "1d71717171654501"
-  }
+    "original_dhash": "1d71717171654501",
+    "map_sha256": "26fc988ab24a802c880aa38d29ae0c3933ae30470b63d4ff4d0b7a905c82dfac",
+    "knots_wide": 495,
+    "rows": 1332,
+    "knots_total": 659340,
+    "knots_per_colour": {
+      "A": 375714,
+      "R": 78773,
+      "I": 84980,
+      "K": 32265,
+      "N": 40274,
+      "G": 28696,
+      "Y": 18638
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
+  },
+  "medium": "Wool; the museum counts 128-136 symmetrical knots per square inch",
+  "dimensions": "290 x 160 cm"
 }

@@ -22,7 +22,7 @@ COLS, ROWS, CELL = 58, 86, 3.1  # knots per A4 page, square size in mm
 LUMA = np.array([.3, .59, .11])
 
 
-def restored(A, RGB, s=6):
+def restored(A, RGB, ratio=1, s=6):
     """Picture of the finished carpet: soft pile and a slight colour change from row to row."""
     H, W = A.shape
     v = cv2.GaussianBlur(np.repeat(np.repeat(RGB[A].astype(np.float32), s, 0), s, 1), (0, 0), 1.9)
@@ -31,7 +31,7 @@ def restored(A, RGB, s=6):
     t = cv2.resize(t.astype(np.float32), (W * s, H * s), interpolation=cv2.INTER_LINEAR)
     g = (1 - .13 * (np.arange(H * s) % s == s - 1))[:, None] * (1 - .08 * (np.arange(W * s) % s == s - 1))[None]
     v = np.clip(v * (t * g)[..., None], 0, 255).astype(np.uint8)
-    return cv2.resize(v, (W * 4, H * 4), interpolation=cv2.INTER_AREA)
+    return cv2.resize(v, (W * 4, round(H * 4 / ratio)), interpolation=cv2.INTER_AREA)
 
 
 def chart(path, rec, A, picture):
@@ -39,9 +39,12 @@ def chart(path, rec, A, picture):
     RGB = io.rgb(pal)
     code = [p['code'] for p in pal]
     H, W = A.shape
+    ratio = rec['map'].get('rows_per_column', 1)  # rows in the length that holds one column
+    CH, RP = CELL / ratio, int(ROWS * ratio)  # square height in mm, rows per page
+    HV = H / ratio  # height in column widths
     half = bool((A == A[:, ::-1]).all())
     CW = (W + 1) // 2 if half else W
-    NX, NY = -(-CW // COLS), -(-H // ROWS)
+    NX, NY = -(-CW // COLS), -(-H // RP)
     n = np.bincount(A.ravel(), minlength=len(pal))
     c = canvas.Canvas(str(path), pagesize=(210 * mm, 297 * mm), invariant=1)
     c.setTitle(f"Weaving chart {rec['id']}: {rec['name']}")
@@ -55,13 +58,13 @@ def chart(path, rec, A, picture):
 
     T(15, 277, f"{rec['id']}  {rec['name']}", 20, 1)
     T(15, 269, f'{W} knots wide x {H} rows = {A.size:,} knots, {len(pal)} colours', 11)
-    k = min(248 / H, 180 / W)
-    c.drawImage(ImageReader(Image.fromarray(picture).resize((W * 2, H * 2))), (105 - W * k / 2) * mm, (262 - H * k) * mm, W * k * mm, H * k * mm)
+    k = min(248 / HV, 180 / W)
+    c.drawImage(ImageReader(Image.fromarray(picture).resize((W * 2, round(HV * 2)))), (105 - W * k / 2) * mm, (262 - HV * k) * mm, W * k * mm, HV * k * mm)
     c.showPage()
 
     T(15, 277, 'Colour key', 18, 1)
-    y, kg = 266, W * H / 160000 * 3
-    for x, s in ((15, 'Symbol'), (38, 'Colour'), (92, 'Screen colour'), (128, 'Knots'), (150, 'Share'), (170, 'Wool at 40x40 *')):
+    y, kg = 266, W * HV / 160000 * 3
+    for x, s in ((15, 'Symbol'), (38, 'Colour'), (92, 'Screen colour'), (128, 'Knots'), (150, 'Share'), (170, 'Wool at 40 wide *')):
         T(x, y, s, 9, 1)
     for i, p in enumerate(pal):
         y -= 8.5
@@ -79,7 +82,7 @@ def chart(path, rec, A, picture):
         T(x, y, s, 9, 1)
     for d in (30, 40, 50, 60):
         y -= 6.5
-        T(15, y, f'{d} x {d}'); T(60, y, f'{W / d * 10:.0f} x {H / d * 10:.0f} cm'); T(110, y, f'about {round((d * .254) ** 2)}')
+        T(15, y, f'{d} x {d * ratio:.0f}'); T(60, y, f'{W / d * 10:.0f} x {HV / d * 10:.0f} cm'); T(110, y, f'about {round((d * .254) ** 2 * ratio)}')
     y -= 13
     T(15, y, 'How to read the chart', 14, 1)
     lines = ['One square is one knot. Row 1 is the bottom of the carpet, where you begin.']
@@ -91,7 +94,8 @@ def chart(path, rec, A, picture):
     lines += ['Thick lines mark every 10 knots. The page map is on the next page.',
               f'You need {W} knots across, plus your selvedge warps on both sides.',
               'Weave the plain foundation (kilim end) before row 1 and after the last row.',
-              'Keep the density equal both ways. If you beat the rows tighter, the pattern gets shorter.']
+              'Keep the density equal both ways. If you beat the rows tighter, the pattern gets shorter.' if ratio == 1 else
+              f'This carpet has more rows than columns: for every 10 columns, {ratio * 10:.0f} rows fill the same length.']
     for l in lines:
         y -= 6.5
         T(15, y, '-  ' + l)
@@ -99,20 +103,21 @@ def chart(path, rec, A, picture):
 
     T(15, 277, 'Page map' + (' (left half)' if half else ''), 18, 1)
     T(15, 269, 'Start with page A1 at the bottom left. Each box is one chart page.')
-    k = min(250 / H, 175 / CW)
-    x0, y0 = (210 - CW * k) / 2, 262 - H * k
+    k = min(250 / HV, 175 / CW)
+    kr = k / ratio
+    x0, y0 = (210 - CW * k) / 2, 262 - HV * k
     small = COLS * k < 11
-    c.drawImage(ImageReader(Image.fromarray(RGB[A[:, :CW]]).resize((CW * 3, H * 3), 0)), x0 * mm, y0 * mm, CW * k * mm, H * k * mm)
-    pages = [(i, j, i * COLS, min(CW, (i + 1) * COLS), j * ROWS, min(H, (j + 1) * ROWS)) for j in range(NY) for i in range(NX)]
+    c.drawImage(ImageReader(Image.fromarray(RGB[A[:, :CW]]).resize((CW * 3, round(HV * 3)), 0)), x0 * mm, y0 * mm, CW * k * mm, HV * k * mm)
+    pages = [(i, j, i * COLS, min(CW, (i + 1) * COLS), j * RP, min(H, (j + 1) * RP)) for j in range(NY) for i in range(NX)]
     for i, j, a, b, p, q in pages:
         c.setStrokeColorRGB(1, 1, 1); c.setLineWidth(1.2)
-        c.rect((x0 + a * k) * mm, (y0 + p * k) * mm, (b - a) * k * mm, (q - p) * k * mm)
-        cx, cy = x0 + (a + b) / 2 * k, y0 + (p + q) / 2 * k
+        c.rect((x0 + a * k) * mm, (y0 + p * kr) * mm, (b - a) * k * mm, (q - p) * kr * mm)
+        cx, cy = x0 + (a + b) / 2 * k, y0 + (p + q) / 2 * kr
         c.setFillColorRGB(1, 1, 1)
         c.roundRect((cx - (3.4 if small else 4.5)) * mm, (cy - (1.8 if small else 2.6)) * mm, (6.8 if small else 9) * mm, (3.6 if small else 5.4) * mm, 1 * mm, 0, 1)
         T(cx, cy - (.9 if small else 1.4), name(i, j), 6.5 if small else 9, 1, 'c')
         if i == 0:
-            T(x0 - 2, y0 + p * k + .5, str(p + 1), 7, 0, 'r')
+            T(x0 - 2, y0 + p * kr + .5, str(p + 1), 7, 0, 'r')
     c.showPage()
 
     up = A[::-1]  # row 0 = bottom of the carpet
@@ -130,29 +135,30 @@ def chart(path, rec, A, picture):
                 while e < b and up[r, e] == up[r, x]:
                     e += 1
                 c.setFillColorRGB(*(pale[up[r, x]] / 255))
-                c.rect((X + (x - a) * CELL) * mm, (Y + (r - p) * CELL) * mm, (e - x) * CELL * mm, CELL * mm, 0, 1)
+                c.rect((X + (x - a) * CELL) * mm, (Y + (r - p) * CH) * mm, (e - x) * CELL * mm, CH * mm, 0, 1)
                 x = e
-        c.setFont('Helvetica', 5.4)
+        fs = min(5.4, CH * 2.5)
+        c.setFont('Helvetica', fs)
         for w in (False, True):
             c.setFillColorRGB(*((1, 1, 1) if w else (.1, .1, .1)))
             for r in range(p, q):
                 for x in range(a, b):
                     if white[up[r, x]] == w:
-                        c.drawCentredString((X + (x - a + .5) * CELL) * mm, (Y + (r - p + .5) * CELL) * mm - 1.9, code[up[r, x]])
+                        c.drawCentredString((X + (x - a + .5) * CELL) * mm, (Y + (r - p + .5) * CH) * mm - fs * .35, code[up[r, x]])
         for v in range(a, b + 1):
             m = v % 10 == 0
             c.setStrokeColorRGB(*((0,) * 3 if m else (.35,) * 3)); c.setLineWidth(.9 if m else .15)
             px = X + (v - a) * CELL
-            c.line(px * mm, Y * mm, px * mm, (Y + (q - p) * CELL) * mm)
+            c.line(px * mm, Y * mm, px * mm, (Y + (q - p) * CH) * mm)
             if m and v > a:
-                T(px - CELL / 2, Y - 3.5, str(v), 6.5, 0, 'c'); T(px - CELL / 2, Y + (q - p) * CELL + 1.2, str(v), 6.5, 0, 'c')
+                T(px - CELL / 2, Y - 3.5, str(v), 6.5, 0, 'c'); T(px - CELL / 2, Y + (q - p) * CH + 1.2, str(v), 6.5, 0, 'c')
         for v in range(p, q + 1):
             m = v % 10 == 0
             c.setStrokeColorRGB(*((0,) * 3 if m else (.35,) * 3)); c.setLineWidth(.9 if m else .15)
-            py = Y + (v - p) * CELL
+            py = Y + (v - p) * CH
             c.line(X * mm, py * mm, (X + (b - a) * CELL) * mm, py * mm)
             if m and v > p:
-                T(X - 1.2, py - CELL + .7, str(v), 6.5, 0, 'r')
+                T(X - 1.2, py - CH + .3, str(v), 6.5, 0, 'r')
         T(X, 2.8, '   '.join(f"{q_['code']} {q_['name']}" for q_ in pal), 6.5)
         c.showPage()
     c.save()
@@ -162,14 +168,20 @@ def chart(path, rec, A, picture):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('folder', type=Path)
-    f = ap.parse_args().folder
-    rec = io.load(f)
-    A = io.read_map(f / rec['map']['file'], rec['palette'])
+    ap.add_argument('--version', help='name of an entry under "versions" in carpet.json, for example completed')
+    a = ap.parse_args()
+    f, rec, end = a.folder, io.load(a.folder), ''
+    file = rec['map']['file']
+    if a.version:
+        v = rec['versions'][a.version]
+        file, end = v['file'], '-' + a.version
+        rec['name'] += f' ({a.version})'
+    A = io.read_map(f / file, rec['palette'])
     for d in ('restored', 'chart'):
         (f / d).mkdir(exist_ok=True)
-    pic = restored(A, io.rgb(rec['palette']))
-    Image.fromarray(pic).save(f / 'restored' / 'restored.png')
-    print('chart pages:', chart(f / 'chart' / 'weaving-chart.pdf', rec, A, pic))
+    pic = restored(A, io.rgb(rec['palette']), rec['map'].get('rows_per_column', 1))
+    Image.fromarray(pic).save(f / 'restored' / f'restored{end}.png')
+    print('chart pages:', chart(f / 'chart' / f'weaving-chart{end}.pdf', rec, A, pic))
 
 
 if __name__ == '__main__':

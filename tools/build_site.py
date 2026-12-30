@@ -54,8 +54,12 @@ def page(title, body, up='', script=False):
 '''
 
 
-def web(src, dst, box):
+def web(src, dst, box, org=None):
     im = Image.open(src).convert('RGB')
+    if org and org.get('carpet_box'):  # cut the grey background away, so photo and restoration line up
+        im = im.crop([round(v * im.size[i % 2]) for i, v in enumerate(org['carpet_box'])])
+    if org and org.get('turn'):
+        im = im.rotate(-org['turn'], expand=True)
     im.thumbnail(box, Image.LANCZOS)
     im.save(dst, quality=86, optimize=True)
     return im.size
@@ -72,7 +76,7 @@ def carpet_page(folder, out):
     (d / 'files').mkdir(parents=True)
     comp, att, org = rec.get('computed', {}), rec['attribution'], rec['original']
     photo = folder / org['file']
-    W, H = web(photo, d / 'before.jpg', (1200, 1800))
+    W, H = web(photo, d / 'before.jpg', (1200, 1800), org)
     after = folder / 'restored' / 'restored.png'
     downloads = []
     for sub, label in FILES:
@@ -127,7 +131,7 @@ def carpet_page(folder, out):
         body += f'<section class="steps"><h2>How it was restored</h2>{figs}</section>'
     (d / 'index.html').write_text(page(f"{rec['name']} | Iranic carpets", body, '../', True), encoding='utf-8')
 
-    web(photo, d / 'thumb-before.jpg', (700, 1050))
+    web(photo, d / 'thumb-before.jpg', (700, 1050), org)
     imgs = '<img src="{0}/thumb-before.jpg" alt="">'
     if after.exists():
         web(after, d / 'thumb-after.jpg', (700, 1050))

@@ -89,17 +89,20 @@
   },
   "computed": {
     "files_sha256": {
+      "chart/weaving-chart-completed.pdf": "9d7017f7a5d4ce5bd305898877b471f934bb079b905f6d93a04d77841a5fe829",
       "chart/weaving-chart.pdf": "2f428d8ae351dff906609d4294ebcc087a6bd404c21abb087c6c68f35c322f25",
       "details/birds.jpg": "32e0b51c9910e270282790d1e02f923b2d95395f75d1eb8b111e01c1b62e3573",
       "details/blossoming-tree.jpg": "a929c16759ef84ed6be98ade486eea8748b55edda7bdbbf61f91bd381837e1e3",
       "details/cypress.jpg": "782aaed4a4666e7d3b11183e8bad69a31e01ecf9b2878865e00e24ad897e8801",
       "details/horned-animal.jpg": "8e4cb4fc37c5c7978123da6d132d0bed13cb6457d6bf420019f8a654b763c324",
       "details/lion.jpg": "8cacb1bffcba89df83958ff095ae556acac2df2e59ac5b481a0f64a0850be59e",
+      "map/knot-map-completed.png": "ee26d6be6c111d7c9b06f1865c3dc85a3ca0a223eb263a34420ea65d595055bf",
       "map/knot-map.png": "3a52f9b71df2706afebbefc8f0511c642c52e1846cc4844db5bf154cb05097b0",
       "matched/field-left-half.jpg": "5ba63101951ab8e9b208b1504d63687f0c3fd118af71bf5f832f2684f8187795",
       "matched/field-merged.jpg": "41f47d43b44643d4b8c983705b4ae80c4e267aae696c8df9611578028842cd35",
       "matched/field-right-half-turned.jpg": "ec3d0a26d86ee18e5e85c38ba3494a4679458870a3e6b4084e3e034ac94be946",
       "original/preview.jpg": "ecebed25cd3e6a8ce1542bc38ecd8316780dd3c8175af77af9bc86403bd25798",
+      "restored/restored-completed.png": "b45dc67e79dfe851d3cd6a1fa174cbba8317be7af25164972973dcda04a127f3",
       "restored/restored.png": "cdb5a038c630aa72be5ee21d25d1bb3752d0b6804f2b0a9958fc03ce014689e0"
     },
     "original_dhash": "054d1551393b510d",
@@ -123,5 +126,11 @@
     "mirror_top_bottom": false
   },
   "medium": "Wool and cotton, jufti knot",
-  "dimensions": "89 x 185.5 cm (average)"
+  "dimensions": "89 x 185.5 cm (average)",
+  "versions": {
+    "completed": {
+      "file": "map/knot-map-completed.png",
+      "note": "Lower border added by us: the top border turned over and set at the cut edge. The real one lay further down."
+    }
+  }
 }

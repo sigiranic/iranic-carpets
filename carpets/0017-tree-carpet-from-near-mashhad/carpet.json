@@ -1,7 +1,7 @@
 {
   "id": "0017",
   "name": "Tree carpet from near Mashhad",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/preview.jpg",
     "preview": true,
@@ -13,7 +13,13 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1961.385/1961.385_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1961.385",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0583,
+      0.0224,
+      0.9473,
+      0.9576
+    ]
   },
   "attribution": {
     "origin": "Iran, vicinity of Mashhad (Baluchistan)",
@@ -25,12 +31,81 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#B08A5E"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#9E3425"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1D2747"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#3B2A20"
+    },
+    {
+      "code": "P",
+      "name": "Pink",
+      "hex": "#C9806C"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E2D2A8"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#2F6480"
+    },
+    {
+      "code": "O",
+      "name": "Orange-red",
+      "hex": "#C9492B"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.946,
+    "grid": "Columns are the real ones, followed in the photo. Rows are too faint to follow, so their height (4.85 pixels) is an estimate.",
+    "redrawn_by_rule": [
+      "outermost knots"
+    ]
+  },
   "computed": {
     "files_sha256": {
-      "original/preview.jpg": "4a9668ba3bca6d5c27e279d9758f283efbd465af85025e46a1eb0b2d05a033b1"
+      "chart/weaving-chart.pdf": "3b45af5d58239005712363f52365fc76f5145a33404bdcd15994de56968242a9",
+      "map/knot-map.png": "4c9a9ad0d1402a67713657299d47f74456b4d348d88318e9a0d8db54f9693d8f",
+      "original/preview.jpg": "4a9668ba3bca6d5c27e279d9758f283efbd465af85025e46a1eb0b2d05a033b1",
+      "restored/restored.png": "0b13a53eb9dec1d9a0b75e62733a725fb75b74599eee05bd76894202726f20ad"
     },
-    "original_dhash": "1131716971696971"
-  }
+    "original_dhash": "1131716971696971",
+    "map_sha256": "a1e519193d1751549800fed6694ac449839fbc33675e21f96e5a6216c83ea4e3",
+    "knots_wide": 202,
+    "rows": 621,
+    "knots_total": 125442,
+    "knots_per_colour": {
+      "C": 24986,
+      "R": 26761,
+      "N": 24227,
+      "K": 34759,
+      "P": 3905,
+      "I": 5449,
+      "B": 1057,
+      "O": 4298
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
+  },
+  "medium": "Senna knot; wool, cotton and camel hair",
+  "dimensions": "116.2 x 69.8 cm"
 }

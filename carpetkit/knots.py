@@ -149,3 +149,49 @@ def restore_outline(k, col, line, ground, evidence=.12, core=5):
             k[rim] = line[0]
             done += 1
     return done
+
+
+def between(line):
+    """Knots that lie between line knots both along their row and along their column."""
+    a = np.maximum.accumulate(line, 1) & np.maximum.accumulate(line[:, ::-1], 1)[:, ::-1]
+    b = np.maximum.accumulate(line, 0) & np.maximum.accumulate(line[::-1], 0)[::-1]
+    return a & b
+
+
+def refill_motif(k, light, centre, half, line, colour, rays, lift=6):
+    """Give the body of an outlined motif one wool again, keeping its lighter rays.
+
+    light: brightness of every knot in the photo. centre, half: (row, column).
+    """
+    (r, c), (h, w) = centre, half
+    s = np.s_[max(0, r - h):r + h + 1, max(0, c - w):c + w + 1]
+    b, L = k[s], light[s]
+    body = nd.binary_opening(between(b == line) & (b != line), NB8)
+    lab, n = nd.label(body)
+    if not n:
+        return
+    body = lab == 1 + np.argmax(nd.sum(body, lab, range(1, n + 1)))
+    body = nd.binary_fill_holes(body) & (b != line)
+    base = np.median(L[body])
+    b[body] = np.where(L[body] > base + lift, rays, colour)
+
+
+def flood_ground(k, box, ground, open_to, barriers):
+    """Clean a worn ground: everything of the colours `open_to` that the ground reaches without crossing a barrier."""
+    r0, r1, c0, c1 = box
+    b = k[r0:r1, c0:c1]
+    wall = nd.binary_closing(np.isin(b, barriers), nd.generate_binary_structure(2, 1))
+    lab, n = nd.label(np.isin(b, [ground] + list(open_to)) & ~wall)
+    big = nd.sum(b == ground, lab, range(1, n + 1))
+    b[np.isin(lab, 1 + np.where(big > 400)[0]) & np.isin(b, list(open_to))] = ground
+
+
+def refill_leaks(k, centre, half, line, ground, colour):
+    """After flood_ground: give ground knots enclosed by an outline their own wool back."""
+    (r, c), (h, w) = centre, half
+    b = k[max(0, r - h):r + h + 1, max(0, c - w):c + w + 1]
+    body = nd.binary_opening(between(b == line) & (b != line), NB8)
+    lab, n = nd.label(body)
+    if n:
+        body = lab == 1 + np.argmax(nd.sum(body, lab, range(1, n + 1)))
+        b[body & (b == ground)] = colour

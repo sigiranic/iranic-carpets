@@ -2,7 +2,7 @@
 
 **What is this?** The surviving part of a larger carpet from Northwestern Iran, 1600s, in the Cleveland Museum of Art (1953.128). Lions, cats, deer, long-tailed birds and upside-down animals stand between cypresses and flowering trees on navy. The museum gives the technique as jufti knot in wool and cotton, and the size as 89 x 185.5 cm.
 
-**The bottom is cut.** Flowers stop halfway and there is no lower border. The map shows the piece as it survives.
+**The bottom is cut.** Flowers stop halfway and there is no lower border. The main map shows the piece as it survives. A second version, `completed`, adds a lower border: the top border turned over and set at the cut edge. A complete carpet would have had one, but further down, so its place here is our choice.
 
 ## How it was restored
 

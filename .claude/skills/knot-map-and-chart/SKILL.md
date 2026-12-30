@@ -34,6 +34,17 @@ Zoom in at 5 pixels per knot. Look for faces or other accidental shapes on mirro
 - `shade_by_mean()` gives a large blotchy shape one colour from its average in the photo.
 - `stitch.knot_pitch()` measures thread spacing. Then check the grid: columns divided by threads per cm should give the museum's width.
 
+### Reading the real knots (0016, 0017, 0018)
+
+If a photo has about 3 or more pixels per knot, the pile shows as a faint ripple and `carpetkit/weave.py` can follow it. This beats any chosen grid.
+
+1. `best_pitch()` finds the knot size in pixels. Check it by eye on a crop enlarged 5 times.
+2. `read_carpet()` follows columns and rows and returns one colour per knot. If a straight stripe jumps sideways, the count slipped: check the pitch.
+3. Rows are often too fine to follow. Then give `lines`: points along design lines that should be level. A wrong point shows as a wave.
+4. Knots are rarely square. Store `rows_per_column` in `carpet.json`, and the chart draws them in proportion.
+
+Say in the README which of the two, columns or rows, was followed and which was estimated.
+
 ## Palette
 
 Each colour has a one-letter code, a name and a hex value. Use 8 to 12. Two shades that a weaver cannot tell apart in the basket should be one. The order in `carpet.json` is the colour's number in the map hash, so do not reorder it.
