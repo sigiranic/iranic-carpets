@@ -1,0 +1,32 @@
+{
+  "id": "0024",
+  "name": "Kazak carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://clevelandart.org/art/1989.473",
+    "holder": "The Cleveland Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1989.473/1989.473_print.jpg",
+    "museum_number": "1989.473"
+  },
+  "attribution": {
+    "origin": "The Caucasus, Kazakh region",
+    "date": "1800–1850",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Undyed wool: ground warp; dark brown wool: ground weft; dyed wool (polychrome): Ghiordes knotted pile",
+  "dimensions": "Overall: 219.4 x 154.9 cm (86 3/8 x 61 in.)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "9baab95a5d79ed2c4874e9693100309a2cc4174882c5e7cb7ed9cbe3e07f5efc"
+    },
+    "original_dhash": "1d694d69694d6983"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0021",
+  "name": "Carpet from Dagestan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://clevelandart.org/art/1961.393",
+    "holder": "The Cleveland Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.393/1961.393_print.jpg",
+    "museum_number": "1961.393"
+  },
+  "attribution": {
+    "origin": "Dagestan, 19th-20th century",
+    "date": "19th-20th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Ghiordez knot; wool and cotton",
+  "dimensions": "Average: 151.1 x 106.7 cm (59 1/2 x 42 in.)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "962c8f543f71307b9211a6b1b40fe24683c27931087cd4464efd0871764022d6"
+    },
+    "original_dhash": "7d17171f07070f0f"
+  }
+}

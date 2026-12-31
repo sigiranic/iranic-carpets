@@ -1,0 +1,32 @@
+{
+  "id": "0026",
+  "name": "Millefleurs carpet from Kashmir",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://clevelandart.org/art/1936.17",
+    "holder": "The Cleveland Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1936.17/1936.17_print.jpg",
+    "museum_number": "1936.17"
+  },
+  "attribution": {
+    "origin": "India, Kashmir",
+    "date": "early 1600s",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Pashmina (wool): asymmetrical knot",
+  "dimensions": "Average: 292.7 x 248.9 cm (115 1/4 x 98 in.)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "08529e8fbf04ee82857936e0cc05c0e29fdf164dfde9c00957df2eb0d18ce123"
+    },
+    "original_dhash": "15614d5161415555"
+  }
+}

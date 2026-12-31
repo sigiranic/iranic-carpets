@@ -1,0 +1,32 @@
+{
+  "id": "0020",
+  "name": "Carpet from Azerbaijan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://clevelandart.org/art/1961.383",
+    "holder": "The Cleveland Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.383/1961.383_print.jpg",
+    "museum_number": "1961.383"
+  },
+  "attribution": {
+    "origin": "Azerbaijan",
+    "date": "1890",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "wool and cotton: Ghiordez knot",
+  "dimensions": "Average: 157.5 x 126.4 cm (62 x 49 3/4 in.)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "11962cc00de9dc8f1d76b8da8d29dbb581e021aff7ad507bef30f92a65564fc9"
+    },
+    "original_dhash": "696f733b6d5d4f01"
+  }
+}

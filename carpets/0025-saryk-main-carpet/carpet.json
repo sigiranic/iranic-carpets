@@ -1,0 +1,32 @@
+{
+  "id": "0025",
+  "name": "Saryk main carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://clevelandart.org/art/2006.201",
+    "holder": "The Cleveland Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://openaccess-cdn.clevelandart.org/2006.201/2006.201_print.jpg",
+    "museum_number": "2006.201"
+  },
+  "attribution": {
+    "origin": "Turkmenistan or Afghanistan, Saryk tribe, 19th century",
+    "date": "1870s",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool, silk; 171 symmetrical (Turkish) knots per square inch",
+  "dimensions": "Overall: 257.7 x 250.2 cm (101 7/16 x 98 1/2 in.)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "96fd3b9dd6c363d662daead9bb81c3eacdf5c8f46c5557eb0898d055cd9e6f6e"
+    },
+    "original_dhash": "5d71717d7d7d795d"
+  }
+}

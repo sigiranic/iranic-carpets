@@ -1,0 +1,32 @@
+{
+  "id": "0019",
+  "name": "Small carpet from Shirvan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://clevelandart.org/art/1961.392",
+    "holder": "The Cleveland Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://openaccess-cdn.clevelandart.org/1961.392/1961.392_print.jpg",
+    "museum_number": "1961.392"
+  },
+  "attribution": {
+    "origin": "Iran, Shirvan",
+    "date": "1800s–1960",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool and cotton: Ghiordez knot",
+  "dimensions": "Average: 134.6 x 80 cm (53 x 31 1/2 in.)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "946cb5dbe93d7394a61bb55fbf39e36943ac4972e0662675eb0148326d967988"
+    },
+    "original_dhash": "3b330f1f0f1f494b"
+  }
+}
