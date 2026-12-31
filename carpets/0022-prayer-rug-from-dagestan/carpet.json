@@ -72,8 +72,26 @@
   "dimensions": "Overall: 102.9 x 127 cm (40 1/2 x 50 in.)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "2a47eebbd631f95ae52927a4848257e4cff4b6ed2dc72a1f27566a0ebcdc00e0"
+      "chart/weaving-chart.pdf": "11b302e6fc216c21a55f4033444f300dcec943b93d2a60b077632a0078e79082",
+      "map/knot-map.png": "11b4e31763d488315ec52bba75877116d3177b171319f2225b79ba5adb1ae7eb",
+      "original/photo.jpg": "2a47eebbd631f95ae52927a4848257e4cff4b6ed2dc72a1f27566a0ebcdc00e0",
+      "restored/restored.jpg": "c7b8b7448680874682128e94d3a04b28009c312ff943864b8ea83ab23ecd3bdc"
     },
-    "original_dhash": "114951714d59617d"
+    "original_dhash": "114951714d59617d",
+    "map_sha256": "c757e09c60da5ec816551a78042c77541a0941fdaa551636ed4903e11923d56c",
+    "knots_wide": 301,
+    "rows": 397,
+    "knots_total": 119497,
+    "knots_per_colour": {
+      "I": 33990,
+      "N": 21038,
+      "R": 33975,
+      "G": 9833,
+      "B": 8882,
+      "K": 7466,
+      "Y": 4313
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

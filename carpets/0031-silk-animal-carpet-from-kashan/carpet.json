@@ -1,14 +1,20 @@
 {
   "id": "0031",
   "name": "Silk animal carpet from Kashan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/446642",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP229989.jpg",
-    "museum_number": "446642"
+    "museum_number": "446642",
+    "carpet_box": [
+      0.0547,
+      0.0456,
+      0.9388,
+      0.9544
+    ]
   },
   "attribution": {
     "origin": "Made in probably Kashan Iran",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Crimson",
+      "hex": "#9E2438"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#1F4740"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#F0E2B4"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#CFAE72"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#CDA045"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#C27062"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#87905F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#7B5444"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk (warp, weft, and pile); asymmetrically knotted pile",
   "dimensions": "Rug: L. 94 7/8 in. (241 cm)\r\n         W. 70 1/16 in. (178 cm)\r\nMount: L. 103 1/4 in. (262.3 cm)\r\n             W. 78 in. (198.1 cm)\r\n             D. 3 in. (7.6 cm)\r\n             Wt. 206 lbs. (93.4 kg)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "0945c7763672f3ed643118a4ad4b353ddc921c8c11faa0869709cbf5bd82f2e1"
+      "chart/weaving-chart.pdf": "c4235c16bae95f58ca6c24498ea388eb2d75cc7c112fec099177038c94a9c559",
+      "map/knot-map.png": "d27d9f84ba4116cd50aaf394084a8a070967ed3a22c17503b68d0d22bef08062",
+      "original/photo.jpg": "0945c7763672f3ed643118a4ad4b353ddc921c8c11faa0869709cbf5bd82f2e1",
+      "restored/restored.jpg": "74f0e5b8e7b3b1eb937855dd70725a6fe3da83e1103f350e91436b93b9bea7cc"
     },
-    "original_dhash": "49494d352d0d4551"
+    "original_dhash": "49494d352d0d4551",
+    "map_sha256": "2df04bd7f5e47908e3021732acd973345b53cb28d205588de2b3dde6f763d1b5",
+    "knots_wide": 842,
+    "rows": 1137,
+    "knots_total": 957354,
+    "knots_per_colour": {
+      "R": 365610,
+      "G": 213126,
+      "I": 121608,
+      "C": 74920,
+      "Y": 124967,
+      "P": 11790,
+      "S": 37714,
+      "W": 7619
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

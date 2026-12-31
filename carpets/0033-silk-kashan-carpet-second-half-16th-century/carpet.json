@@ -1,14 +1,20 @@
 {
   "id": "0033",
   "name": "Silk Kashan carpet, second half 16th century",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/446636",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP239788.jpg",
-    "museum_number": "446636"
+    "museum_number": "446636",
+    "carpet_box": [
+      0.0284,
+      0.0068,
+      0.9857,
+      0.9903
+    ]
   },
   "attribution": {
     "origin": "Made in probably Kashan Iran",
@@ -19,14 +25,81 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "C",
+      "name": "Camel gold",
+      "hex": "#D2A766"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EFDDB2"
+    },
+    {
+      "code": "N",
+      "name": "Blue-black",
+      "hex": "#182D3A"
+    },
+    {
+      "code": "R",
+      "name": "Crimson",
+      "hex": "#96313A"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#A07A4A"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#4A6B4D"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#2E557C"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#C68370"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "Design grid: one knot is 3.6 photo pixels. Not a count of the original knots.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk (warp, weft, and pile), metal wrapped thread; asymmetrically knotted pile",
   "dimensions": "Mount Dimensions: L. 105 1/2 in. (268 cm)\r\n         W. 76 1/2 in. (194.3 cm)\r\nWeight in mount: 555 lbs (251.7 kg)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "452989aa542a0f850644cd650ddf6a8c8bf60b3277c899028028512a0bb25364"
+      "chart/weaving-chart.pdf": "6e00f54b5e8edbea2dc214c70dba5cf434ccb8e9a76f2bc4f3349c46c1c5d317",
+      "map/knot-map.png": "470c87ed6c6fb32239d74f6f966e2eedfad0a8b046aacf76aa6fba52e7b44452",
+      "matched/left-half.jpg": "318437b024249ee302364cfb3417e7bdf30cba89d324a4c882b6cd5eb5f36e6e",
+      "matched/merged-half.jpg": "a360e606d91d7db362a6a7f4acfe0f0be084a9504d536e7d213f017f024058c4",
+      "matched/right-half-turned.jpg": "a486907743b4af1a89b36406105f89c8fa8bea5b740597593a98e065f6b4a2fa",
+      "original/photo.jpg": "452989aa542a0f850644cd650ddf6a8c8bf60b3277c899028028512a0bb25364",
+      "restored/restored.jpg": "ccf566f049b1a0b10a7e75e95c339fe210db9afcc1789355ddb0ad4d45ab88f0"
     },
-    "original_dhash": "2d4c0d4d5d4d4d41"
+    "original_dhash": "2d4c0d4d5d4d4d41",
+    "map_sha256": "5126babc0bd8e9159b2676bffc5629e6d73c26d67f0b671c243d1233014edd31",
+    "knots_wide": 751,
+    "rows": 1093,
+    "knots_total": 820843,
+    "knots_per_colour": {
+      "C": 145398,
+      "I": 220387,
+      "N": 118729,
+      "R": 181663,
+      "W": 53441,
+      "G": 42208,
+      "B": 35180,
+      "P": 23837
+    },
+    "mirror_left_right": true,
+    "mirror_top_bottom": false
   }
 }

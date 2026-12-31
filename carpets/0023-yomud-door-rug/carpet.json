@@ -68,8 +68,25 @@
   "dimensions": "Overall: 183 x 142 cm (72 1/16 x 55 7/8 in.)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "628abbd8d85745c3ab1adef140d79ab21e8be44595d2edd6c5dd75a3a6bafc22"
+      "chart/weaving-chart.pdf": "d1c97dfccf7d45be512a95471b117ad9e5c13ef9be2af8395832245207337ffb",
+      "map/knot-map.png": "57a88297dfc16fd56c30d30cd7814e997a0e56be64993add20fe4882bc964773",
+      "original/photo.jpg": "628abbd8d85745c3ab1adef140d79ab21e8be44595d2edd6c5dd75a3a6bafc22",
+      "restored/restored.jpg": "e372a9eed1182313cb11a3aa814599d7b2fe6b381cc3fcf6e2ffd53d964d0962"
     },
-    "original_dhash": "795113515513515d"
+    "original_dhash": "795113515513515d",
+    "map_sha256": "bd430c99dad3c7ed4b56c440d237137941c738fbd6865eba03c52d2eaa246f7b",
+    "knots_wide": 432,
+    "rows": 755,
+    "knots_total": 326160,
+    "knots_per_colour": {
+      "M": 166854,
+      "N": 44261,
+      "R": 54081,
+      "I": 39177,
+      "G": 10707,
+      "P": 11080
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

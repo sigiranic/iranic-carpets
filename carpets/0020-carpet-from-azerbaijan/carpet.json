@@ -72,8 +72,26 @@
   "dimensions": "Average: 157.5 x 126.4 cm (62 x 49 3/4 in.)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "11962cc00de9dc8f1d76b8da8d29dbb581e021aff7ad507bef30f92a65564fc9"
+      "chart/weaving-chart.pdf": "2911bd84e4cdbf68007e03758c20d12c2f40b76f380f559f9802c5fef4b0f040",
+      "map/knot-map.png": "92a34dfaadb9b4ea8525843553b7598ff8c83843c2c34c270873d1b6c363c465",
+      "original/photo.jpg": "11962cc00de9dc8f1d76b8da8d29dbb581e021aff7ad507bef30f92a65564fc9",
+      "restored/restored.jpg": "aed8cb23307300063948dbf702b854aefdedc6f487101cc3d496c4b201921e6e"
     },
-    "original_dhash": "696f733b6d5d4f01"
+    "original_dhash": "696f733b6d5d4f01",
+    "map_sha256": "18e6f52f3e51cf5a91ce30624d9142b00f760401f28acf2ecb030d38705a2cd1",
+    "knots_wide": 448,
+    "rows": 703,
+    "knots_total": 314944,
+    "knots_per_colour": {
+      "N": 84710,
+      "I": 54603,
+      "C": 39881,
+      "K": 59250,
+      "R": 67109,
+      "O": 5474,
+      "B": 3917
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

@@ -51,6 +51,10 @@
   "met-vase": [
    "Vase Carpet, The Met 452187",
    "https://www.metmuseum.org/art/collection/search/452187"
+  ],
+  "cma-tree": [
+   "Carpet, Cleveland Museum of Art 1961.383",
+   "https://www.clevelandart.org/art/1961.383"
   ]
  },
  "pages": [
@@ -234,14 +238,23 @@
        120
       ]
      ]
+    },
+    {
+     "name": "Bota",
+     "text": "A leaf with a curved tip, known in the West as the paisley. Here in an angular village style, on a rug from Dagestan.",
+     "source": "iranica-designs",
+     "crops": [
+      [
+       "0021",
+       114,
+       262,
+       145,
+       324
+      ]
+     ]
     }
    ],
    "wanted": [
-    {
-     "name": "Bota",
-     "where": "A leaf with a curved tip, known in the West as the paisley.",
-     "source": "iranica-designs"
-    },
     {
      "name": "Sickle leaf",
      "where": "Long and toothed. In the herātī pattern it is called māhī, the fish.",
@@ -273,6 +286,20 @@
       [
        "0009",
        "lions-and-stags.jpg"
+      ]
+     ]
+    },
+    {
+     "name": "Deer",
+     "text": "Two stand under a fruit tree, one on each side of the trunk.",
+     "source": "cma-tree",
+     "crops": [
+      [
+       "0020",
+       100,
+       488,
+       186,
+       602
       ]
      ]
     },
@@ -373,6 +400,20 @@
      ]
     },
     {
+     "name": "Fruit tree",
+     "text": "One tree fills the whole field, with birds in it and deer below.",
+     "source": "cma-tree",
+     "crops": [
+      [
+       "0020",
+       72,
+       64,
+       362,
+       628
+      ]
+     ]
+    },
+    {
      "name": "Palm",
      "text": "A scaled trunk under drooping leaves, on a carpet probably from Lahore.",
      "source": "lahore",
@@ -412,14 +453,25 @@
    "title": "Fruits",
    "ground": "#8c3f17",
    "ink": "#fff3da",
-   "intro": "Fruit can be in the picture and in the wool: pomegranate rind is also a yellow dye. We have no clear fruit in our photos yet.",
-   "items": [],
-   "wanted": [
+   "intro": "Fruit can be in the picture and in the wool: pomegranate rind is also a yellow dye.",
+   "items": [
     {
-     "name": "Pomegranate on the tree",
-     "where": "Ripe fruit among birds and hunting animals.",
-     "source": "chelsea"
-    },
+     "name": "Pomegranate",
+     "fa": "anār",
+     "text": "Round, with its crown pointing down because it hangs. The tree on this rug from Azerbaijan is full of them. The museum page does not name the fruit, so this is our reading.",
+     "source": "cma-tree",
+     "crops": [
+      [
+       "0020",
+       85,
+       258,
+       126,
+       320
+      ]
+     ]
+    }
+   ],
+   "wanted": [
     {
      "name": "Pomegranate in the dye pot",
      "where": "The rind, pūst-e anār, gives yellow.",

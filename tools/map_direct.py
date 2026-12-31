@@ -14,6 +14,7 @@ settings.json
   trim          knots to cut off: [top, right, bottom, left], for fringes and woven ends
   flecks        [[from letters, to letter, largest size, share], ...] worn spots given back to the ground
   areas         the same, inside [left, top, right, bottom] in knots of the finished map
+  dark          true if the ground is nearly black, so that only the studio background is cut away
   smallest      stray patches below this size take their neighbours' colour (default 2)
   from_edge     [[letters, to letter, largest], ...] patches touching the rim, where the woven end shows
   edge          letter for the outermost knot line (optional)
@@ -88,7 +89,8 @@ def build(folder):
     if not s.get('follow_rows', True) and not lines:
         h, w = im.shape[:2]
         lines = [[(0, y), (w, y)] for y in (0, h)]
-    knots, inside, X, Y = read_carpet(im, lab, s['column'], s['row'], lines, fill=True, straight=not s.get('follow_columns', True))
+    knots, inside, X, Y = read_carpet(im, lab, s['column'], s['row'], lines, fill=True, straight=not s.get('follow_columns', True),
+                                      mask=~background(lab) if s.get('dark') else None)
     c = nearest(knots, inside, anchors)
     c[cv2.remap(background(lab).astype(np.float32), np.float32(X), np.float32(Y), cv2.INTER_LINEAR, borderValue=1) > .3] = -1
     c, (top, left) = square_up(c)

@@ -64,11 +64,12 @@ def build(out, single=False):
             sys.exit(f'{name}: crop {c} lies outside carpet {no}')
         px = io.rgb(rec['palette'])[m[y0:y1, x0:x1]]
         k = max(2, min(9, 420 // max(px.shape[:2])))
+        q = rec['map'].get('rows_per_column', 1)
         file = f'{no}-{x0}-{y0}-{x1}-{y1}.png'
-        Image.fromarray(px).resize((px.shape[1] * k, px.shape[0] * k), 0).save(d / 'img' / file, optimize=True)
+        Image.fromarray(px).resize((px.shape[1] * k, round(px.shape[0] * k / q)), 0).save(d / 'img' / file, optimize=True)
         to = 'https://github.com/sigiranic/iranic-carpets/tree/main/carpets/' + folder.name if single else f'../{folder.name}/'
         return (f'<a href="{to}" title="Carpet {no}: columns {x0 + 1} to {x1}, rows {m.shape[0] - y1 + 1} to {m.shape[0] - y0}">'
-                f'<img src="img/{file}" width="{px.shape[1] * k}" height="{px.shape[0] * k}" alt="{e(name)}, cropped from carpet {no}"></a>')
+                f'<img src="img/{file}" width="{px.shape[1] * k}" height="{round(px.shape[0] * k / q)}" alt="{e(name)}, cropped from carpet {no}"></a>')
 
     def section(p):
         b = f'<div class="head"><h1>{e(p["title"])}</h1><p>{e(p["intro"])}</p></div>'

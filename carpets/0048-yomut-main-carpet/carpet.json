@@ -1,14 +1,20 @@
 {
   "id": "0048",
   "name": "Yomut main carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/447506",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP330891.jpg",
-    "museum_number": "447506"
+    "museum_number": "447506",
+    "carpet_box": [
+      0.0545,
+      0.029,
+      0.9501,
+      0.9632
+    ]
   },
   "attribution": {
     "origin": "Attributed to Central Asia Western Turkmenistan",
@@ -19,14 +25,67 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "M",
+      "name": "Madder brown",
+      "hex": "#74302A"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#A3242C"
+    },
+    {
+      "code": "N",
+      "name": "Blue-black",
+      "hex": "#1F2C3C"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EADBB8"
+    },
+    {
+      "code": "O",
+      "name": "Salmon",
+      "hex": "#C67A55"
+    },
+    {
+      "code": "G",
+      "name": "Teal",
+      "hex": "#33605F"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.292,
+    "grid": "Columns are the real ones, followed in the photo. Row height is an estimate.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
   "dimensions": "H. 130 1/2 in. (331.5 cm)\r\nW. 65 in. (191.8 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "434ca068c92d5c2ae49c4b1fa9eee139a66d3984e96978da2e91e199f1d272a4"
+      "chart/weaving-chart.pdf": "22932e7ce709598a4ea375b22ea27c37dfa64ef5be9e67bec73012606cda3e6b",
+      "map/knot-map.png": "9e686453b4862b59361815c93ca1120d77010ef4d145b300b835715796d7e09b",
+      "original/photo.jpg": "434ca068c92d5c2ae49c4b1fa9eee139a66d3984e96978da2e91e199f1d272a4",
+      "restored/restored.jpg": "a294b05b4efc30adcf5a47fa237b8bf8343caa821aa6a08b33abfcd8c07d4f92"
     },
-    "original_dhash": "5923331b23272f41"
+    "original_dhash": "5923331b23272f41",
+    "map_sha256": "4124c851eecac06af2e687da982ed6a84fcbedcf0e4cb3d5c72bce7bcf35277b",
+    "knots_wide": 542,
+    "rows": 1417,
+    "knots_total": 768014,
+    "knots_per_colour": {
+      "M": 423504,
+      "R": 75722,
+      "N": 146653,
+      "I": 84709,
+      "O": 31746,
+      "G": 5680
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

@@ -29,8 +29,9 @@ def classify(u, anchors, outline=None, line=6, max_red=17):
     ref = np.float32([a[1:] for a in anchors])
     lb = np.array([a[0] for a in anchors])
     # hue counts more than brightness: wear changes brightness first
-    d = ((s[:, :, None] - ref[None, None]) ** 2 * np.float32([1, 1.3, 1.6])).sum(-1)
-    c = lb[d.argmin(-1)]
+    # in strips, because large carpets would need several gigabytes at once
+    c = np.concatenate([lb[((q[:, :, None] - ref[None, None]) ** 2 * np.float32([1, 1.3, 1.6])).sum(-1).argmin(-1)]
+                        for q in np.array_split(s, max(1, len(s) // 200))])
     if outline is not None:
         c[(dark_lines(u) > line) & (redness(u) < max_red)] = outline
     return c

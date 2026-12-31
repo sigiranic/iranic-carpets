@@ -1,7 +1,7 @@
 {
   "id": "0011",
   "name": "Royal carpet with silk and metal thread",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1926.533/1926.533_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1926.533",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.084,
+      0.0497,
+      0.9303,
+      0.8556
+    ]
   },
   "attribution": {
     "origin": "Iran, Isfahan, Safavid period",
@@ -24,12 +30,93 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "O",
+      "name": "Orange",
+      "hex": "#DE8238"
+    },
+    {
+      "code": "A",
+      "name": "Apricot",
+      "hex": "#E8AC74"
+    },
+    {
+      "code": "V",
+      "name": "Silver taupe",
+      "hex": "#A0907C"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#4A6B38"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#A2A070"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#452E1E"
+    },
+    {
+      "code": "Y",
+      "name": "Yellow",
+      "hex": "#D3AC45"
+    },
+    {
+      "code": "W",
+      "name": "Copper brown",
+      "hex": "#96622F"
+    },
+    {
+      "code": "I",
+      "name": "Cream",
+      "hex": "#EBD5A8"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#3F6474"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "Design grid: one knot is 3.2 photo pixels. Not a count of the original knots.",
+    "redrawn_by_rule": [
+      "upper half: a turned copy of the lower half, because the fringe hides the top border"
+    ]
+  },
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "89e5bf57933287b90e1bd838972aefd74cddb16de6a23619ef8aef6bca066b12"
+      "chart/weaving-chart.pdf": "ea414db92161f8ed06ba33b15d5afb803404ef5c2e2e6811f76da06edfcff719",
+      "map/knot-map.png": "095be87a88de85199c18c5fa67308a88b07862d3dc124a0e6e68c6a771dbe1f5",
+      "matched/left-half.jpg": "6df41bd3c2fb9c84448a252b8c92f0ba53230cd6332cff683eb25a64d6e25fa8",
+      "matched/merged-half.jpg": "662ead50c62ccdf6715bb286a6172dee4f80b4c7bdf93a3f3abb0d9eab5bfbef",
+      "matched/right-half-turned.jpg": "9c0aad7d28c5b53231ebd61d944a1dccd40b97ad4b5fc57a3bd62c79457c2bf3",
+      "original/photo.jpg": "89e5bf57933287b90e1bd838972aefd74cddb16de6a23619ef8aef6bca066b12",
+      "restored/restored.jpg": "fe906a7eac0cc8a2701e7fc14be26e74e2c2ad70303ccea67473c9099524c3a2"
     },
-    "original_dhash": "4155615571514931"
+    "original_dhash": "4155615571514931",
+    "map_sha256": "4d7bd5099fae72cb942cd1c4115ab22e1b61d07409da511b3d66140a1086c395",
+    "knots_wide": 593,
+    "rows": 855,
+    "knots_total": 507015,
+    "knots_per_colour": {
+      "O": 84154,
+      "A": 50584,
+      "V": 94021,
+      "G": 54654,
+      "S": 18396,
+      "K": 66160,
+      "Y": 43584,
+      "W": 52816,
+      "I": 24130,
+      "B": 18516
+    },
+    "mirror_left_right": true,
+    "mirror_top_bottom": true
   }
 }

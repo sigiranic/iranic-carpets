@@ -1,14 +1,20 @@
 {
   "id": "0040",
   "name": "Star Kazak carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/447483",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP328920.jpg",
-    "museum_number": "447483"
+    "museum_number": "447483",
+    "carpet_box": [
+      0.0354,
+      0.0547,
+      0.9631,
+      0.9585
+    ]
   },
   "attribution": {
     "origin": "Attributed to present-day Azerbaijan",
@@ -19,14 +25,61 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "K",
+      "name": "Black-brown",
+      "hex": "#231C1D"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E8D8B0"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#9A2028"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#B98D58"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#24355A"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.065,
+    "grid": "Design grid with a likely knot size. Single knots are not visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft, and pile); symmetrically knotted pile",
   "dimensions": "L. 74 in.  (188 cm)\r\nW.  64 in.  (162.6 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "a14cd6644adc4e18ba1ddc1e2ecd072e0161cc583c8c458763bb0ce22e7c01e5"
+      "chart/weaving-chart.pdf": "92bf2462bea26252116de54c625beb14270f03885493534cd7bae2608ec4cddd",
+      "map/knot-map.png": "c22cd2d3ad869b12b5040a20dceb3ffc7897600c57d27939f57a2365400ff3a5",
+      "original/photo.jpg": "a14cd6644adc4e18ba1ddc1e2ecd072e0161cc583c8c458763bb0ce22e7c01e5",
+      "restored/restored.jpg": "0998c393c464dcf3433a005d5363b07a97c353b9383bae7d58d16c0f19c7a1e0"
     },
-    "original_dhash": "5137694b4d292b37"
+    "original_dhash": "5137694b4d292b37",
+    "map_sha256": "f5afe0dea1875386799766dc83ca4590b7d028a4bfe9675b0d8e793e43754bc2",
+    "knots_wide": 473,
+    "rows": 563,
+    "knots_total": 266299,
+    "knots_per_colour": {
+      "K": 83822,
+      "I": 57266,
+      "R": 71718,
+      "C": 28817,
+      "N": 24676
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

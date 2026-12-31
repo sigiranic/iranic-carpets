@@ -1,14 +1,20 @@
 {
   "id": "0045",
   "name": "Dragon carpet from Azerbaijan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/447485",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DT5442.jpg",
-    "museum_number": "447485"
+    "museum_number": "447485",
+    "carpet_box": [
+      0.0428,
+      0.0474,
+      0.9649,
+      0.8473
+    ]
   },
   "attribution": {
     "origin": "Made in present-day Azerbaijan",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Brick orange",
+      "hex": "#BE5330"
+    },
+    {
+      "code": "Y",
+      "name": "Yellow",
+      "hex": "#D39A2C"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#3A241E"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E4D6AC"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#6B7441"
+    },
+    {
+      "code": "B",
+      "name": "Pale blue-green",
+      "hex": "#8CA09A"
+    },
+    {
+      "code": "N",
+      "name": "Slate blue",
+      "hex": "#36455E"
+    },
+    {
+      "code": "P",
+      "name": "Peach",
+      "hex": "#D59269"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.347,
+    "grid": "Columns follow the photo, row height is an estimate. The original is soumak brocade, not knotted.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft and pile), supplementary weft brocaded (soumak)",
   "dimensions": "Rug with fringe: H. 141 in. (358.1 cm)\r\n                             W. 87 1/2 in. (222.3 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "2d11bbba2ada5b58180be2cf1dc0276b722595396c3bb0d77c8eccdae69cdc0f"
+      "chart/weaving-chart.pdf": "ade622c1ee0cdda5797df1e1510d29b267bbf026a3bbdfcd31bb6de84100ee3f",
+      "map/knot-map.png": "598e7df707c0b6bd864362528252cd5f96044061fd6afcae33545a35114031a6",
+      "original/photo.jpg": "2d11bbba2ada5b58180be2cf1dc0276b722595396c3bb0d77c8eccdae69cdc0f",
+      "restored/restored.jpg": "44dd4063ba0c819525d1cd2dde63cf8b192ac7d4983f18526546b92bfc1e82ef"
     },
-    "original_dhash": "1149673119676763"
+    "original_dhash": "1149673119676763",
+    "map_sha256": "eae958998a08f6445d764a277d8a01afb977119af6574fe69402024066c40ec5",
+    "knots_wide": 474,
+    "rows": 828,
+    "knots_total": 392472,
+    "knots_per_colour": {
+      "R": 102243,
+      "Y": 89132,
+      "K": 95945,
+      "I": 36364,
+      "G": 26294,
+      "B": 18571,
+      "N": 15720,
+      "P": 8203
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

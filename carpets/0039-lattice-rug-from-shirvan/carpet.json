@@ -1,14 +1,21 @@
 {
   "id": "0039",
   "name": "Lattice rug from Shirvan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/447472",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP331440.jpg",
-    "museum_number": "447472"
+    "museum_number": "447472",
+    "turn": 90,
+    "carpet_box": [
+      0.0461,
+      0.0451,
+      0.9572,
+      0.9535
+    ]
   },
   "attribution": {
     "origin": "Attributed to Shirvan Azerbaijan",
@@ -19,14 +26,73 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "K",
+      "name": "Black-brown",
+      "hex": "#2A211C"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E6D6AE"
+    },
+    {
+      "code": "T",
+      "name": "Tan rose",
+      "hex": "#B58562"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#97262B"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#C08A3C"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#3F6B82"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#4B6242"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.875,
+    "grid": "The real knots: columns and rows were followed one by one in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
   "dimensions": "H. 57 in. (144.8 cm)\r\nW. 42 in. (106.7 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "11c2b20d7ce7d2d8fbcdc49931b965e0b7aa3368774091649384d46420802385"
+      "chart/weaving-chart.pdf": "d58c00b79fb0cf9aeec5fb12f4f5ccb74fbeb630fc6aa9493b526330ff0da40a",
+      "map/knot-map.png": "e51c689397e9e8d2b9d2187bf6365f689455ed02d48881bf672c569fa60f5ce1",
+      "original/photo.jpg": "11c2b20d7ce7d2d8fbcdc49931b965e0b7aa3368774091649384d46420802385",
+      "restored/restored.jpg": "18d1973a10bfce38e0b01497dfac5ff194eb8d2944c0f2557816825a50564252"
     },
-    "original_dhash": "455d555d555d555d"
+    "original_dhash": "455d555d555d555d",
+    "map_sha256": "acda7501753e86a088055b3997fc6bbec4ff84cf239e0354830f83a5f14929bb",
+    "knots_wide": 345,
+    "rows": 894,
+    "knots_total": 308430,
+    "knots_per_colour": {
+      "K": 161411,
+      "I": 70830,
+      "T": 11270,
+      "R": 43934,
+      "Y": 10264,
+      "B": 6376,
+      "G": 4345
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

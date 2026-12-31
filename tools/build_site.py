@@ -79,12 +79,15 @@ def carpet_page(folder, out):
     photo = folder / org['file']
     if shown:
         W, H = web(photo, d / 'before.jpg', (1200, 1800), org)
-    after = folder / 'restored' / 'restored.png'
+    after = next((q for q in (folder / 'restored').glob('restored.*')), folder / 'restored' / 'restored.jpg')
     downloads = []
     for sub, label in FILES:
         if sub == 'original' and not shown:
             continue
         for p in sorted((folder / sub).glob('*')) if (folder / sub).is_dir() else []:
+            if sub == 'original':  # the full photos stay on GitHub, or the site would grow past its limit
+                downloads.append(f'<li><a href="{REPO}/raw/main/{e(p.relative_to(ROOT).as_posix())}">{label}<span>{p.suffix[1:].upper()}, {size(p)}</span></a></li>')
+                continue
             name = f"{folder.name}-{p.name}"
             shutil.copyfile(p, d / 'files' / name)
             if sub == 'original' and org.get('preview'):
@@ -118,10 +121,10 @@ def carpet_page(folder, out):
 
     layers = {}
     if shown:
-        web(photo, d / 'zoom-photo.jpg', (2800, 3800), org)
+        web(photo, d / 'zoom-photo.jpg', (2200, 3000), org)
         layers['photo'] = ('Photo', 'zoom-photo.jpg')
     if after.exists():
-        web(after, d / 'zoom-restored.jpg', (2800, 3800))
+        web(after, d / 'zoom-restored.jpg', (2200, 3000))
         layers['restored'] = ('Restored', 'zoom-restored.jpg')
     if rec.get('map'):
         shutil.copyfile(folder / rec['map']['file'], d / 'map.png')

@@ -1,7 +1,7 @@
 {
   "id": "0005",
   "name": "Garden carpet from Kurdistan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP217878.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "447583",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0255,
+      0.0215,
+      0.9828,
+      0.9836
+    ]
   },
   "attribution": {
     "origin": "Made in Iran, Kurdistan",
@@ -24,13 +30,86 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1A2138"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#3A5F6E"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#3F5E48"
+    },
+    {
+      "code": "T",
+      "name": "Teal green",
+      "hex": "#6D9384"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#99342C"
+    },
+    {
+      "code": "P",
+      "name": "Brown rose",
+      "hex": "#A6705C"
+    },
+    {
+      "code": "K",
+      "name": "Brown",
+      "hex": "#4A322A"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E5D8B4"
+    },
+    {
+      "code": "C",
+      "name": "Olive tan",
+      "hex": "#A5946C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "grid": "Design grid: one knot is 3.6 photo pixels. Not a count of the original knots.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
+      "chart/weaving-chart.pdf": "191a6322af1f3731debf31db9d4f29a363f1ebe7b58a295d89f282bde91be56c",
       "details/plants.jpg": "c3d9c0e31e13f8775abc6bedc7463f6be257bfa5f751ea9029e0d1c22976fab4",
-      "original/photo.jpg": "d40da229175cfedf7309bf3aa011710858e2fd04516569efccb4d82cf4825678"
+      "map/knot-map.png": "4041dd1e78a4f2b0be8c40b587bd54169a9ca2c66c84ff29f6c1fc3dbc0e1d28",
+      "matched/left-half.jpg": "265e765395eeb229fdfeef8ffd8fecfea33fa5c44d685ff05505f7d775ffe3b0",
+      "matched/merged-half.jpg": "432c88db596ccad80e60ba6450aab9a80a459cdaeb8c1251fa93e624bafedc07",
+      "matched/right-half-turned.jpg": "5b9289b9789e0bdaa2a2724491d56ce30dc0f1d62a75bd4d5d380dd2239d080a",
+      "original/photo.jpg": "d40da229175cfedf7309bf3aa011710858e2fd04516569efccb4d82cf4825678",
+      "restored/restored.jpg": "ebbff4e14942ffeda390b1f06ddaed6ed2e5fe7972dc8fdbcaf7b70cf611a457"
     },
-    "original_dhash": "1313132b2b171717"
+    "original_dhash": "1313132b2b171717",
+    "map_sha256": "dbcfb521e8002861f5b6fd0afdbc53971d75eb470ae876543a34be3bb7807e0e",
+    "knots_wide": 631,
+    "rows": 1053,
+    "knots_total": 664443,
+    "knots_per_colour": {
+      "N": 204921,
+      "B": 31024,
+      "G": 12036,
+      "T": 63443,
+      "R": 155230,
+      "P": 41963,
+      "K": 8709,
+      "I": 116368,
+      "C": 30749
+    },
+    "mirror_left_right": true,
+    "mirror_top_bottom": false
   }
 }

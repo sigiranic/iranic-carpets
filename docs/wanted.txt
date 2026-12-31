@@ -31,3 +31,24 @@ met 447504 Tekke main carpet
 met 447506 Yomut main carpet
 met 447079 Fragment of a floral carpet
 met 446643 Niche carpet fragment from Kashmir or Lahore
+# From The Met: Iran first
+met 447524 Gabbeh from western Iran
+met 452193 Senneh prayer rug
+met 451894 Pictorial silk carpet from Iran
+met 451470 Silk Kashan carpet, 16th century, second piece
+met 450506 Tapestry carpet, probably Kashan
+met 448586 Tapestry carpet, probably Kashan, second piece
+met 451184 Floral and cloudband carpet
+met 451375 Silk carpet dated 1863
+met 447526 Vase carpet, Isfahan or Kerman
+met 447534 Shrub carpet
+met 450528 Portuguese carpet with ships
+met 451028 The Doria carpet
+met 452186 Fragment with cartouche border
+met 452190 Blue-ground fragment with floral vines, Kirman
+met 447528 Harshang carpet fragment
+met 447525 Northwest Persian medallion fragment
+met 829962 Shrub carpet fragment
+met 453323 Khurasan carpet fragment
+met 448423 Garden carpet fragment
+met 451348 Vase-technique carpet with cartouches

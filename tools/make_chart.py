@@ -180,7 +180,7 @@ def main():
     for d in ('restored', 'chart'):
         (f / d).mkdir(exist_ok=True)
     pic = restored(A, io.rgb(rec['palette']), rec['map'].get('rows_per_column', 1))
-    Image.fromarray(pic).save(f / 'restored' / f'restored{end}.png')
+    Image.fromarray(pic).save(f / 'restored' / f'restored{end}.jpg', quality=88, optimize=True)
     print('chart pages:', chart(f / 'chart' / f'weaving-chart{end}.pdf', rec, A, pic))
 
 

@@ -1,14 +1,20 @@
 {
   "id": "0044",
   "name": "Geometric medallion carpet, probably Kuba",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/447487",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP170529.jpg",
-    "museum_number": "447487"
+    "museum_number": "447487",
+    "carpet_box": [
+      0.0594,
+      0.0261,
+      0.9566,
+      0.9741
+    ]
   },
   "attribution": {
     "origin": "Attributed to probably Kuba present-day Azerbaijan",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A94A38"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#3B2C22"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E3D5B0"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#26364F"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#46697A"
+    },
+    {
+      "code": "Y",
+      "name": "Yellow",
+      "hex": "#C9A257"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#66774E"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#7C5B3E"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.264,
+    "grid": "One square is one soumak wrap, followed in the photo. The original is flat-woven, not knotted.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft); sumak",
   "dimensions": "Textile: L. 120 in. (304.8 cm)\r\n             W. 74 in. (188 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "0c4c4268ad719efe485aff0593d15950a58c96ac6450f2b9f36e96b4d392834b"
+      "chart/weaving-chart.pdf": "dd1cb5f7775ced045fcf6dedd37c02d9c31cdaa406c0443f032c3a5d1a2e8c2c",
+      "map/knot-map.png": "f4beb4508a5c6f62b1539ae4bcd8657ccf72cf96712039eb1be5ef6cca861ce6",
+      "original/photo.jpg": "0c4c4268ad719efe485aff0593d15950a58c96ac6450f2b9f36e96b4d392834b",
+      "restored/restored.jpg": "920574d9f772b1ddb1c3d991d0c994ed5cbb94b5e17478e867859f217205d6e8"
     },
-    "original_dhash": "4545594545694d55"
+    "original_dhash": "4545594545694d55",
+    "map_sha256": "6fb8005f5e6cd63b784c3bbd146f5b5a329f65d03d7bf3820eb43944ef3241eb",
+    "knots_wide": 602,
+    "rows": 1282,
+    "knots_total": 771764,
+    "knots_per_colour": {
+      "R": 204276,
+      "K": 142932,
+      "I": 179031,
+      "N": 51629,
+      "B": 39266,
+      "Y": 67786,
+      "G": 49492,
+      "W": 37352
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }
