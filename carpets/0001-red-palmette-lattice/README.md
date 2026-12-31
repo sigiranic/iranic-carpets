@@ -2,9 +2,11 @@
 
 **What is this?** A long, worn pile carpet. Large palmettes and rosettes sit on a pale vine lattice over a red field, inside a navy border of cross-shaped flowers.
 
-**Where is it from?** Not confirmed. Red carpets with palmettes on scrolling vines were made in both Iran and India, and later workshops copied them. We have one photo of the front, which cannot settle origin or age. A photo of the back, the knot type and the foundation would help. Similar pieces to compare are listed in `carpet.json`.
+**Where is it from?** The dealer Nazmiyal Antique Rugs in New York offers it as no. 73642: a Persian rug in Isfahan style, handwoven in the 17th century, in the Safavid era. That is the seller's own attribution. Nobody independent has confirmed it here. Red carpets with palmettes on vines were also made in India and copied later, so the knot type, the back and a dye test would still help.
 
-**Where is the photo from?** Unknown. Source, owner and rights still need to be filled in.
+**How big is it?** 155 x 234 cm (5 ft 1 in x 7 ft 8 in). Our map is 693 x 1,023 knots, so weaving at about 44 knots per 10 cm both ways gives the original size.
+
+**Where is the photo from?** [The dealer's page](https://nazmiyalantiquerugs.com/rare-17th-century-antique-persian-rug-floral-masterpiece-from-the-safavid-era-73642/). All rights are reserved and the page prohibits republishing its images, so the website does not show the photo or crops of it.
 
 ## The files
 

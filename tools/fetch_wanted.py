@@ -8,6 +8,7 @@ import json
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 from pathlib import Path
 
@@ -39,6 +40,7 @@ def main():
         try:
             req = urllib.request.Request(r['image'], headers={'User-Agent': 'iranic-carpets', 'AIC-User-Agent': 'iranic-carpets'})
             raw = urllib.request.urlopen(req, timeout=180).read()
+            time.sleep(1)
         except Exception as err:
             print('photo not fetched:', line, err)
             bad += 1

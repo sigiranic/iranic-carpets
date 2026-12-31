@@ -29,7 +29,7 @@ STEPS = {
     'corner-repeats': 'The four corners.',
     'corner-merged': 'The merged corner, before the last redrawing.',
 }
-CONFIDENCE = {'unknown': 'Not studied yet', 'unconfirmed': 'Not confirmed', 'likely': 'Likely', 'documented': 'Stated by the holder'}
+CONFIDENCE = {'unknown': 'Not studied yet', 'unconfirmed': 'Not confirmed', 'likely': 'Likely', 'dealer': 'Stated by the dealer, not independently confirmed', 'documented': 'Stated by the holder'}
 
 
 def page(title, body, up='', script=False):
@@ -43,7 +43,7 @@ def page(title, body, up='', script=False):
 </head>
 <body>
 <header class="top"><div class="wrap"><b><a href="{up or './'}">Iranic carpets</a></b>
-<nav><a href="{up}elements/">Elements</a><a href="{REPO}">GitHub</a><a href="https://sigiranic.github.io">SIG Iranic</a></nav></div></header>
+<nav><a href="{up}elements/">Elements</a><a href="{up}sources.html">Sources</a><a href="{REPO}">GitHub</a><a href="https://sigiranic.github.io">SIG Iranic</a></nav></div></header>
 <main class="wrap">
 {body}
 </main>
@@ -75,18 +75,25 @@ def carpet_page(folder, out):
     d = out / folder.name
     (d / 'files').mkdir(parents=True)
     comp, att, org = rec.get('computed', {}), rec['attribution'], rec['original']
+    shown = org.get('publish', True)  # false: the owner does not allow the photo to be republished
     photo = folder / org['file']
-    W, H = web(photo, d / 'before.jpg', (1200, 1800), org)
+    if shown:
+        W, H = web(photo, d / 'before.jpg', (1200, 1800), org)
     after = folder / 'restored' / 'restored.png'
     downloads = []
     for sub, label in FILES:
+        if sub == 'original' and not shown:
+            continue
         for p in sorted((folder / sub).glob('*')) if (folder / sub).is_dir() else []:
             name = f"{folder.name}-{p.name}"
             shutil.copyfile(p, d / 'files' / name)
             if sub == 'original' and org.get('preview'):
                 label = 'Museum photo, small preview'
             downloads.append(f'<li><a href="files/{e(name)}" download>{label}<span>{p.suffix[1:].upper()}, {size(p)}</span></a></li>')
-    if after.exists():
+    if not shown:
+        web(after, d / 'after.jpg', (1200, 1800))
+        picture = f'<img src="after.jpg" alt="The restored design"><p style="margin-top:12px">The owner does not allow the photo to be shown here. <a href="{e(org["source_url"])}">See it on their website</a>.</p>'
+    elif after.exists():
         Image.open(after).convert('RGB').resize((W, H), Image.LANCZOS).save(d / 'after.jpg', quality=86, optimize=True)
         picture = f'''<div class="compare" style="aspect-ratio:{W}/{H}"><img src="before.jpg" alt="The carpet as photographed, with worn patches"><img class="new" src="after.jpg" alt="The restored design"><div class="bar"></div>
 <input type="range" min="0" max="100" value="50" aria-label="Slide between the photo and the restoration"></div><div class="ends"><span>Photo</span><span>Restored</span></div>'''
@@ -97,12 +104,12 @@ def carpet_page(folder, out):
              ('Attribution', CONFIDENCE.get(att['confidence'], att['confidence'])),
              ('Design', att.get('design_family')), ('Held by', org.get('holder') or 'Not known'),
              ('Photo rights', 'Not known yet' if org['rights'] == 'unknown' else org['rights']), ('Condition', org.get('condition')),
-             ('Size in knots', f"{comp['knots_wide']:,} wide x {comp['rows']:,} rows" if rec.get('map') else None)]
+             ('Size', rec['dimensions'] if isinstance(rec.get('dimensions'), str) else None), ('Technique', rec.get('medium')), ('Size in knots', f"{comp['knots_wide']:,} wide x {comp['rows']:,} rows" if rec.get('map') else None)]
     rows = ''.join(f'<tr><th scope="row">{k}</th><td>{e(v)}</td></tr>' for k, v in facts if v)
     if org.get('source_url'):
         if org.get('preview'):
             rows += f'<tr><th scope="row">Full-size photo</th><td><a href="{e(org["image_url"])}">{org["full_size"][0]:,} x {org["full_size"][1]:,} pixels, at the museum</a></td></tr>'
-        rows += f'<tr><th scope="row">Source</th><td><a href="{e(org["source_url"])}">Museum or source page</a></td></tr>'
+        rows += f'<tr><th scope="row">Source</th><td><a href="{e(org["source_url"])}">Owner page</a></td></tr>'
     body = f'''<h1>{e(rec['name'])}</h1>
 <div class="split"><div>{picture}</div>
 <div><h2>Downloads</h2><ul class="files">{''.join(downloads)}</ul>
@@ -124,20 +131,47 @@ def carpet_page(folder, out):
         body += f'<section><h2>Close-ups</h2><div class="close">{close}</div></section>'
     figs = ''
     for stem, text in STEPS.items():
-        for p in (folder / 'matched').glob(stem + '.*') if (folder / 'matched').is_dir() else []:
+        for p in (folder / 'matched').glob(stem + '.*') if shown and (folder / 'matched').is_dir() else []:
             w, h = web(p, d / f'{stem}.jpg', (1500, 1100))
             figs += f'<figure><img loading="lazy" width="{w}" height="{h}" src="{stem}.jpg" alt=""><figcaption>{text}</figcaption></figure>'
     if figs:
         body += f'<section class="steps"><h2>How it was restored</h2>{figs}</section>'
     (d / 'index.html').write_text(page(f"{rec['name']} | Iranic carpets", body, '../', True), encoding='utf-8')
 
-    web(photo, d / 'thumb-before.jpg', (700, 1050), org)
-    imgs = '<img src="{0}/thumb-before.jpg" alt="">'
+    imgs = ''
+    if shown:
+        web(photo, d / 'thumb-before.jpg', (700, 1050), org)
+        imgs = '<img src="{0}/thumb-before.jpg" alt="">'
     if after.exists():
         web(after, d / 'thumb-after.jpg', (700, 1050))
         imgs += '<img src="{0}/thumb-after.jpg" alt="">'
     status = {'collected': 'Photo collected', 'restored': 'Restored', 'charted': 'Restored, with weaving chart'}[rec['status']]
-    return f'''<a href="{folder.name}/"><div class="pair{'' if after.exists() else ' one'}">{imgs.format(folder.name)}</div><h3>{e(rec['name'])}</h3><span class="soft">{status}</span></a>'''
+    return f'''<a href="{folder.name}/"><div class="pair{'' if after.exists() and shown else ' one'}">{imgs.format(folder.name)}</div><h3>{e(rec['name'])}</h3><span class="soft">{status}</span></a>'''
+
+
+def websites():
+    """Turn docs/WEBSITES.md into a page."""
+    link = lambda t: re.sub(r'\[(.+?)\]\((.+?)\)', r'<a href="\2">\1</a>', re.sub(r'`(.+?)`', r'<code>\1</code>', html.escape(t, quote=False)))
+    out, table = '', []
+
+    def flush():
+        nonlocal out
+        if table:
+            row = lambda c, r: '<tr>' + ''.join(f'<{c}>{link(x.strip())}</{c}>' for x in r.strip('|').split('|')) + '</tr>'
+            out += '<div class="scroll"><table>' + row('th', table[0]) + ''.join(row('td', r) for r in table[2:]) + '</table></div>'
+            table.clear()
+    for l in (ROOT / 'docs' / 'WEBSITES.md').read_text(encoding='utf-8').splitlines():
+        if l.startswith('|'):
+            table.append(l)
+            continue
+        flush()
+        if l.startswith('#'):
+            n = len(l) - len(l.lstrip('#'))
+            out += f'<h{n}{" style=margin-top:48px" if n > 1 else ""}>{link(l[n + 1:])}</h{n}>'
+        elif l:
+            out += f'<p>{link(l)}</p>'
+    flush()
+    return out
 
 
 def candidates():
@@ -169,6 +203,7 @@ def main():
 <section><h2>More carpets to add</h2><p>Carpets we have found but not added yet. Origins are the museums' own wording.</p>
 <div class="scroll"><table><tr><th>Carpet</th><th>Origin and date</th><th>Image rights</th><th>Museum page</th></tr>{candidates()}</table></div></section>'''
     (out / 'index.html').write_text(page('Iranic carpets', body), encoding='utf-8')
+    (out / 'sources.html').write_text(page('Sources | Iranic carpets', websites()), encoding='utf-8')
     build_elements.build(out)
     print('built', out)
 

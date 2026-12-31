@@ -4,7 +4,7 @@ An archive of carpets from Iran and related weaving traditions. For each one we 
 
 | No. | Carpet | Origin and date, as the holder states them | Status |
 |---|---|---|---|
-| [0001](carpets/0001-red-palmette-lattice/) | Red palmette lattice | not known | charted |
+| [0001](carpets/0001-red-palmette-lattice/) | Red palmette lattice | Isfahan style, 17th century, says the dealer | charted |
 | [0002](carpets/0002-red-trellis-carpet-from-lahore/) | Red trellis carpet from Lahore | Made in Lahore, Pakistan, mid-17th century | collected |
 | [0003](carpets/0003-floral-arabesque-carpet/) | Floral arabesque carpet | Made in probably Iran, 17th century | collected |
 | [0004](carpets/0004-garden-carpet-with-three-pools/) | Garden carpet with three pools | Made in Northwestern Iran or Kurdistan, ca. 1800 | collected |
@@ -23,7 +23,7 @@ An archive of carpets from Iran and related weaving traditions. For each one we 
 | [0017](carpets/0017-tree-carpet-from-near-mashhad/) | Tree carpet from near Mashhad | Iran, vicinity of Mashhad (Baluchistan), 1900s | charted |
 | [0018](carpets/0018-turkmen-main-carpet/) | Turkmen main carpet | Turkmenistan, Yomud tribe, mid-1850s | charted |
 
-[SOURCES.md](docs/SOURCES.md) lists museum carpets we want to add next.
+[WEBSITES.md](docs/WEBSITES.md) lists every website we use, and [SOURCES.md](docs/SOURCES.md) lists museum carpets we want to add next.
 
 ## What is in a carpet folder
 
@@ -100,4 +100,4 @@ Each carpet gets a page with a before and after slider, a zoomable knot map and 
 
 ## Rights
 
-The code is under the MIT licence. Photos keep the rights stated in each `carpet.json`. The MIT licence does not cover them. **The source and rights of photo 0001 are not known yet.** If you know them, please open an issue.
+The code is under the MIT licence. Photos keep the rights stated in each `carpet.json`. The MIT licence does not cover them. Photo 0001 belongs to a dealer who prohibits republishing it.

@@ -8,6 +8,7 @@ Pixels per cm decide what can be mapped: about 12 is good, below 7 is too small.
 import concurrent.futures as cf
 import json
 import re
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -47,8 +48,12 @@ def cm(text):
 def met():
     ids = set()
     for q in ('carpet', 'rug', 'prayer rug', 'carpet fragment'):
-        u = f'https://collectionapi.metmuseum.org/public/collection/v1/search?departmentId=14&hasImages=true&q={urllib.parse.quote(q)}'
-        ids |= set(json.loads(get(u)).get('objectIDs') or [])
+        for start in range(0, 3000, 500):
+            d = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1.1/search?departmentId=14&hasImages=true&q={urllib.parse.quote(q)}&offset={start}&limit=500'))
+            new = d.get('objectIDs') or []
+            ids |= set(new)
+            if len(new) < 500:
+                break
     print('met ids', len(ids))
 
     def one(i):
@@ -86,13 +91,13 @@ def aic():
         for o in d['data']:
             if o.get('is_public_domain') and o.get('image_id') and re.search(r'carpet|rug\b', o['title'], re.I) and re.search(PLACES, o.get('place_of_origin') or '', re.I):
                 out[o['id']] = dict(museum='aic', number=str(o['id']), title=o['title'], origin=o['place_of_origin'], date=o['date_display'], medium=o['medium_display'], dimensions=o['dimensions'],
-                                    image=f"{base}/{o['image_id']}/full/max/0/default.jpg", page=f"https://www.artic.edu/artworks/{o['id']}")
+                                    image=f"{base}/{o['image_id']}/full/1686,/0/default.jpg", page=f"https://www.artic.edu/artworks/{o['id']}")
     return list(out.values())
 
 
 def main():
     rows = []
-    for f in (cma, met, aic):
+    for f in (cma, met, aic):  # Chicago allows 1686 pixels at most, one download at a time
         try:
             r = f()
             print(f.__name__, len(r))
@@ -109,8 +114,12 @@ def main():
         # the longer photo side holds the longer carpet side
         r['pixels_per_cm'] = round(min(max(r['size']) / c[0], min(r['size']) / c[1]), 1) if c and r['size'] else None
         return r
+    slow = [r for r in rows if r['museum'] == 'aic']
     with cf.ThreadPoolExecutor(6) as ex:
-        rows = list(ex.map(measure, rows))
+        rows = list(ex.map(measure, [r for r in rows if r['museum'] != 'aic']))
+    for r in slow:
+        rows.append(measure(r))
+        time.sleep(1)
     rows.sort(key=lambda r: -(r['pixels_per_cm'] or 0))
     (ROOT / 'docs' / 'candidates.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
     print('written', len(rows))

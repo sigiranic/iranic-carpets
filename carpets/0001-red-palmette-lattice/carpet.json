@@ -4,18 +4,21 @@
   "status": "charted",
   "original": {
     "file": "original/photo.png",
-    "source_url": null,
-    "holder": null,
-    "rights": "unknown",
-    "condition": "Worn to the foundation in patches: top of the field, right border, lower right."
+    "source_url": "https://nazmiyalantiquerugs.com/rare-17th-century-antique-persian-rug-floral-masterpiece-from-the-safavid-era-73642/",
+    "holder": "Nazmiyal Antique Rugs, New York (dealer)",
+    "rights": "All rights reserved. The dealer prohibits republishing its images.",
+    "condition": "Worn to the foundation in patches: top of the field, right border, lower right.",
+    "museum_number": "73642",
+    "publish": false
   },
   "attribution": {
-    "origin": null,
-    "date": null,
-    "confidence": "unconfirmed",
+    "origin": "Iran, Isfahan style",
+    "date": "17th century, Safavid era",
+    "confidence": "dealer",
     "design_family": "Red ground with palmettes on a mirrored vine lattice, navy main border",
     "reasons": [
-      "Based on one photo of the front only. Knot type, foundation and back have not been seen."
+      "The selling dealer's description, read on 31 December 2026. No independent confirmation.",
+      "Knot type, foundation and dyes are not stated. The dealer's page has a photo of the back that could settle the knot type."
     ],
     "compare_with": [
       "https://www.metmuseum.org/art/collection/search/461452",
@@ -121,5 +124,6 @@
     },
     "mirror_left_right": true,
     "mirror_top_bottom": false
-  }
+  },
+  "dimensions": "234 x 155 cm"
 }

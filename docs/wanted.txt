@@ -1,0 +1,10 @@
+# Carpets to add: MUSEUM NUMBER NAME. Numbers must be in candidates.json.
+cma 1961.392 Small carpet from Shirvan
+cma 1961.383 Carpet from Azerbaijan
+cma 1961.393 Carpet from Dagestan
+cma 1945.166 Prayer rug from Dagestan
+cma 2010.191 Yomud door rug
+cma 1989.473 Kazak carpet
+cma 2006.201 Saryk main carpet
+cma 1936.17 Millefleurs carpet from Kashmir
+cma 1916.1259 Summer carpet
