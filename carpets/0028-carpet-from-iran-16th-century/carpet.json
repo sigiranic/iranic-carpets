@@ -1,0 +1,32 @@
+{
+  "id": "0028",
+  "name": "Carpet from Iran, 16th century",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/446951",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP328898.jpg",
+    "museum_number": "446951"
+  },
+  "attribution": {
+    "origin": "Attributed to Iran",
+    "date": "16th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Silk (warp and weft), wool (pile), metal wrapped thread; asymmetricaly knotted thread, brocaded",
+  "dimensions": "Rug: L. 63 1/2 in. (161.3 cm)\r\n         W. 43 1/4 in. (109.9 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "4a775f38b0064cf7fb3760eb0c8cc04cfcb2ed24dad03b677afbc0f0ffce1873"
+    },
+    "original_dhash": "45170f0f0f170749"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0046",
+  "name": "Tent door hanging, Central Asia",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447501",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP107276.jpg",
+    "museum_number": "447501"
+  },
+  "attribution": {
+    "origin": "Attributed to Central Asia present-day Afghanistan or Turkmenistan",
+    "date": "first half 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile), cotton (pile); symmetrically knotted pile",
+  "dimensions": "Rug: H. 76 1/2 in. (194.3 cm)\r\n         W. 54 in. (137.2 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "7c82f7eac31b030b0511807998c5d3a8ae2650c5fb47b54be79be383ef6ec905"
+    },
+    "original_dhash": "502b2b2b2b0b4907"
+  }
+}

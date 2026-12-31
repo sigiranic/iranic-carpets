@@ -1,0 +1,32 @@
+{
+  "id": "0045",
+  "name": "Dragon carpet from Azerbaijan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447485",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DT5442.jpg",
+    "museum_number": "447485"
+  },
+  "attribution": {
+    "origin": "Made in present-day Azerbaijan",
+    "date": "early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile), supplementary weft brocaded (soumak)",
+  "dimensions": "Rug with fringe: H. 141 in. (358.1 cm)\r\n                             W. 87 1/2 in. (222.3 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "2d11bbba2ada5b58180be2cf1dc0276b722595396c3bb0d77c8eccdae69cdc0f"
+    },
+    "original_dhash": "1149673119676763"
+  }
+}

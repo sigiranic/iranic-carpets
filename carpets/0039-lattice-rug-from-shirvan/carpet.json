@@ -1,0 +1,32 @@
+{
+  "id": "0039",
+  "name": "Lattice rug from Shirvan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447472",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP331440.jpg",
+    "museum_number": "447472"
+  },
+  "attribution": {
+    "origin": "Attributed to Shirvan Azerbaijan",
+    "date": "late 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "H. 57 in. (144.8 cm)\r\nW. 42 in. (106.7 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "11c2b20d7ce7d2d8fbcdc49931b965e0b7aa3368774091649384d46420802385"
+    },
+    "original_dhash": "455d555d555d555d"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0043",
+  "name": "Carpet from Shirvan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/445309",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/4437.jpg",
+    "museum_number": "445309"
+  },
+  "attribution": {
+    "origin": "Attributed to Shirvan Azerbaijan",
+    "date": "19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "H. 104 in. (264.16 cm)\r\nW. 42 in.  (106.68 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "20d8de66b51c45feb2cfb939f8277ac5e21409aaa3eee7440e41d09ddeb48edd"
+    },
+    "original_dhash": "317969756979490d"
+  }
+}

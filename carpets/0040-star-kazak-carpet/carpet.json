@@ -1,0 +1,32 @@
+{
+  "id": "0040",
+  "name": "Star Kazak carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447483",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP328920.jpg",
+    "museum_number": "447483"
+  },
+  "attribution": {
+    "origin": "Attributed to present-day Azerbaijan",
+    "date": "early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft, and pile); symmetrically knotted pile",
+  "dimensions": "L. 74 in.  (188 cm)\r\nW.  64 in.  (162.6 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "a14cd6644adc4e18ba1ddc1e2ecd072e0161cc583c8c458763bb0ce22e7c01e5"
+    },
+    "original_dhash": "5137694b4d292b37"
+  }
+}

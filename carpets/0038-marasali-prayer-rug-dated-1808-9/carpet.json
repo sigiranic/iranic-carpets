@@ -1,0 +1,32 @@
+{
+  "id": "0038",
+  "name": "Marasali prayer rug, dated 1808-9",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447469",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/50612.jpg",
+    "museum_number": "447469"
+  },
+  "attribution": {
+    "origin": "Attributed to Baku Shirvan Azerbaijan",
+    "date": "dated 1223 AH/1808–9 CE",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "H. 57 5/16 in. (145.5 cm)\r\nW. 39 3/16 in. (99.5 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "afac117d1882601d003f9a91ca35fc1d5f7170b61c31dbaaf57457e77ee081fe"
+    },
+    "original_dhash": "7b3b2f3b333b133b"
+  }
+}
