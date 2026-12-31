@@ -1,14 +1,20 @@
 {
   "id": "0024",
   "name": "Kazak carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://clevelandart.org/art/1989.473",
     "holder": "The Cleveland Museum of Art",
     "rights": "CC0",
     "image_url": "https://openaccess-cdn.clevelandart.org/1989.473/1989.473_print.jpg",
-    "museum_number": "1989.473"
+    "museum_number": "1989.473",
+    "carpet_box": [
+      0.0284,
+      0.0342,
+      0.9594,
+      0.9548
+    ]
   },
   "attribution": {
     "origin": "The Caucasus, Kazakh region",
@@ -19,8 +25,49 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "K",
+      "name": "Black-brown",
+      "hex": "#2E241F"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E6D9B2"
+    },
+    {
+      "code": "R",
+      "name": "Brick red",
+      "hex": "#B2482F"
+    },
+    {
+      "code": "S",
+      "name": "Scarlet",
+      "hex": "#CE1F24"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#24344D"
+    },
+    {
+      "code": "B",
+      "name": "Grey-blue",
+      "hex": "#55797A"
+    },
+    {
+      "code": "C",
+      "name": "Tan",
+      "hex": "#AE8A5C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.15,
+    "grid": "The real knots: columns and rows were followed one by one in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Undyed wool: ground warp; dark brown wool: ground weft; dyed wool (polychrome): Ghiordes knotted pile",
   "dimensions": "Overall: 219.4 x 154.9 cm (86 3/8 x 61 in.)",
   "computed": {

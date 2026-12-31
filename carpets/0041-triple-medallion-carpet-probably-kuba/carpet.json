@@ -8,7 +8,8 @@
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/50590.jpg",
-    "museum_number": "447470"
+    "museum_number": "447470",
+    "grey": true
   },
   "attribution": {
     "origin": "Attributed to probably Kuba present-day Azerbaijan",

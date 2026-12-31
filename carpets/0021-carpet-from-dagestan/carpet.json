@@ -1,14 +1,20 @@
 {
   "id": "0021",
   "name": "Carpet from Dagestan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://clevelandart.org/art/1961.393",
     "holder": "The Cleveland Museum of Art",
     "rights": "CC0",
     "image_url": "https://openaccess-cdn.clevelandart.org/1961.393/1961.393_print.jpg",
-    "museum_number": "1961.393"
+    "museum_number": "1961.393",
+    "carpet_box": [
+      0.0657,
+      0.035,
+      0.9343,
+      0.9524
+    ]
   },
   "attribution": {
     "origin": "Dagestan, 19th-20th century",
@@ -19,8 +25,54 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#24395A"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E6D8B4"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#93302A"
+    },
+    {
+      "code": "S",
+      "name": "Salmon",
+      "hex": "#CC6B50"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#42301F"
+    },
+    {
+      "code": "Y",
+      "name": "Yellow",
+      "hex": "#CFAE5E"
+    },
+    {
+      "code": "G",
+      "name": "Teal",
+      "hex": "#3F6E70"
+    },
+    {
+      "code": "B",
+      "name": "Light blue-green",
+      "hex": "#84A296"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.16,
+    "grid": "The real knots: columns and rows were followed one by one in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Ghiordez knot; wool and cotton",
   "dimensions": "Average: 151.1 x 106.7 cm (59 1/2 x 42 in.)",
   "computed": {

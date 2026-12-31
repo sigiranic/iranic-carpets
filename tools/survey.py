@@ -17,7 +17,15 @@ from PIL import ImageFile
 
 ROOT = Path(__file__).resolve().parents[1]
 UA = {'User-Agent': 'iranic-carpets (github.com/sigiranic/iranic-carpets)', 'AIC-User-Agent': 'iranic-carpets'}
-PLACES = r'iran|persia|kirman|kerman|isfahan|tabriz|kurd|cauca|azerbaijan|dag[h]?estan|armenia|shirvan|karabagh|kazak|turkmen|turkoman|central asia|afghan|herat|baluch|bukhara|kashmir|lahore|mughal|present-day pakistan'
+PLACES = r'iran|persia|kashan|senneh|bakhtiari|kirman|kerman|isfahan|tabriz|kurd|cauca|azerbaijan|dag[h]?estan|armenia|shirvan|karabagh|kazak|turkmen|turkoman|central asia|afghan|herat|baluch|bukhara|kashmir|lahore|mughal|present-day pakistan'
+
+
+def priority(r):
+    """1 Iran, 2 Greater Iran (Caucasus, Central Asia, Afghanistan), 3 Indo-Persian work from the Mughal lands."""
+    t = (r['origin'] + ' ' + r['title']).lower()
+    if re.search(r'india|kashmir|lahore|mughal|pakistan', t):
+        return 3
+    return 1 if re.search(r'iran|persia|kirman|kerman|isfahan|kashan|tabriz|senneh|kurdistan', t) else 2
 
 
 def get(url, n=None):
@@ -47,9 +55,9 @@ def cm(text):
 
 def met():
     ids = set()
-    for q in ('carpet', 'rug', 'prayer rug', 'carpet fragment'):
+    for q in ('iran carpet', 'persian carpet', 'iran rug', 'indo-persian carpet', 'caucasus carpet', 'turkmen carpet', 'afghanistan carpet', 'carpet fragment', 'gabbeh', 'polonaise carpet', 'carpet', 'rug'):
         for start in range(0, 3000, 500):
-            d = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1.1/search?departmentId=14&hasImages=true&q={urllib.parse.quote(q)}&offset={start}&limit=500'))
+            d = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&q={urllib.parse.quote(q)}&offset={start}&limit=500'))
             new = d.get('objectIDs') or []
             ids |= set(new)
             if len(new) < 500:
@@ -62,6 +70,8 @@ def met():
         except Exception:
             return None
         place = ' '.join(filter(None, (o.get('geographyType'), o.get('city'), o.get('region'), o.get('country'), o.get('culture'))))
+        if not place.strip():
+            place = ' '.join(re.findall(PLACES, o['title'], re.I))
         if not o.get('isPublicDomain') or not o.get('primaryImage') or 'rug' not in o.get('classification', '').lower() or not re.search(PLACES, place, re.I):
             return None
         return dict(museum='met', number=str(i), title=o['title'], origin=place, date=o.get('objectDate'), medium=o.get('medium'), dimensions=o.get('dimensions'), image=o['primaryImage'], page=o['objectURL'])
@@ -113,6 +123,7 @@ def main():
         c = cm(r['dimensions'])
         # the longer photo side holds the longer carpet side
         r['pixels_per_cm'] = round(min(max(r['size']) / c[0], min(r['size']) / c[1]), 1) if c and r['size'] else None
+        r['priority'] = priority(r)
         return r
     slow = [r for r in rows if r['museum'] == 'aic']
     with cf.ThreadPoolExecutor(6) as ex:
@@ -120,7 +131,7 @@ def main():
     for r in slow:
         rows.append(measure(r))
         time.sleep(1)
-    rows.sort(key=lambda r: -(r['pixels_per_cm'] or 0))
+    rows.sort(key=lambda r: (r['priority'], -(r['pixels_per_cm'] or 0)))
     (ROOT / 'docs' / 'candidates.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
     print('written', len(rows))
 

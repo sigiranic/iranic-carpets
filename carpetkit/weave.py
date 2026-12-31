@@ -138,12 +138,12 @@ def level_rows(shape, lines, py):
     return out
 
 
-def read_carpet(im, lab, px, py, lines=None, fill=False):
+def read_carpet(im, lab, px, py, lines=None, fill=False, straight=False):
     """Average Lab colour of every knot. Returns (knots, inside mask, x, y)."""
     m = carpet_edges(im, fill=fill)
     g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
     g = np.where(m, g, int(np.median(g[m]))).astype(np.uint8)
-    fx, _ = count_field(g, px, 1, m)
+    fx = np.repeat((np.arange(g.shape[1], dtype=np.float32) / px)[None], g.shape[0], 0) if straight else count_field(g, px, 1, m)[0]
     fy = level_rows(g.shape, lines, py) if lines else count_field(g, py, 0, m)[0]
     cols = range(int(np.floor(fx[m].min())) - 1, int(np.ceil(fx[m].max())) + 2)
     rows = range(int(np.floor(fy[m].min())) - 1, int(np.ceil(fy[m].max())) + 2)

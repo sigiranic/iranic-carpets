@@ -8,7 +8,8 @@
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/4437.jpg",
-    "museum_number": "445309"
+    "museum_number": "445309",
+    "grey": true
   },
   "attribution": {
     "origin": "Attributed to Shirvan Azerbaijan",

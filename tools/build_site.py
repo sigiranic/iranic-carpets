@@ -61,7 +61,7 @@ def web(src, dst, box, org=None):
     if org and org.get('turn'):
         im = im.rotate(-org['turn'], expand=True)
     im.thumbnail(box, Image.LANCZOS)
-    im.save(dst, quality=86, optimize=True)
+    im.save(dst, quality=84, optimize=True)
     return im.size
 
 
@@ -116,12 +116,25 @@ def carpet_page(folder, out):
 <p style="margin-top:14px"><a href="{REPO}/tree/main/carpets/{folder.name}">All files and scripts on GitHub</a></p>
 <h2 style="margin-top:36px">About this carpet</h2><table>{rows}</table></div></div>'''
 
+    layers = {}
+    if shown:
+        web(photo, d / 'zoom-photo.jpg', (2800, 3800), org)
+        layers['photo'] = ('Photo', 'zoom-photo.jpg')
+    if after.exists():
+        web(after, d / 'zoom-restored.jpg', (2800, 3800))
+        layers['restored'] = ('Restored', 'zoom-restored.jpg')
     if rec.get('map'):
-        names = {p['hex'].upper(): p['name'] for p in rec['palette']}
         shutil.copyfile(folder / rec['map']['file'], d / 'map.png')
-        body += f'''<section><h2>Knot map</h2><p>Zoom in to see single knots. Row 1 is at the bottom, where weaving starts.</p>
-<div class="tools"><button type="button" data-in>Zoom in</button><button type="button" data-out>Zoom out</button><button type="button" data-fit>Whole carpet</button><output></output></div>
-<div class="map" data-src="map.png" data-colours="{e(json.dumps(names))}"><canvas role="img" aria-label="Knot map of the whole carpet"></canvas></div></section>'''
+        layers['map'] = ('Knot map', 'map.png')
+    first = 'restored' if 'restored' in layers else next(iter(layers))
+    tabs = ''.join(f'<button type="button" data-layer="{k}" aria-pressed="{str(k == first).lower()}">{v[0]}</button>' for k, v in layers.items())
+    data = {'layers': {k: v[1] for k, v in layers.items()}, 'colours': {p['hex'].upper(): p['name'] for p in rec['palette']},
+            'knots': [comp['knots_wide'], comp['rows']] if rec.get('map') else None, 'ratio': (rec.get('map') or {}).get('rows_per_column', 1)}
+    hint = 'Switch between the pictures and stay on the same spot. In the knot map, zoom in until every square is one knot. Row 1 is at the bottom, where weaving starts.' if rec.get('map') else 'Zoom in to see the weave. This carpet has not been restored yet.'
+    body += f'''<section><h2>Look closely</h2><p>{hint}</p>
+<div class="tools"><div class="layers" role="group" aria-label="Picture">{tabs}</div><button type="button" data-in>Zoom in</button><button type="button" data-out>Zoom out</button><button type="button" data-fit>Whole carpet</button><output></output></div>
+<div class="map" data-view="{e(json.dumps(data))}"><canvas role="img" aria-label="Zoomable picture of the carpet"></canvas></div></section>'''
+    if rec.get('map'):
         tot = comp['knots_total']
         body += '<section><h2>Wool colours</h2><div class="scroll"><table><tr><th>Colour</th><th>Chart letter</th><th>Screen colour</th><th class="num">Knots</th><th class="num">Share</th></tr>' + ''.join(
             f'<tr><td><span class="sw" style="background:{p["hex"]}"></span>{e(p["name"])}</td><td>{p["code"]}</td><td>{p["hex"]}</td><td class="num">{comp["knots_per_colour"][p["code"]]:,}</td><td class="num">{comp["knots_per_colour"][p["code"]] / tot * 100:.1f}%</td></tr>'
@@ -145,7 +158,7 @@ def carpet_page(folder, out):
     if after.exists():
         web(after, d / 'thumb-after.jpg', (700, 1050))
         imgs += '<img src="{0}/thumb-after.jpg" alt="">'
-    status = {'collected': 'Photo collected', 'restored': 'Restored', 'charted': 'Restored, with weaving chart'}[rec['status']]
+    status = {'collected': 'Black and white photo only' if org.get('grey') else 'Photo collected', 'restored': 'Restored', 'charted': 'Restored, with weaving chart'}[rec['status']]
     return f'''<a href="{folder.name}/"><div class="pair{'' if after.exists() and shown else ' one'}">{imgs.format(folder.name)}</div><h3>{e(rec['name'])}</h3><span class="soft">{status}</span></a>'''
 
 
@@ -196,7 +209,8 @@ def main():
     out.mkdir(parents=True)
     for f in ('style.css', 'carpet.js'):
         shutil.copyfile(ROOT / 'site' / f, out / f)
-    cards = ''.join(carpet_page(p.parent, out) for p in sorted((ROOT / 'carpets').glob('*/carpet.json')))
+    folders = sorted((p.parent for p in (ROOT / 'carpets').glob('*/carpet.json')), key=lambda f: (io.load(f)['status'] == 'collected', f.name))
+    cards = ''.join(carpet_page(f, out) for f in folders)  # restored ones first
     body = f'''<h1>Carpets of Iran and its neighbours, restored knot by knot</h1>
 <p>Some carpets are restored: compare them with the old photo and download the pattern to weave them yourself. The others are waiting for their turn.</p>
 <section><div class="gallery">{cards}</div></section>

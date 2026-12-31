@@ -8,7 +8,8 @@
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/50612.jpg",
-    "museum_number": "447469"
+    "museum_number": "447469",
+    "grey": true
   },
   "attribution": {
     "origin": "Attributed to Baku Shirvan Azerbaijan",

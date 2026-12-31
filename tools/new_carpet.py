@@ -36,9 +36,12 @@ def main():
     (f / 'original').mkdir(parents=True)
     dst = f / 'original' / ('photo' + a.photo.suffix.lower())
     shutil.copyfile(a.photo, dst)
+    from PIL import Image
+    small = Image.open(a.photo).convert('RGB').resize((60, 60)).getdata()
+    grey = sum(max(q) - min(q) for q in small) / 3600 < 4
     io.save(f, {
         'id': f.name[:4], 'name': a.name, 'status': 'collected',
-        'original': {'file': dst.relative_to(f).as_posix(), 'source_url': a.source_url, 'holder': a.holder, 'rights': a.rights},
+        'original': {'file': dst.relative_to(f).as_posix(), 'source_url': a.source_url, 'holder': a.holder, 'rights': a.rights, **({'grey': True} if grey else {})},
         'attribution': {'origin': None, 'date': None, 'confidence': 'unknown', 'reasons': [], 'compare_with': []},
         'palette': [], 'map': None})
     print('created', f.relative_to(ROOT))

@@ -1,14 +1,21 @@
 {
   "id": "0023",
   "name": "Yomud door rug",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://clevelandart.org/art/2010.191",
     "holder": "The Cleveland Museum of Art",
     "rights": "CC0",
     "image_url": "https://openaccess-cdn.clevelandart.org/2010.191/2010.191_print.jpg",
-    "museum_number": "2010.191"
+    "museum_number": "2010.191",
+    "turn": 90,
+    "carpet_box": [
+      0.0623,
+      0.0546,
+      0.9543,
+      0.952
+    ]
   },
   "attribution": {
     "origin": "Turkmenistan, Yomud, 19th century",
@@ -19,8 +26,44 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "M",
+      "name": "Maroon",
+      "hex": "#54211F"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1F2B4F"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#A52F30"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E9DBB6"
+    },
+    {
+      "code": "G",
+      "name": "Blue-green",
+      "hex": "#3C6B6E"
+    },
+    {
+      "code": "P",
+      "name": "Orange-pink",
+      "hex": "#C97A55"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.403,
+    "grid": "The real knots: columns and rows were followed one by one in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "knotted pile, asymmetrical knot, 117 knots psi; wool",
   "dimensions": "Overall: 183 x 142 cm (72 1/16 x 55 7/8 in.)",
   "computed": {

@@ -12,7 +12,13 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1953.128/1953.128_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1953.128",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0285,
+      0.046,
+      0.9735,
+      0.942
+    ]
   },
   "attribution": {
     "origin": "Iran, Northwestern",

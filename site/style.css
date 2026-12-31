@@ -70,3 +70,7 @@ th { font-weight: 600; }
 footer { border-top: 1px solid var(--line); padding-block: 24px; color: var(--soft); }
 .close { display: flex; flex-wrap: wrap; gap: 20px; }
 .close img { max-height: 460px; width: auto; }
+.tools .layers { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin-right: 10px; }
+.tools .layers button { border: 0; border-radius: 0; }
+.tools .layers button + button { border-left: 1px solid var(--line); }
+.tools .layers [aria-pressed=true] { background: var(--lapis); color: var(--bg); }

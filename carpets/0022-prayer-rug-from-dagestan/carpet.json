@@ -1,14 +1,20 @@
 {
   "id": "0022",
   "name": "Prayer rug from Dagestan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://clevelandart.org/art/1945.166",
     "holder": "The Cleveland Museum of Art",
     "rights": "CC0",
     "image_url": "https://openaccess-cdn.clevelandart.org/1945.166/1945.166_print.jpg",
-    "museum_number": "1945.166"
+    "museum_number": "1945.166",
+    "carpet_box": [
+      0.0703,
+      0.0747,
+      0.9367,
+      0.9506
+    ]
   },
   "attribution": {
     "origin": "Caucasus, Daghestan, 19th century",
@@ -19,8 +25,49 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E8DDC0"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1D2A4A"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#B03028"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#2F4A3C"
+    },
+    {
+      "code": "B",
+      "name": "Light blue-green",
+      "hex": "#7A9A8A"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#35241D"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#C8A04C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.068,
+    "grid": "The real knots: columns and rows were followed one by one in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "wool and linen; ghiordes knot, extended tabby, fringe",
   "dimensions": "Overall: 102.9 x 127 cm (40 1/2 x 50 in.)",
   "computed": {
