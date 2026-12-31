@@ -54,6 +54,26 @@ An archive of carpets from Iran and related weaving traditions. For each one we 
 | [0048](carpets/0048-yomut-main-carpet/) | Yomut main carpet | Attributed to Central Asia Western Turkmenistan, probably mid-19th century | charted |
 | [0049](carpets/0049-fragment-of-a-floral-carpet/) | Fragment of a floral carpet | Attributed to probably Central Iran, 16th century | charted |
 | [0050](carpets/0050-niche-carpet-fragment-from-kashmir-or-lahore/) | Niche carpet fragment from Kashmir or Lahore | Made in Kashmir or Lahore India or Pakistan, 1630–40 | collected |
+| [0051](carpets/0051-gabbeh-from-western-iran/) | Gabbeh from western Iran | Attributed to Western Iran, late 19th century | collected |
+| [0052](carpets/0052-senneh-prayer-rug/) | Senneh prayer rug | Attributed to Sanandaj Northwestern Iran, late 18th–early 19th century | charted |
+| [0053](carpets/0053-pictorial-silk-carpet-from-iran/) | Pictorial silk carpet from Iran | Made in Iran, 17th century | charted |
+| [0054](carpets/0054-silk-kashan-carpet-16th-century-second-piece/) | Silk Kashan carpet, 16th century, second piece | Made in probably Kashan Iran, 16th century | charted |
+| [0055](carpets/0055-tapestry-carpet-probably-kashan/) | Tapestry carpet, probably Kashan | Attributed to probably Kashan Iran, late 16th–early 17th century | charted |
+| [0056](carpets/0056-tapestry-carpet-probably-kashan-second-piece/) | Tapestry carpet, probably Kashan, second piece | Made in probably Kashan Iran, late 16th–early 17th century | charted |
+| [0057](carpets/0057-floral-and-cloudband-carpet/) | Floral and cloudband carpet | Attributed to Iran, 17th century | charted |
+| [0058](carpets/0058-silk-carpet-dated-1863/) | Silk carpet dated 1863 | Attributed to Iran, dated 1280 AH/1863 CE | charted |
+| [0059](carpets/0059-vase-carpet-isfahan-or-kerman/) | Vase carpet, Isfahan or Kerman | Attributed to probably Isfahan or Kerman Iran, 17th century | charted |
+| [0060](carpets/0060-shrub-carpet/) | Shrub carpet | Attributed to probably Isfahan or Kerman Iran, early 18th century | collected |
+| [0061](carpets/0061-portuguese-carpet-with-ships/) | Portuguese carpet with ships | Made in Northeastern Iran, 17th century | charted |
+| [0062](carpets/0062-the-doria-carpet/) | The Doria carpet | Made in Iran, 17th century | collected |
+| [0063](carpets/0063-fragment-with-cartouche-border/) | Fragment with cartouche border | Made in Iran, late 16th century | charted |
+| [0064](carpets/0064-blue-ground-fragment-with-floral-vines-kirman/) | Blue-ground fragment with floral vines, Kirman | Made in probably Kirman Iran, 17th century | charted |
+| [0065](carpets/0065-harshang-carpet-fragment/) | Harshang carpet fragment | Attributed to Northwestern Iran or Transcaucasia, early 19th century | collected |
+| [0066](carpets/0066-northwest-persian-medallion-fragment/) | Northwest Persian medallion fragment | Made in Northwestern Iran, early 16th century | collected |
+| [0067](carpets/0067-shrub-carpet-fragment/) | Shrub carpet fragment | Made in Iran, 17th century | collected |
+| [0068](carpets/0068-khurasan-carpet-fragment/) | Khurasan carpet fragment | Made in Khurasan Northeastern Iran, second half 16th century | collected |
+| [0069](carpets/0069-garden-carpet-fragment/) | Garden carpet fragment | Attributed to Northwestern Iran or Kurdistan, 18th century | charted |
+| [0070](carpets/0070-vase-technique-carpet-with-cartouches/) | Vase-technique carpet with cartouches | Made in probably Kirman or Isfahan Iran, 17th century | charted |
 
 [WEBSITES.md](docs/WEBSITES.md) lists every website we use, and [SOURCES.md](docs/SOURCES.md) lists museum carpets we want to add next.
 

@@ -1,14 +1,20 @@
 {
   "id": "0055",
   "name": "Tapestry carpet, probably Kashan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/450506",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP-14133-001.jpg",
-    "museum_number": "450506"
+    "museum_number": "450506",
+    "carpet_box": [
+      0.0167,
+      0.0256,
+      0.983,
+      0.9832
+    ]
   },
   "attribution": {
     "origin": "Attributed to probably Kashan Iran",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E8D8B0"
+    },
+    {
+      "code": "T",
+      "name": "Tan",
+      "hex": "#BDA27A"
+    },
+    {
+      "code": "P",
+      "name": "Salmon",
+      "hex": "#C9805F"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#9E332C"
+    },
+    {
+      "code": "K",
+      "name": "Black",
+      "hex": "#211D1C"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#22364F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#5E4635"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#969A63"
+    },
+    {
+      "code": "B",
+      "name": "Blue green",
+      "hex": "#4F8088"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#CBA04C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid. The original is a flat-woven tapestry, so it has no knots.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk, metal wrapped thread; tapestry weave",
-  "dimensions": "Textile: \r\n             L. 87 in. (221 cm)\r\n             W. 58 1/2 in (148.6 cm)\r\nMount: \r\n             H. 95 1/2 in. (242.6 cm)\r\n             W. 66 1/2 in. (168.9 cm)\r\n             D. 2 in. (5.1 cm)\r\n             Wt. 135 lbs. (61.2 cm)",
+  "dimensions": "Textile L. 87 in. (221 cm); W. 58 1/2 in (148.6 cm); Mount H. 95 1/2 in. (242.6 cm); W. 66 1/2 in. (168.9 cm); D. 2 in. (5.1 cm); Wt. 135 lbs. (61.2 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "54e71e4f95ed709bd82a7b5131a7f8ed47f3188048f824dada5f41fb2f20b9b5"
+      "chart/weaving-chart.pdf": "2a3d2c2327655f8c988e6a36475646847b61fcea6b55694d10d039907d680176",
+      "map/knot-map.png": "ba049d236d2a8fd496c8e64660f350e54f291137880dd718bff7f502b16ad315",
+      "original/photo.jpg": "54e71e4f95ed709bd82a7b5131a7f8ed47f3188048f824dada5f41fb2f20b9b5",
+      "restored/restored.jpg": "9098cbae5d25f05ed7fe5d3f2f00da2365c76132b28f4710b422831e1eed2b50"
     },
-    "original_dhash": "4d33295533492b6d"
+    "original_dhash": "4d33295533492b6d",
+    "map_sha256": "755338b111b9c148987bd8920bc8985599d30dc2c3fea0fbe18b9f97fbf32842",
+    "knots_wide": 809,
+    "rows": 1198,
+    "knots_total": 969182,
+    "knots_per_colour": {
+      "I": 222257,
+      "T": 180673,
+      "P": 86621,
+      "R": 68611,
+      "K": 181412,
+      "N": 53562,
+      "W": 92525,
+      "S": 33389,
+      "B": 27840,
+      "Y": 22292
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

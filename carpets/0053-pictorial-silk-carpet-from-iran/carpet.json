@@ -1,14 +1,20 @@
 {
   "id": "0053",
   "name": "Pictorial silk carpet from Iran",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/451894",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP169947.jpg",
-    "museum_number": "451894"
+    "museum_number": "451894",
+    "carpet_box": [
+      0.0293,
+      0.0269,
+      0.9681,
+      0.9682
+    ]
   },
   "attribution": {
     "origin": "Made in Iran",
@@ -19,14 +25,85 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#C6A256"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EADCB6"
+    },
+    {
+      "code": "T",
+      "name": "Tan",
+      "hex": "#B39C77"
+    },
+    {
+      "code": "O",
+      "name": "Olive",
+      "hex": "#7E7B42"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#2C5546"
+    },
+    {
+      "code": "K",
+      "name": "Black",
+      "hex": "#1E2126"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#66503A"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#C88368"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#4C6F8E"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk (warp, weft, and pile), metal wrapped thread; asymmetrically knotted pile, brocaded",
-  "dimensions": "Rug: L. 91 1/2 in. (232.4 cm)\r\n          W. 68 in. (172.7 cm)\r\nTube: Diam. 6 1/2 in. (16.5 cm)\r\n           W. 82 in. (208.3 cm)",
+  "dimensions": "Rug: L. 91 1/2 in. (232.4 cm); W. 68 in. (172.7 cm); Tube: Diam. 6 1/2 in. (16.5 cm); W. 82 in. (208.3 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "31eac00df4f416f255d29848ca2ba74cd0570e9367c232ee5151442c67d8445d"
+      "chart/weaving-chart.pdf": "4e3f7728ec16a150af56b6d7a994e1d6b6b6a555323ac07393dc29da7f14d75d",
+      "map/knot-map.png": "f77fc69c5b04c1cdc7ce4800af0c770afbaa5c3e96e32ddc70b9da40ef6bfc64",
+      "original/photo.jpg": "31eac00df4f416f255d29848ca2ba74cd0570e9367c232ee5151442c67d8445d",
+      "restored/restored.jpg": "a98659eebae05b6c7ae7e8207b8efe2e81db475451c1e3b92977fc428b277a40"
     },
-    "original_dhash": "515129494d691343"
+    "original_dhash": "515129494d691343",
+    "map_sha256": "56a30bdebfa10fd446fc357fd4a48054925a3fb909cdc3422b6eb2901c0b6991",
+    "knots_wide": 865,
+    "rows": 1154,
+    "knots_total": 998210,
+    "knots_per_colour": {
+      "Y": 271083,
+      "I": 137618,
+      "T": 90858,
+      "O": 111068,
+      "G": 110895,
+      "K": 70389,
+      "W": 162399,
+      "P": 40346,
+      "B": 3554
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

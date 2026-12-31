@@ -1,14 +1,20 @@
 {
   "id": "0052",
   "name": "Senneh prayer rug",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/452193",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP166864.jpg",
-    "museum_number": "452193"
+    "museum_number": "452193",
+    "carpet_box": [
+      0.0955,
+      0.0626,
+      0.8947,
+      0.9421
+    ]
   },
   "attribution": {
     "origin": "Attributed to Sanandaj Northwestern Iran",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1F2840"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#E8DABA"
+    },
+    {
+      "code": "R",
+      "name": "Red",
+      "hex": "#A83A35"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CB8078"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#4F7391"
+    },
+    {
+      "code": "G",
+      "name": "Sage",
+      "hex": "#8E9C6E"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#CDA057"
+    },
+    {
+      "code": "K",
+      "name": "Dark brown",
+      "hex": "#4A3630"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid. The original is a flat-woven tapestry (kilim), so it has no knots.",
+    "redrawn_by_rule": []
+  },
   "medium": "Cotton (warp), wool (weft); tapestry-woven",
-  "dimensions": "L. 64 1/2 in. (163.8 cm)\r\nW. 48 1/4  in. (122.5 cm)",
+  "dimensions": "L. 64 1/2 in. (163.8 cm); W. 48 1/4 in. (122.5 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "01c65d1ccec054bad94e73c3c79e4a1123c7a16ed371cfe7a3438ee405521117"
+      "chart/weaving-chart.pdf": "1e808f48e3defa198fb4676171a61a0d683dc50f774d82b7d9b4580a98dba3ff",
+      "map/knot-map.png": "d2c8064dd7f74799aafb238d05c124aae1a39bd02c75ebef600f50d6e1da0695",
+      "original/photo.jpg": "01c65d1ccec054bad94e73c3c79e4a1123c7a16ed371cfe7a3438ee405521117",
+      "restored/restored.jpg": "6151f2ab0c5d279609b1bc76614ce0df82420f939da7376d58bd1b5448892c09"
     },
-    "original_dhash": "7949494d17231319"
+    "original_dhash": "7949494d17231319",
+    "map_sha256": "bdbcc0d9fbce82c13f75617c31b60d22cfa5290a83bf50c6c26f291860b17853",
+    "knots_wide": 687,
+    "rows": 914,
+    "knots_total": 627918,
+    "knots_per_colour": {
+      "N": 211029,
+      "I": 115113,
+      "R": 103569,
+      "P": 33741,
+      "B": 51831,
+      "G": 50096,
+      "Y": 59467,
+      "K": 3072
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

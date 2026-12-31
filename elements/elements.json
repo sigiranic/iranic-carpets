@@ -55,6 +55,10 @@
   "cma-tree": [
    "Carpet, Cleveland Museum of Art 1961.383",
    "https://www.clevelandart.org/art/1961.383"
+  ],
+  "met-pictorial": [
+   "Pictorial carpet, The Met 451894",
+   "https://www.metmuseum.org/art/collection/search/451894"
   ]
  },
  "pages": [
@@ -344,6 +348,20 @@
       [
        "0007",
        "palm-and-animals.jpg"
+      ]
+     ]
+    },
+    {
+     "name": "Long-legged birds",
+     "text": "A white pair, probably cranes, facing each other in a landscape. From a silk carpet made in Iran in the 17th century.",
+     "source": "met-pictorial",
+     "crops": [
+      [
+       "0053",
+       365,
+       385,
+       520,
+       505
       ]
      ]
     }

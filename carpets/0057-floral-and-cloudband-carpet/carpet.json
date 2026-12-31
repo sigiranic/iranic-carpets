@@ -1,14 +1,20 @@
 {
   "id": "0057",
   "name": "Floral and cloudband carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/451184",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP310084.jpg",
-    "museum_number": "451184"
+    "museum_number": "451184",
+    "carpet_box": [
+      0.0409,
+      0.0098,
+      0.965,
+      0.9692
+    ]
   },
   "attribution": {
     "origin": "Attributed to Iran",
@@ -19,14 +25,97 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B2130"
+    },
+    {
+      "code": "R",
+      "name": "Crimson",
+      "hex": "#A3203A"
+    },
+    {
+      "code": "D",
+      "name": "Dark red",
+      "hex": "#6B2530"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EADBB4"
+    },
+    {
+      "code": "O",
+      "name": "Orange",
+      "hex": "#D08A45"
+    },
+    {
+      "code": "P",
+      "name": "Rose tan",
+      "hex": "#B4735F"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#3C5A48"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#8F9A67"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#3B5F8C"
+    },
+    {
+      "code": "C",
+      "name": "Light blue",
+      "hex": "#8FA0A8"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#4A3228"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 0.893,
+    "grid": "Columns are the real ones, followed in the photo. Row height is an estimate.",
+    "redrawn_by_rule": []
+  },
   "medium": "Cotton (warp and weft), wool (pile); asymmetrically knotted pile",
-  "dimensions": "L. 97 1/2 in. (247.7 cm)\r\nW. 56 1/4 in. (142.9 cm)",
+  "dimensions": "L. 97 1/2 in. (247.7 cm); W. 56 1/4 in. (142.9 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "7af7edb6872e05ffb113122c90fdd1002128c16d57e0eb9ab2f8f7e1322de7ee"
+      "chart/weaving-chart.pdf": "4ad3785a0b124be49e30b46b9a671b920337692228bbf00cb0d3f60ea40b66a6",
+      "map/knot-map.png": "82afa67ea7dd4e06c18ea4c085215ea1794f0f15f3178e28142aa0c338ab1ec0",
+      "original/photo.jpg": "7af7edb6872e05ffb113122c90fdd1002128c16d57e0eb9ab2f8f7e1322de7ee",
+      "restored/restored.jpg": "382cd048561de70013f20bb890cc4ea6419da056565fc6f88815bbd33667f9d6"
     },
-    "original_dhash": "6d5351494d51554d"
+    "original_dhash": "6d5351494d51554d",
+    "map_sha256": "d08bdc0caa916f13f563672956b429b6ec071738a6f17c9f7237cfcba6a95710",
+    "knots_wide": 677,
+    "rows": 1082,
+    "knots_total": 732514,
+    "knots_per_colour": {
+      "K": 112670,
+      "R": 196712,
+      "D": 41251,
+      "I": 96115,
+      "O": 127442,
+      "P": 26553,
+      "G": 36692,
+      "S": 16411,
+      "B": 29165,
+      "C": 6506,
+      "W": 42997
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

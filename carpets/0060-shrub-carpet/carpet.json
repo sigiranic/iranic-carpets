@@ -22,7 +22,7 @@
   "palette": [],
   "map": null,
   "medium": "Cotton (warp), wool (weft and pile); asymmetrically knotted pile",
-  "dimensions": "H. left edge: 107in. (271.8cm)\r\nH. right edge: 105 1/2in. (268cm)\r\nW. TOP: 67 1/2in. (171.5cm)\r\nW. BOTTOM: 69in. (175.3cm)",
+  "dimensions": "H. left edge: 107in. (271.8cm); H. right edge: 105 1/2in. (268cm); W. TOP: 67 1/2in. (171.5cm); W. BOTTOM: 69in. (175.3cm)",
   "computed": {
     "files_sha256": {
       "original/photo.jpg": "7e4aef64f8d1c4e0cc45f36a6c3b55b03c3f416b47875d7505a67e2ee4a71c74"

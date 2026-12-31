@@ -1,14 +1,20 @@
 {
   "id": "0054",
   "name": "Silk Kashan carpet, 16th century, second piece",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/451470",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DT5450.jpg",
-    "museum_number": "451470"
+    "museum_number": "451470",
+    "carpet_box": [
+      0.0206,
+      0.0116,
+      0.9738,
+      0.9915
+    ]
   },
   "attribution": {
     "origin": "Made in probably Kashan Iran",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#F1E3BC"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#DDB045"
+    },
+    {
+      "code": "R",
+      "name": "Crimson",
+      "hex": "#B32B4A"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#D27C80"
+    },
+    {
+      "code": "G",
+      "name": "Olive green",
+      "hex": "#7D7F45"
+    },
+    {
+      "code": "S",
+      "name": "Sea green",
+      "hex": "#6F9A86"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#23415F"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#2F6FA3"
+    },
+    {
+      "code": "K",
+      "name": "Dark grey",
+      "hex": "#4B4A44"
+    },
+    {
+      "code": "O",
+      "name": "Orange",
+      "hex": "#D2752F"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk (warp, weft and pile); asymmetrically knotted pile",
-  "dimensions": "Rug: H. 98 1/16 in. (249 cm)\r\n         W. 67 5/16 in. (171 cm)\r\nMount: H. 106 1/2 in. (270.5 cm)\r\n            W. 75 1/4 in. (191.1 cm)\r\n            D. 3 in. (7.6 cm)\r\nObject not yet weighed. Test lifted, Estimated weight 200lbs.",
+  "dimensions": "Rug: H. 98 1/16 in. (249 cm); W. 67 5/16 in. (171 cm); Mount: H. 106 1/2 in. (270.5 cm); W. 75 1/4 in. (191.1 cm); D. 3 in. (7.6 cm); Object not yet weighed. Test lifted, Estimated weight 200lbs.",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "3cd50267137b557ecaaf64058c88c35f782117a031c2972565ee701dd47a7aa6"
+      "chart/weaving-chart.pdf": "7ab40dca2a194120871b9341cb67c5c7fd0016b04c435a3496e9ecdb80cb32e4",
+      "map/knot-map.png": "0796085ae42dc7d3c18af26cb80dff2a85ab29ba3e9c4827c6a4f76161927e4f",
+      "original/photo.jpg": "3cd50267137b557ecaaf64058c88c35f782117a031c2972565ee701dd47a7aa6",
+      "restored/restored.jpg": "f3c5e287b77d4974ad5b129efeaee5b6cb6fe4b3503bed9a768aa70634e46f9b"
     },
-    "original_dhash": "754d1317074d4d75"
+    "original_dhash": "754d1317074d4d75",
+    "map_sha256": "a9386ca01c3025b09645692d28fc8dd16923dc44702c9f8681f83d200d50f436",
+    "knots_wide": 741,
+    "rows": 1100,
+    "knots_total": 815100,
+    "knots_per_colour": {
+      "I": 165209,
+      "Y": 194976,
+      "R": 178976,
+      "P": 53347,
+      "G": 100094,
+      "S": 56325,
+      "N": 31718,
+      "B": 4193,
+      "K": 14541,
+      "O": 15721
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

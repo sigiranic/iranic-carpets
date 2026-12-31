@@ -26,3 +26,10 @@ A knot needs at least 2, better 3, photo pixels, so about 12 pixels per centimet
 | 0042 | Carpet from the South Caucasus | black and white photo, no colours to read |
 | 0043 | Carpet from Shirvan | black and white photo, no colours to read |
 | 0050 | Niche carpet fragment from Kashmir or Lahore | narrow fragment |
+| 0051 | Gabbeh from western Iran | black and white photo, no colours to read |
+| 0060 | Shrub carpet | worn down to the threads |
+| 0062 | The Doria carpet | very pale, needs its own colour work |
+| 0065 | Harshang carpet fragment | black and white photo, no colours to read |
+| 0066 | Northwest Persian medallion fragment | torn fragment on a pink mount |
+| 0067 | Shrub carpet fragment | fragment, photo is soft |
+| 0068 | Khurasan carpet fragment | torn fragment |

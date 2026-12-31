@@ -1,14 +1,20 @@
 {
   "id": "0069",
   "name": "Garden carpet fragment",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/448423",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP343456.jpg",
-    "museum_number": "448423"
+    "museum_number": "448423",
+    "carpet_box": [
+      0.0331,
+      0.0689,
+      0.9697,
+      0.9463
+    ]
   },
   "attribution": {
     "origin": "Attributed to Northwestern Iran or Kurdistan",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1B2A44"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A83F37"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EADBB6"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#CDA25C"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#8D9A74"
+    },
+    {
+      "code": "G",
+      "name": "Green",
+      "hex": "#55745B"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6B4A3A"
+    },
+    {
+      "code": "T",
+      "name": "Tan",
+      "hex": "#A8855F"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Columns are the real ones, followed in the photo. Row height is an estimate.",
+    "redrawn_by_rule": []
+  },
   "medium": "Cotton (warp and weft); wool (pile); symmetrically knotted pile",
-  "dimensions": "L. 109 in. (276.9 cm)\r\nW. 170 in.  (431.8 cm)",
+  "dimensions": "L. 109 in. (276.9 cm); W. 170 in. (431.8 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "20b13f034385ba66626cbf5338c7706a6626fc9414394662d49ccfa2029df154"
+      "chart/weaving-chart.pdf": "eee9c02f40e854abbc4b4bd08196ab8ae7d2a57e52065d4d143291c6a97c04d7",
+      "map/knot-map.png": "21f78a3a1e9a9ac3c0385401be5c110888958ee3abcd9dc49b8297e310d91737",
+      "original/photo.jpg": "20b13f034385ba66626cbf5338c7706a6626fc9414394662d49ccfa2029df154",
+      "restored/restored.jpg": "346b61582083649239da736770ee2a33de5d5e68e09380eb706c1b47db56c0b4"
     },
-    "original_dhash": "616f6f4f4d2d2d29"
+    "original_dhash": "616f6f4f4d2d2d29",
+    "map_sha256": "e7bbec1ca12b1dbcce77c22dbdffbfdae10048326d173866c8de94fde2e0501e",
+    "knots_wide": 1126,
+    "rows": 689,
+    "knots_total": 775814,
+    "knots_per_colour": {
+      "N": 223848,
+      "R": 212685,
+      "I": 183414,
+      "Y": 48591,
+      "S": 42831,
+      "G": 25853,
+      "W": 25891,
+      "T": 12701
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }
