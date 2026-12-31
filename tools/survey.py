@@ -9,6 +9,7 @@ import concurrent.futures as cf
 import json
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -56,18 +57,33 @@ def cm(text):
 def met():
     ids = set()
     for q in ('iran carpet', 'persian carpet', 'iran rug', 'indo-persian carpet', 'caucasus carpet', 'turkmen carpet', 'afghanistan carpet', 'carpet fragment', 'gabbeh', 'polonaise carpet', 'carpet', 'rug'):
-        for start in range(0, 3000, 500):
-            d = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&q={urllib.parse.quote(q)}&offset={start}&limit=500'))
+        # the broad words only in Islamic Art, the others in every department
+        dep = 'departmentId=14&' if q in ('carpet', 'rug', 'carpet fragment') else ''
+        for start in range(0, 1000, 500):
+            d = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1.1/search?{dep}hasImages=true&q={urllib.parse.quote(q)}&offset={start}&limit=500'))
             new = d.get('objectIDs') or []
             ids |= set(new)
             if len(new) < 500:
                 break
     print('met ids', len(ids))
 
+    last, lost = [], []
+
     def one(i):
-        try:
-            o = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1/objects/{i}'))
-        except Exception:
+        o = None
+        for wait in (0, 3, 10, 30):  # the server refuses bursts
+            time.sleep(wait)
+            try:
+                o = json.loads(get(f'https://collectionapi.metmuseum.org/public/collection/v1/objects/{i}'))
+                break
+            except urllib.error.HTTPError as err:
+                if err.code == 404:
+                    return None
+                last.append(str(err))
+            except Exception as err:
+                last.append(str(err))
+        if o is None:
+            lost.append(i)
             return None
         place = ' '.join(filter(None, (o.get('geographyType'), o.get('city'), o.get('region'), o.get('country'), o.get('culture'))))
         if not place.strip():
@@ -75,8 +91,10 @@ def met():
         if not o.get('isPublicDomain') or not o.get('primaryImage') or 'rug' not in o.get('classification', '').lower() or not re.search(PLACES, place, re.I):
             return None
         return dict(museum='met', number=str(i), title=o['title'], origin=place, date=o.get('objectDate'), medium=o.get('medium'), dimensions=o.get('dimensions'), image=o['primaryImage'], page=o['objectURL'])
-    with cf.ThreadPoolExecutor(8) as ex:
-        return [r for r in ex.map(one, sorted(ids)) if r]
+    with cf.ThreadPoolExecutor(3) as ex:
+        rows = [r for r in ex.map(one, sorted(ids)) if r]
+    print('met errors', len(last), 'objects lost', len(lost), set(last[-5:]))
+    return rows
 
 
 def cma():
