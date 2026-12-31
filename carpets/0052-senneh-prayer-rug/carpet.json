@@ -1,0 +1,32 @@
+{
+  "id": "0052",
+  "name": "Senneh prayer rug",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/452193",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP166864.jpg",
+    "museum_number": "452193"
+  },
+  "attribution": {
+    "origin": "Attributed to Sanandaj Northwestern Iran",
+    "date": "late 18th–early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Cotton (warp), wool (weft); tapestry-woven",
+  "dimensions": "L. 64 1/2 in. (163.8 cm)\r\nW. 48 1/4  in. (122.5 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "01c65d1ccec054bad94e73c3c79e4a1123c7a16ed371cfe7a3438ee405521117"
+    },
+    "original_dhash": "7949494d17231319"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0058",
+  "name": "Silk carpet dated 1863",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/451375",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP221219.jpg",
+    "museum_number": "451375"
+  },
+  "attribution": {
+    "origin": "Attributed to Iran",
+    "date": "dated 1280 AH/1863 CE",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Silk (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "L. 120 in. (304.8 cm)\r\nW. 93 1/2 in. (237.5 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "53de8145ca7b3969b52cd75c188e0f3d3916ec1a14e947c92b6a2b0a6976272b"
+    },
+    "original_dhash": "2b43034d4959113b"
+  }
+}

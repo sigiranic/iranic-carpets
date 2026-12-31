@@ -1,0 +1,32 @@
+{
+  "id": "0055",
+  "name": "Tapestry carpet, probably Kashan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/450506",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP-14133-001.jpg",
+    "museum_number": "450506"
+  },
+  "attribution": {
+    "origin": "Attributed to probably Kashan Iran",
+    "date": "late 16th–early 17th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Silk, metal wrapped thread; tapestry weave",
+  "dimensions": "Textile: \r\n             L. 87 in. (221 cm)\r\n             W. 58 1/2 in (148.6 cm)\r\nMount: \r\n             H. 95 1/2 in. (242.6 cm)\r\n             W. 66 1/2 in. (168.9 cm)\r\n             D. 2 in. (5.1 cm)\r\n             Wt. 135 lbs. (61.2 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "54e71e4f95ed709bd82a7b5131a7f8ed47f3188048f824dada5f41fb2f20b9b5"
+    },
+    "original_dhash": "4d33295533492b6d"
+  }
+}

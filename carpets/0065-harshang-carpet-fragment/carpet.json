@@ -1,0 +1,33 @@
+{
+  "id": "0065",
+  "name": "Harshang carpet fragment",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447528",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "grey": true,
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/53621.jpg",
+    "museum_number": "447528"
+  },
+  "attribution": {
+    "origin": "Attributed to Northwestern Iran or Transcaucasia",
+    "date": "early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Linen (warp), wool (weft and pile); symmetrically knotted pile",
+  "dimensions": "H. 57 in. (144.8 cm)\r\nW. 57 in. (144.8 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "b1f47f8b079b49356087e5b4500df9846e91921a88f80cf73b9c53c738c65bbf"
+    },
+    "original_dhash": "615571656571713f"
+  }
+}

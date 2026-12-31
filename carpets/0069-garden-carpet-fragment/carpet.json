@@ -1,0 +1,32 @@
+{
+  "id": "0069",
+  "name": "Garden carpet fragment",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/448423",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP343456.jpg",
+    "museum_number": "448423"
+  },
+  "attribution": {
+    "origin": "Attributed to Northwestern Iran or Kurdistan",
+    "date": "18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Cotton (warp and weft); wool (pile); symmetrically knotted pile",
+  "dimensions": "L. 109 in. (276.9 cm)\r\nW. 170 in.  (431.8 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "20b13f034385ba66626cbf5338c7706a6626fc9414394662d49ccfa2029df154"
+    },
+    "original_dhash": "616f6f4f4d2d2d29"
+  }
+}
