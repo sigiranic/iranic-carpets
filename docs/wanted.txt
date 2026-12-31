@@ -8,3 +8,26 @@ cma 1989.473 Kazak carpet
 cma 2006.201 Saryk main carpet
 cma 1936.17 Millefleurs carpet from Kashmir
 cma 1916.1259 Summer carpet
+met 446951 Carpet from Iran, 16th century
+met 445310 Carpet from Iran, 17th century
+met 446954 Carpet from Iran, second half 16th century
+met 446642 Silk animal carpet from Kashan
+met 446645 Silk Kashan carpet, 16th century
+met 446636 Silk Kashan carpet, second half 16th century
+met 446958 Carpet from Iran, 17th century, smaller photo
+met 445996 Compartment carpet with dragons and phoenixes
+met 446631 Repeating tree carpet
+met 446960 Polonaise carpet, probably Kashan
+met 447469 Marasali prayer rug, dated 1808-9
+met 447472 Lattice rug from Shirvan
+met 447483 Star Kazak carpet
+met 447470 Triple medallion carpet, probably Kuba
+met 447484 Carpet from the South Caucasus
+met 445309 Carpet from Shirvan
+met 447487 Geometric medallion carpet, probably Kuba
+met 447485 Dragon carpet from Azerbaijan
+met 447501 Tent door hanging, Central Asia
+met 447504 Tekke main carpet
+met 447506 Yomut main carpet
+met 447079 Fragment of a floral carpet
+met 446643 Niche carpet fragment from Kashmir or Lahore
