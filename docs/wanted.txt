@@ -52,3 +52,31 @@ met 829962 Shrub carpet fragment
 met 453323 Khurasan carpet fragment
 met 448423 Garden carpet fragment
 met 451348 Vase-technique carpet with cartouches
+# Second Iran round
+met 681539 Bakhtiari saddle cover
+met 451062 Tapestry carpet, probably Kashan, third piece
+met 454032 Fragment of a Safavid carpet
+met 453358 Silk carpet, late 18th century
+met 445361 Carpet from Iran or Azerbaijan, 18th century
+met 451027 Polonaise carpet, probably Isfahan
+met 451024 Polonaise carpet, Isfahan or Kashan
+met 451350 Polonaise carpet, 17th century
+met 451669 Turkmen carpet, early 19th century
+met 452828 Carpet from northwestern Iran or the Caucasus
+met 446632 Carpet from Iran, 17th century, all wool
+met 447535 Carpet from Iran, mid-16th century
+met 448459 Carpet fragment, Iran, 17th century
+met 452188 Carpet fragment, Iran, 17th to 18th century
+met 451060 Carpet fragment, Iran, 17th century, all wool
+# Greater Iran
+met 452312 Dragon soumak carpet, Azerbaijan
+met 452596 Yomut main carpet, late 18th century
+met 448419 Caucasian carpet, early 19th century
+met 448422 Geometric medallion carpet, probably Kuba
+met 452598 Salor main carpet
+met 447505 Yomut carpet with octagonal guls
+met 447578 Caucasian carpet, 18th century
+met 448418 Carpet from Shirvan, early 19th century
+met 445363 Lozenge medallion rug, probably Kuba
+met 452315 Double-ended Kazak dated 1797
+met 447580 Dragon carpet from the Caucasus
