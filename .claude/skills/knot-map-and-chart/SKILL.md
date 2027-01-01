@@ -45,6 +45,12 @@ If a photo has about 3 or more pixels per knot, the pile shows as a faint ripple
 
 Say in the README which of the two, columns or rows, was followed and which was estimated.
 
+## The quick way
+
+`python3 tools/map_direct.py carpets/ID` does steps 1 to 3 from `pipeline/settings.json`. Leave `wools` out and it chooses the colours itself, then writes them to the settings so you can correct them. Use `corners` and `size` for a photo taken at an angle. Use `tools/map_mirror.py` when one half is more worn than the other. Always compare the result with the photo.
+
+Never chart writing from a photo without someone who can read it, above all verses from the Qur'an.
+
 ## Palette
 
 Each colour has a one-letter code, a name and a hex value. Use 8 to 12. Two shades that a weaver cannot tell apart in the basket should be one. The order in `carpet.json` is the colour's number in the map hash, so do not reorder it.

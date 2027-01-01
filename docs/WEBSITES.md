@@ -8,9 +8,9 @@
 
 | Website | What we take | Can we publish it? |
 |---|---|---|
-| [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection) | Photos and records of carpets 0002 to 0009 and from 0028 on | Yes, for objects marked public domain |
+| [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection) | Photos and records of carpets 0002 to 0007 and from 0028 on | Yes, for objects marked public domain |
 | [The Met Collection API](https://metmuseum.github.io/) | Object data and image links | Yes, for objects marked public domain |
-| [The Cleveland Museum of Art](https://www.clevelandart.org/art/collection/search) | Photos and records of carpets 0010 to 0027 | Yes, for objects marked CC0 |
+| [The Cleveland Museum of Art](https://www.clevelandart.org/art/collection/search) | Photos and records of carpets 0010 to 0026 | Yes, for objects marked CC0 |
 | [Cleveland Open Access API](https://openaccess-api.clevelandart.org/) | Object data, sizes and knot types | Yes, for objects marked CC0 |
 | [The Art Institute of Chicago](https://www.artic.edu/collection) | Carpets found, not added yet | Yes, for objects marked CC0 |
 

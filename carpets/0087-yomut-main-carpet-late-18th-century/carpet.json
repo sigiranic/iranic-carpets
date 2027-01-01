@@ -1,14 +1,20 @@
 {
   "id": "0087",
   "name": "Yomut main carpet, late 18th century",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/452596",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP282000.jpg",
-    "museum_number": "452596"
+    "museum_number": "452596",
+    "carpet_box": [
+      0.035,
+      0.0175,
+      0.9657,
+      0.9696
+    ]
   },
   "attribution": {
     "origin": "Attributed to Central Asia Western Turkmenistan",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "V",
+      "name": "Violet brown",
+      "hex": "#5D3B4C"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool pile on wool and cotton foundation",
-  "dimensions": "H. 108 1/2 in. (275.6 cm)\r\nW. 69 in. (175.2 cm)",
+  "dimensions": "H. 108 1/2 in. (275.6 cm); W. 69 in. (175.2 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "9f79b75af66763a5743bd88896f40a2d8d2236c691f452d642333c65acb4b160"
+      "chart/weaving-chart.pdf": "9c8a32cc561bd318889f44c8eddf14cba30ab1f6474db9b36fcdc9fa9bd8f816",
+      "map/knot-map.png": "a6b8072e32eb9364727529a6670d857a105339f87d5068737a27d51751fc61bd",
+      "original/photo.jpg": "9f79b75af66763a5743bd88896f40a2d8d2236c691f452d642333c65acb4b160",
+      "restored/restored.jpg": "0537039745c41b96e154fe9dd7e21104cae01bfad9c37f707fb2275fe0852453"
     },
-    "original_dhash": "2b2b332b33230b1f"
+    "original_dhash": "2b2b332b33230b1f",
+    "map_sha256": "c755a5b6e5161773293c2f4c4faf5d9ef24e0830854eb176e5fdb637b3063bd3",
+    "knots_wide": 693,
+    "rows": 1090,
+    "knots_total": 755370,
+    "knots_per_colour": {
+      "W": 153125,
+      "M": 153345,
+      "K": 138776,
+      "I": 100996,
+      "D": 68455,
+      "R": 67410,
+      "V": 47735,
+      "E": 13527,
+      "C": 7029,
+      "G": 4972
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

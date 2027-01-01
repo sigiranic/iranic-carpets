@@ -59,6 +59,14 @@
   "met-pictorial": [
    "Pictorial carpet, The Met 451894",
    "https://www.metmuseum.org/art/collection/search/451894"
+  ],
+  "met-trees": [
+   "Carpet with animals and trees, The Met 452828",
+   "https://www.metmuseum.org/art/collection/search/452828"
+  ],
+  "met-cypress": [
+   "Silk carpet, The Met 453358",
+   "https://www.metmuseum.org/art/collection/search/453358"
   ]
  },
  "pages": [
@@ -276,20 +284,30 @@
    "title": "Animals",
    "ground": "#d6a24c",
    "ink": "#24170a",
-   "intro": "Safavid weavers put real and imaginary animals among the flowers. These are close-ups of museum photos. We have not restored these carpets yet.",
+   "intro": "Safavid weavers put real and imaginary animals among the flowers. Some pictures here are knot maps, others are close-ups of museum photos.",
    "items": [
     {
      "name": "Lion",
-     "text": "Walking with an open mouth and a curled mane, and in pairs attacking stags.",
-     "source": "ardabil",
+     "text": "Walking with an open mouth and a curled mane.",
+     "source": "cma-animal",
      "crops": [
       [
        "0010",
        "lion.jpg"
-      ],
+      ]
+     ]
+    },
+    {
+     "name": "Hunting cat and deer",
+     "text": "A dark spotted cat leaps on a pale spotted deer. The pair appears twice at the top of this carpet from northwestern Iran or the Caucasus.",
+     "source": "met-trees",
+     "crops": [
       [
-       "0009",
-       "lions-and-stags.jpg"
+       "0080",
+       48,
+       180,
+       200,
+       325
       ]
      ]
     },
@@ -397,9 +415,23 @@
    "items": [
     {
      "name": "Cypress",
-     "text": "Tall, narrow and toothed at the edge, growing out of a small red bed.",
+     "text": "Tall, narrow and toothed at the edge. The first two come from a silk carpet of the late 18th century (The Met 453358), where three stand in a row.",
      "source": "cma-animal",
      "crops": [
+      [
+       "0074",
+       222,
+       90,
+       365,
+       575
+      ],
+      [
+       "0074",
+       407,
+       218,
+       500,
+       542
+      ],
       [
        "0010",
        "cypress.jpg"
@@ -454,13 +486,7 @@
      ]
     }
    ],
-   "wanted": [
-    {
-     "name": "Cypress with flowering plants",
-     "where": "On a silk carpet from Qom dated 1662.",
-     "source": "iranica-designs"
-    }
-   ],
+   "wanted": [],
    "cover": [
     "0010",
     "blossoming-tree.jpg"

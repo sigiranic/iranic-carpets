@@ -1,7 +1,7 @@
 {
   "id": "0014",
   "name": "Fragment with animals from Rayy",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1988.243/1988.243_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1988.243",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.1445,
+      0.0603,
+      0.9259,
+      0.9504
+    ]
   },
   "attribution": {
     "origin": "Iran, Rayy",
@@ -24,12 +30,65 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#D2B07A"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#94A068"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "35c8e460112d3f98f11167f42bd8934a9c083eae0e8e843ff39a35b405ec90a6"
+      "chart/weaving-chart.pdf": "97e7598f36f74d7c053baadc69623de9af2253c29dcea8aeaf1f964a7d96e08c",
+      "map/knot-map.png": "e80d78c2bf170e664651f6fd1ecb8abfc5d4a39903d2209c931974cd1077d0de",
+      "original/photo.jpg": "35c8e460112d3f98f11167f42bd8934a9c083eae0e8e843ff39a35b405ec90a6",
+      "restored/restored.jpg": "91b101ec63512a76a438a1c79b5e7855006a5ab6674c3525dab55083f5c410e3"
     },
-    "original_dhash": "27172517336d2d37"
+    "original_dhash": "27172517336d2d37",
+    "map_sha256": "379ceb81d37dcfadfacbe72eadb0c6c77dc8fa1b1caa724e7d13f63f5f342096",
+    "knots_wide": 239,
+    "rows": 414,
+    "knots_total": 98946,
+    "knots_per_colour": {
+      "C": 64488,
+      "E": 18738,
+      "S": 6622,
+      "R": 6371,
+      "I": 2151,
+      "W": 576
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

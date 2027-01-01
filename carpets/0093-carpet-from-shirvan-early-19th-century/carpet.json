@@ -1,14 +1,20 @@
 {
   "id": "0093",
   "name": "Carpet from Shirvan, early 19th century",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/448418",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP343420.jpg",
-    "museum_number": "448418"
+    "museum_number": "448418",
+    "carpet_box": [
+      0.0743,
+      0.0219,
+      0.9147,
+      0.977
+    ]
   },
   "attribution": {
     "origin": "Attributed to Shirvan Azerbaijan",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
-  "dimensions": "L. 155 3/4 in. (395.6 cm)\r\nW. 65 in. (165.1 cm)",
+  "dimensions": "L. 155 3/4 in. (395.6 cm); W. 65 in. (165.1 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "113de6b940871a3e03b6fa1899fae56c7c7ed62519d856385077c874bd780d0f"
+      "chart/weaving-chart.pdf": "507e74ed66c08d924753cacc283dfea65d7b669bf6d96a4d95ef643cfbdae2a1",
+      "map/knot-map.png": "eef25b63e03801eefa53c1944b944c3ab3da9ba90fc2d5cce3bb7ed84cc5ee10",
+      "original/photo.jpg": "113de6b940871a3e03b6fa1899fae56c7c7ed62519d856385077c874bd780d0f",
+      "restored/restored.jpg": "75067410ff1b0132a88861c7ea2723f312396c09430986ab8a0932420027f5eb"
     },
-    "original_dhash": "1717171757171755"
+    "original_dhash": "1717171757171755",
+    "map_sha256": "8835c7b4c8d05a2fccd10bd8d8dc249d9d513328fe5f36941b38b356d2cadd78",
+    "knots_wide": 555,
+    "rows": 1399,
+    "knots_total": 776445,
+    "knots_per_colour": {
+      "W": 104038,
+      "N": 177254,
+      "R": 151451,
+      "C": 61075,
+      "I": 124060,
+      "K": 53561,
+      "D": 24089,
+      "P": 25725,
+      "G": 16604,
+      "E": 38588
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

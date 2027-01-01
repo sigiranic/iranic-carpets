@@ -76,7 +76,7 @@
   "dimensions": "Mount Dimensions: L. 105 1/2 in. (268 cm); W. 76 1/2 in. (194.3 cm); Weight in mount: 555 lbs (251.7 kg)",
   "computed": {
     "files_sha256": {
-      "chart/weaving-chart.pdf": "6e00f54b5e8edbea2dc214c70dba5cf434ccb8e9a76f2bc4f3349c46c1c5d317",
+      "chart/weaving-chart.pdf": "d9a6d3f5b5c8bd75b23ec142bae1b19df9bb0e2eff8555838f1c59362cf31838",
       "map/knot-map.png": "470c87ed6c6fb32239d74f6f966e2eedfad0a8b046aacf76aa6fba52e7b44452",
       "matched/left-half.jpg": "318437b024249ee302364cfb3417e7bdf30cba89d324a4c882b6cd5eb5f36e6e",
       "matched/merged-half.jpg": "a360e606d91d7db362a6a7f4acfe0f0be084a9504d536e7d213f017f024058c4",

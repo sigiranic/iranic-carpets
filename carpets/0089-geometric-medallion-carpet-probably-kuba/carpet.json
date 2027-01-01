@@ -1,14 +1,20 @@
 {
   "id": "0089",
   "name": "Geometric medallion carpet, probably Kuba",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/448422",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP220794.jpg",
-    "museum_number": "448422"
+    "museum_number": "448422",
+    "carpet_box": [
+      0.0456,
+      0.0338,
+      0.9715,
+      0.9788
+    ]
   },
   "attribution": {
     "origin": "Attributed to probably Kuba present-day Azerbaijan",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
-  "dimensions": "Rug: L. 125 1/8 in. (317.8 cm)\r\n         W. 66 1/4 in. (168.3 cm)",
+  "dimensions": "Rug: L. 125 1/8 in. (317.8 cm); W. 66 1/4 in. (168.3 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "ce87b3161c5c0f6f4f3e4bf49f1e3ba2c3f972a31586d6e623b070437d69c21c"
+      "chart/weaving-chart.pdf": "bdfd551e37ba35b20092e5dd0b3c821c2316c52b4585435bc875f88c3c65f07f",
+      "map/knot-map.png": "5f76f1f10746ac26136c06056848db5d6d3dd5158b9e17a00204d3b477fd8c79",
+      "original/photo.jpg": "ce87b3161c5c0f6f4f3e4bf49f1e3ba2c3f972a31586d6e623b070437d69c21c",
+      "restored/restored.jpg": "9e0c0b9c8072a866db3c39f58790780179e385532d965dbf03e06df8d6b442a6"
     },
-    "original_dhash": "6323333333133333"
+    "original_dhash": "6323333333133333",
+    "map_sha256": "ec30f574c4ca7149e26d290ce6b81182ca0b1cba4b04160dc068c9b7a5605e83",
+    "knots_wide": 651,
+    "rows": 1261,
+    "knots_total": 820911,
+    "knots_per_colour": {
+      "I": 210346,
+      "D": 198391,
+      "E": 109568,
+      "R": 121968,
+      "W": 52247,
+      "C": 38208,
+      "N": 40345,
+      "P": 25032,
+      "M": 13823,
+      "K": 10983
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

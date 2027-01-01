@@ -1,14 +1,20 @@
 {
   "id": "0026",
   "name": "Millefleurs carpet from Kashmir",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://clevelandart.org/art/1936.17",
     "holder": "The Cleveland Museum of Art",
     "rights": "CC0",
     "image_url": "https://openaccess-cdn.clevelandart.org/1936.17/1936.17_print.jpg",
-    "museum_number": "1936.17"
+    "museum_number": "1936.17",
+    "carpet_box": [
+      0.0354,
+      0.0296,
+      0.9699,
+      0.972
+    ]
   },
   "attribution": {
     "origin": "India, Kashmir",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "L",
+      "name": "Light blue",
+      "hex": "#86A3AE"
+    },
+    {
+      "code": "V",
+      "name": "Violet brown",
+      "hex": "#5D3B4C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Pashmina (wool): asymmetrical knot",
   "dimensions": "Average: 292.7 x 248.9 cm (115 1/4 x 98 in.)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "08529e8fbf04ee82857936e0cc05c0e29fdf164dfde9c00957df2eb0d18ce123"
+      "chart/weaving-chart.pdf": "cb3d4150786bd238d59d8ebe893c45e959852db40101678cd1e64483f39b4134",
+      "map/knot-map.png": "728fca48393ba1a282d2a3ced119c142913bc2a278d80c75946c0233530a48ca",
+      "original/photo.jpg": "08529e8fbf04ee82857936e0cc05c0e29fdf164dfde9c00957df2eb0d18ce123",
+      "restored/restored.jpg": "85f9917670522abe19e50f7b560bf3faaf9decdcd8408489d08e21cce49583d5"
     },
-    "original_dhash": "15614d5161415555"
+    "original_dhash": "15614d5161415555",
+    "map_sha256": "d67b73fa3fae81450a9aab430b3509b7e386d3f282908ef5adb52289ac737268",
+    "knots_wide": 766,
+    "rows": 891,
+    "knots_total": 682506,
+    "knots_per_colour": {
+      "M": 369281,
+      "W": 36333,
+      "P": 45584,
+      "C": 73226,
+      "I": 66388,
+      "D": 18546,
+      "G": 21245,
+      "E": 34236,
+      "L": 9638,
+      "V": 8029
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

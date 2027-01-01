@@ -82,7 +82,7 @@
   },
   "computed": {
     "files_sha256": {
-      "chart/weaving-chart.pdf": "3b45af5d58239005712363f52365fc76f5145a33404bdcd15994de56968242a9",
+      "chart/weaving-chart.pdf": "3bd79b198015bb5f50dd90afd6cb87bcb4769ad197b3fbd46a606c5ef9843432",
       "map/knot-map.png": "4c9a9ad0d1402a67713657299d47f74456b4d348d88318e9a0d8db54f9693d8f",
       "original/photo.jpg": "ac1237a97088842422c3cea48f6e994ec1ebf0a8981dfbc2937c6eed7b783270",
       "restored/restored.jpg": "48d537a4707871b3f45a91c4817cd9bb39b143cb9a0fd657299ce6d9c056f02f"

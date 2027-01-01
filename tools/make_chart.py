@@ -5,11 +5,13 @@
 """
 import argparse
 import sys
+from io import BytesIO
 from pathlib import Path
 
 import cv2
 import numpy as np
 from PIL import Image
+from reportlab import rl_config
 from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas
@@ -19,6 +21,7 @@ sys.path.insert(0, str(ROOT))
 from carpetkit import io
 
 COLS, ROWS, CELL = 58, 86, 3.1  # knots per A4 page, square size in mm
+rl_config.useA85 = 0  # smaller files
 LUMA = np.array([.3, .59, .11])
 
 
@@ -32,6 +35,13 @@ def restored(A, RGB, ratio=1, s=6):
     g = (1 - .13 * (np.arange(H * s) % s == s - 1))[:, None] * (1 - .08 * (np.arange(W * s) % s == s - 1))[None]
     v = np.clip(v * (t * g)[..., None], 0, 255).astype(np.uint8)
     return cv2.resize(v, (W * 4, round(H * 4 / ratio)), interpolation=cv2.INTER_AREA)
+
+
+def jpeg(im):
+    b = BytesIO()
+    im.save(b, 'JPEG', quality=86)
+    b.seek(0)
+    return ImageReader(b)
 
 
 def chart(path, rec, A, picture):
@@ -59,7 +69,7 @@ def chart(path, rec, A, picture):
     T(15, 277, f"{rec['id']}  {rec['name']}", 20, 1)
     T(15, 269, f'{W} knots wide x {H} rows = {A.size:,} knots, {len(pal)} colours', 11)
     k = min(248 / HV, 180 / W)
-    c.drawImage(ImageReader(Image.fromarray(picture).resize((W * 2, round(HV * 2)))), (105 - W * k / 2) * mm, (262 - HV * k) * mm, W * k * mm, HV * k * mm)
+    c.drawImage(jpeg(Image.fromarray(picture).resize((W * 2, round(HV * 2)))), (105 - W * k / 2) * mm, (262 - HV * k) * mm, W * k * mm, HV * k * mm)
     c.showPage()
 
     T(15, 277, 'Colour key', 18, 1)
@@ -124,27 +134,28 @@ def chart(path, rec, A, picture):
     X, Y = 17, 11
     pale = RGB * .72 + 255 * .28
     white = pale @ LUMA < 140
+    pale8 = np.uint8(pale.round())
     for i, j, a, b, p, q in pages:
         T(X, 290.5, name(i, j), 13, 1)
         T(X + 14, 290.5, f'Columns {a + 1}-{b}   Rows {p + 1}-{q}' + ('   (last column = centre)' if half and W % 2 and b == CW else ''), 9)
         T(200, 290.5, 'Row 1 is at the bottom', 8, 0, 'r')
-        for r in range(p, q):
-            x = a
-            while x < b:
-                e = x
-                while e < b and up[r, e] == up[r, x]:
-                    e += 1
-                c.setFillColorRGB(*(pale[up[r, x]] / 255))
-                c.rect((X + (x - a) * CELL) * mm, (Y + (r - p) * CH) * mm, (e - x) * CELL * mm, CH * mm, 0, 1)
-                x = e
+        w_, h_ = (b - a) * CELL * mm, (q - p) * CH * mm
+        # one small picture for the squares, enlarged 8 times so that no PDF reader blurs it
+        sq = np.kron(up[p:q, a:b][::-1], np.ones((8, 8), np.uint8)).astype(np.uint8)
+        c.drawImage(ImageReader(Image.fromarray(pale8[sq])), X * mm, Y * mm, w_, h_)
         fs = min(5.4, CH * 2.5)
-        c.setFont('Helvetica', fs)
-        for w in (False, True):
-            c.setFillColorRGB(*((1, 1, 1) if w else (.1, .1, .1)))
+        for w in (False, True):  # dark letters, then white ones; each row is one line of text
+            t = c.beginText()
+            t.setFont('Courier-Bold', fs)
+            t.setCharSpace(CELL * mm - .6 * fs)
+            t.setFillColorRGB(*((1, 1, 1) if w else (.1, .1, .1)))
             for r in range(p, q):
-                for x in range(a, b):
-                    if white[up[r, x]] == w:
-                        c.drawCentredString((X + (x - a + .5) * CELL) * mm, (Y + (r - p + .5) * CH) * mm - fs * .35, code[up[r, x]])
+                line = ''.join(code[v] if white[v] == w else ' ' for v in up[r, a:b]).rstrip()
+                if line.strip():
+                    t.setTextOrigin((X + .5 * CELL) * mm - .3 * fs, (Y + (r - p + .5) * CH) * mm - fs * .3)
+                    t.textOut(line)
+            t.setCharSpace(0)
+            c.drawText(t)
         for v in range(a, b + 1):
             m = v % 10 == 0
             c.setStrokeColorRGB(*((0,) * 3 if m else (.35,) * 3)); c.setLineWidth(.9 if m else .15)

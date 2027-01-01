@@ -94,8 +94,8 @@
   },
   "computed": {
     "files_sha256": {
-      "chart/weaving-chart-completed.pdf": "9d7017f7a5d4ce5bd305898877b471f934bb079b905f6d93a04d77841a5fe829",
-      "chart/weaving-chart.pdf": "2f428d8ae351dff906609d4294ebcc087a6bd404c21abb087c6c68f35c322f25",
+      "chart/weaving-chart-completed.pdf": "eeda1a2387dc6b149d07af3ec9888784e06e2ca603bd0f9623c854bb09201439",
+      "chart/weaving-chart.pdf": "6a715d6a82508cc846f9a2d974992291c8e94628b485cf766029ee35cc880d68",
       "details/birds.jpg": "32e0b51c9910e270282790d1e02f923b2d95395f75d1eb8b111e01c1b62e3573",
       "details/blossoming-tree.jpg": "a929c16759ef84ed6be98ade486eea8748b55edda7bdbbf61f91bd381837e1e3",
       "details/cypress.jpg": "782aaed4a4666e7d3b11183e8bad69a31e01ecf9b2878865e00e24ad897e8801",

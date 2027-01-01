@@ -84,7 +84,7 @@
   },
   "computed": {
     "files_sha256": {
-      "chart/weaving-chart.pdf": "191a6322af1f3731debf31db9d4f29a363f1ebe7b58a295d89f282bde91be56c",
+      "chart/weaving-chart.pdf": "0be43863c93d939b12cfffe6b2a0dc952fe1c27e75fb49fdf11eefd06abeecbf",
       "details/plants.jpg": "c3d9c0e31e13f8775abc6bedc7463f6be257bfa5f751ea9029e0d1c22976fab4",
       "map/knot-map.png": "4041dd1e78a4f2b0be8c40b587bd54169a9ca2c66c84ff29f6c1fc3dbc0e1d28",
       "matched/left-half.jpg": "265e765395eeb229fdfeef8ffd8fecfea33fa5c44d685ff05505f7d775ffe3b0",

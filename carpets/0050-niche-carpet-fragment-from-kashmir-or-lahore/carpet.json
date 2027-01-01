@@ -1,14 +1,21 @@
 {
   "id": "0050",
   "name": "Niche carpet fragment from Kashmir or Lahore",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/446643",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DT210450.jpg",
-    "museum_number": "446643"
+    "museum_number": "446643",
+    "carpet_box": [
+      0.0045,
+      0.0215,
+      0.9943,
+      0.9742
+    ],
+    "straight": "matched/straightened.jpg"
   },
   "attribution": {
     "origin": "Made in Kashmir or Lahore India or Pakistan",
@@ -19,14 +26,92 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#8C9768"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "O",
+      "name": "Rust orange",
+      "hex": "#C4703C"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk (warp and weft), pashmina wool (pile); asymmetrically knotted pile",
   "dimensions": "Textile: L. 6 in. (15.2 cm); W. 25 1/2 in. (64.8 cm); Mount: L. 10 3/4 in. (27.3 cm); W. 30 5/8 in. (77.8 cm); D. 1 in. (2.5 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "c2caff1c924e1e42717a4fb1f1a548ff4e4f27a0a4a6ffbebffa590b778f54e9"
+      "chart/weaving-chart.pdf": "2e70ba4ab214fcbc2538d246c477167d78a6420263120e8c89ce6a5d320efdb5",
+      "map/knot-map.png": "63a6d4cca3967ca22dfb903f60a7ede457e6ff652539f03a3f6ca1b7e4fb1489",
+      "matched/straightened.jpg": "9938072beab061ce1b9553edc528ce2bc607df20fc5b37b902603a4def7452ad",
+      "original/photo.jpg": "c2caff1c924e1e42717a4fb1f1a548ff4e4f27a0a4a6ffbebffa590b778f54e9",
+      "restored/restored.jpg": "6967a6f3045b1a2be91701e607817f67bad691c0c872f28c58b71b7dd841103a"
     },
-    "original_dhash": "90216377774939a0"
+    "original_dhash": "90216377774939a0",
+    "map_sha256": "53b487d70706c7d4d32ab5ca988d4db1fa9fc9103432e6f2ce92c389e3197f56",
+    "knots_wide": 665,
+    "rows": 134,
+    "knots_total": 89110,
+    "knots_per_colour": {
+      "I": 26766,
+      "S": 16505,
+      "C": 13048,
+      "G": 7509,
+      "O": 8816,
+      "R": 7639,
+      "W": 3306,
+      "K": 4039,
+      "P": 803,
+      "D": 679
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

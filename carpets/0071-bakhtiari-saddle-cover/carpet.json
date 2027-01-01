@@ -1,14 +1,21 @@
 {
   "id": "0071",
   "name": "Bakhtiari saddle cover",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/681539",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP700911.jpg",
-    "museum_number": "681539"
+    "museum_number": "681539",
+    "carpet_box": [
+      0.0044,
+      0.0065,
+      0.995,
+      0.9917
+    ],
+    "straight": "matched/straightened.jpg"
   },
   "attribution": {
     "origin": "From Bakhtiari tribe Western Iran",
@@ -19,14 +26,92 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "L",
+      "name": "Outside the shape, not woven",
+      "hex": "#F6F4EE"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, ground weft, and pile); symmetrically knotted pile",
-  "dimensions": "H. 29 in. (73.7 cm)\r\nW. 44 in. (111.8 cm)",
+  "dimensions": "H. 29 in. (73.7 cm); W. 44 in. (111.8 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "580ab3ebd7b03fd0d6980e8719322b991b26a42002190e7fc5d4a5fb48e92892"
+      "chart/weaving-chart.pdf": "4b4484ca003a5fd08914624e03fe4f4434010a81963106d717529938bb7fe2c7",
+      "map/knot-map.png": "b75154f2337671863287e77794b6ad2c03939794742b20ee439386495c6baae2",
+      "matched/straightened.jpg": "97faadef432d04f2abc09ea7f7f024b48a62d9142891cbe8c027832605317e5d",
+      "original/photo.jpg": "580ab3ebd7b03fd0d6980e8719322b991b26a42002190e7fc5d4a5fb48e92892",
+      "restored/restored.jpg": "764b04e5f010d177adbb2306534378be296e5bfadf59388822b8acb0e8b91cb6"
     },
-    "original_dhash": "cc8e2b3335555571"
+    "original_dhash": "cc8e2b3335555571",
+    "map_sha256": "4d1ac97e1ca2d0aab763a74c2328762c2613a6f1fa41c8fff3fbe4be360e6f4b",
+    "knots_wide": 680,
+    "rows": 456,
+    "knots_total": 310080,
+    "knots_per_colour": {
+      "C": 56489,
+      "E": 49870,
+      "K": 38485,
+      "W": 18707,
+      "R": 25008,
+      "I": 16099,
+      "N": 13627,
+      "M": 6585,
+      "L": 84155,
+      "G": 1055
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

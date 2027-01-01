@@ -1,7 +1,7 @@
 {
   "id": "0006",
   "name": "The Emperor's Carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP245045.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "450509",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0537,
+      0.0074,
+      0.9533,
+      0.9882
+    ]
   },
   "attribution": {
     "origin": "Attributed to Iran",
@@ -24,13 +30,90 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#D0A24A"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
+      "chart/weaving-chart.pdf": "ce760d1bc09066a15860a5692c6a3d709c295982a4556d3471300541effe8ff8",
       "details/animals.jpg": "73c4da16c513da69d3849755054f03568ce7cf8b7ac714d63d2ca30f52ddccb1",
-      "original/photo.jpg": "cf89ec447c621afcd2cd7623c51866e3a8ad0b3c3690abf90af408e105e91f22"
+      "map/knot-map.png": "264f34758c7fdcffa7808f89202fbdf34b253eff67bcbe7f21cca2eb10cb97b2",
+      "original/photo.jpg": "cf89ec447c621afcd2cd7623c51866e3a8ad0b3c3690abf90af408e105e91f22",
+      "restored/restored.jpg": "7555f201ef0a1bfba51f16e04cca17e1e057aee9710b8c4934de233c3a50f18b"
     },
-    "original_dhash": "5545654545455575"
+    "original_dhash": "5545654545455575",
+    "map_sha256": "c7b6c0be60cf8f260ed0551c8a92be9dd3905701d71ab9bad166452d096d1e35",
+    "knots_wide": 637,
+    "rows": 1454,
+    "knots_total": 926198,
+    "knots_per_colour": {
+      "P": 133773,
+      "M": 227757,
+      "C": 86543,
+      "G": 106737,
+      "W": 33163,
+      "D": 46488,
+      "Y": 80823,
+      "K": 92890,
+      "I": 80062,
+      "R": 37962
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

@@ -1,14 +1,20 @@
 {
   "id": "0090",
   "name": "Salor main carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/452598",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP331125.jpg",
-    "museum_number": "452598"
+    "museum_number": "452598",
+    "carpet_box": [
+      0.0619,
+      0.0525,
+      0.9317,
+      0.9428
+    ]
   },
   "attribution": {
     "origin": "Attributed to Central Asia Sothern Turkmenistan",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "V",
+      "name": "Violet brown",
+      "hex": "#5D3B4C"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft, and pile), silk; asymmetrically knotted pile",
-  "dimensions": "Rug: H. 127 1/4 in. (323.2 cm)\r\n         W. 97 3/4 in. (248.3 cm)",
+  "dimensions": "Rug: H. 127 1/4 in. (323.2 cm); W. 97 3/4 in. (248.3 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "744b6e723e6a71867c46238028e4c83f2d6956e9e98d4a190062e621a9810d74"
+      "chart/weaving-chart.pdf": "cfaae6afc634b51bb1ff697e7ed16a2c8b446aa5235140e381ed25e809b1f4a0",
+      "map/knot-map.png": "7e779a5be0ca60dc0c50b24f43a2405e4b175c6a572d5ea9c9ac9efa44a10041",
+      "original/photo.jpg": "744b6e723e6a71867c46238028e4c83f2d6956e9e98d4a190062e621a9810d74",
+      "restored/restored.jpg": "e320880618fa2facf67beb8e218a0591e741d6890fde06931067b49f77e73d72"
     },
-    "original_dhash": "495d45454d4d5949"
+    "original_dhash": "495d45454d4d5949",
+    "map_sha256": "d6d55217fa7c4865254877c6dce1929da6e55e5e7a89b10c316740baef0583ba",
+    "knots_wide": 718,
+    "rows": 950,
+    "knots_total": 682100,
+    "knots_per_colour": {
+      "R": 384590,
+      "W": 91073,
+      "I": 79244,
+      "D": 44132,
+      "M": 22418,
+      "K": 47723,
+      "V": 11779,
+      "C": 1141
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

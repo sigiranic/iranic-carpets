@@ -91,7 +91,7 @@
   },
   "computed": {
     "files_sha256": {
-      "chart/weaving-chart.pdf": "94126c60c93564d2dd898cfb8069a11ed5e77eb383c0ad7bb34b67d4062fc81e",
+      "chart/weaving-chart.pdf": "a125ad8e65927305c34b5ee9ee7b3f586189a91be30df3d3ed51f9297b1d9dcd",
       "details/medallion.jpg": "abc417f8c58759c20a7966debe5c9ed66735f681e9f1e4247d71fd30f000992a",
       "map/knot-map.png": "44e94854c8d0df609582045623c5f0be25a983208555f28291e325656fc5a7ab",
       "matched/left-half.jpg": "323bc2e74105528fb5e2b75ff41e7e429654383bf81dc67238fe42f6cb51cf28",

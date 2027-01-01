@@ -1,14 +1,21 @@
 {
   "id": "0072",
   "name": "Tapestry carpet, probably Kashan, third piece",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/451062",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP-14132-001.jpg",
-    "museum_number": "451062"
+    "museum_number": "451062",
+    "straight": "matched/straightened.jpg",
+    "carpet_box": [
+      0.0042,
+      0.0025,
+      0.9946,
+      0.9969
+    ]
   },
   "attribution": {
     "origin": "Attributed to probably Kashan Iran",
@@ -19,14 +26,92 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid. The original is flat-woven, so it has no knots.",
+    "redrawn_by_rule": []
+  },
   "medium": "Silk, metal wrapped thread; tapestry weave",
-  "dimensions": "L. 91 in. (231.1 cm)\r\nW. 55 in. (139.7 cm)\r\nWt. in mount 137 lbs. (62.1 kg)",
+  "dimensions": "L. 91 in. (231.1 cm); W. 55 in. (139.7 cm); Wt. in mount 137 lbs. (62.1 kg)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "3a6a91887ad69aba0dd4e96961865f3476af2f4038bd1c52dbad4077ad13807c"
+      "chart/weaving-chart.pdf": "9c1ba53ade70a679a8395d16e5dfb7dd68de22b2a5f3a8671a44e5e1d406692b",
+      "map/knot-map.png": "5ed6fbfee8f23f5780d524ab22722a650967d5b04017ef34fbb91c9d7b81d850",
+      "matched/straightened.jpg": "3034d6c1217e8a208642ea9b4e44063c0776b0711acacef9546f55dd2dfcb437",
+      "original/photo.jpg": "3a6a91887ad69aba0dd4e96961865f3476af2f4038bd1c52dbad4077ad13807c",
+      "restored/restored.jpg": "7f78a8930a7e99d1cd09c5848d371289b9500efc349806528fbc5a10553f8934"
     },
-    "original_dhash": "5555553317072b17"
+    "original_dhash": "5555553317072b17",
+    "map_sha256": "524688adde4a997293585b74d53a3e74e840aa5bbfba92b7a4288eda0e6884af",
+    "knots_wide": 702,
+    "rows": 1213,
+    "knots_total": 851526,
+    "knots_per_colour": {
+      "C": 445827,
+      "W": 58641,
+      "P": 73298,
+      "N": 81880,
+      "E": 61180,
+      "I": 64766,
+      "R": 35790,
+      "G": 5257,
+      "K": 9349,
+      "D": 15538
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

@@ -77,6 +77,8 @@ def carpet_page(folder, out):
     comp, att, org = rec.get('computed', {}), rec['attribution'], rec['original']
     shown = org.get('publish', True)  # false: the owner does not allow the photo to be republished
     photo = folder / org['file']
+    if org.get('straight'):  # a slanted photo, straightened, or one part of it
+        photo = folder / org['straight']
     if shown:
         W, H = web(photo, d / 'before.jpg', (1200, 1800), org)
     after = next((q for q in (folder / 'restored').glob('restored.*')), folder / 'restored' / 'restored.jpg')
@@ -85,7 +87,7 @@ def carpet_page(folder, out):
         if sub == 'original' and not shown:
             continue
         for p in sorted((folder / sub).glob('*')) if (folder / sub).is_dir() else []:
-            if sub == 'original':  # the full photos stay on GitHub, or the site would grow past its limit
+            if p.stat().st_size > 1e6 or sub == 'original':  # big files stay on GitHub, or the site would grow past its limit
                 downloads.append(f'<li><a href="{REPO}/raw/main/{e(p.relative_to(ROOT).as_posix())}">{label}<span>{p.suffix[1:].upper()}, {size(p)}</span></a></li>')
                 continue
             name = f"{folder.name}-{p.name}"
@@ -215,7 +217,7 @@ def main():
     folders = sorted((p.parent for p in (ROOT / 'carpets').glob('*/carpet.json')), key=lambda f: (io.load(f)['status'] == 'collected', f.name))
     cards = ''.join(carpet_page(f, out) for f in folders)  # restored ones first
     body = f'''<h1>Carpets of Iran and its neighbours, restored knot by knot</h1>
-<p>Some carpets are restored: compare them with the old photo and download the pattern to weave them yourself. The others are waiting for their turn.</p>
+<p>Compare each old photo with its restoration, zoom in to single knots, and download the pattern to weave it yourself.</p>
 <section><div class="gallery">{cards}</div></section>
 <section><h2>More carpets to add</h2><p>Carpets we have found but not added yet. Origins are the museums' own wording.</p>
 <div class="scroll"><table><tr><th>Carpet</th><th>Origin and date</th><th>Image rights</th><th>Museum page</th></tr>{candidates()}</table></div></section>'''

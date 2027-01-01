@@ -1,7 +1,7 @@
 {
   "id": "0007",
   "name": "Carpet with palm trees, ibexes and birds",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP215608.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "446999",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0299,
+      0.0101,
+      0.9712,
+      0.9909
+    ]
   },
   "attribution": {
     "origin": "Probably made in Lahore, present-day Pakistan",
@@ -24,14 +30,85 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
+      "chart/weaving-chart.pdf": "e0da82eedf5d8eda963d25e18e790cb9df13bb369badcf25139fcca35c147e07",
       "details/palm-and-animals.jpg": "148d765ff4ed033e4f821f265ba90dac30b45eb73e536890da84d3ee8a120c18",
       "details/trees-and-birds.jpg": "355a2b000314aaa0fae3aa50e89d8a532935793b691dd74c1bc1e0f4dc767c83",
-      "original/photo.jpg": "9b825cf28a32d496790355b7d352675c23d615ddd10f334282f483f432cb124f"
+      "map/knot-map.png": "2820d1f113e270eb00d3587cbcde24d876980c5936070451c9fa58c369b06ccb",
+      "original/photo.jpg": "9b825cf28a32d496790355b7d352675c23d615ddd10f334282f483f432cb124f",
+      "restored/restored.jpg": "1db3d2765ee9a6d9d53fa7a546d0d3f8160c74da209a25bc194f725ed9fe240c"
     },
-    "original_dhash": "4d171b130f13134d"
+    "original_dhash": "4d171b130f13134d",
+    "map_sha256": "7cac2f3e8b25391b2d4ee5dbc36ecbc2e1f44a0acaede6a875153dbc264a445e",
+    "knots_wide": 504,
+    "rows": 1559,
+    "knots_total": 785736,
+    "knots_per_colour": {
+      "R": 249902,
+      "W": 112442,
+      "P": 83099,
+      "M": 82799,
+      "C": 66457,
+      "I": 93390,
+      "D": 34372,
+      "G": 38527,
+      "K": 24748
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

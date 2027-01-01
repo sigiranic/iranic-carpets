@@ -7,9 +7,7 @@ cma 2010.191 Yomud door rug
 cma 1989.473 Kazak carpet
 cma 2006.201 Saryk main carpet
 cma 1936.17 Millefleurs carpet from Kashmir
-cma 1916.1259 Summer carpet
 met 446951 Carpet from Iran, 16th century
-met 445310 Carpet from Iran, 17th century
 met 446954 Carpet from Iran, second half 16th century
 met 446642 Silk animal carpet from Kashan
 met 446645 Silk Kashan carpet, 16th century
@@ -18,12 +16,8 @@ met 446958 Carpet from Iran, 17th century, smaller photo
 met 445996 Compartment carpet with dragons and phoenixes
 met 446631 Repeating tree carpet
 met 446960 Polonaise carpet, probably Kashan
-met 447469 Marasali prayer rug, dated 1808-9
 met 447472 Lattice rug from Shirvan
 met 447483 Star Kazak carpet
-met 447470 Triple medallion carpet, probably Kuba
-met 447484 Carpet from the South Caucasus
-met 445309 Carpet from Shirvan
 met 447487 Geometric medallion carpet, probably Kuba
 met 447485 Dragon carpet from Azerbaijan
 met 447501 Tent door hanging, Central Asia
@@ -32,7 +26,6 @@ met 447506 Yomut main carpet
 met 447079 Fragment of a floral carpet
 met 446643 Niche carpet fragment from Kashmir or Lahore
 # From The Met: Iran first
-met 447524 Gabbeh from western Iran
 met 452193 Senneh prayer rug
 met 451894 Pictorial silk carpet from Iran
 met 451470 Silk Kashan carpet, 16th century, second piece
@@ -41,12 +34,10 @@ met 448586 Tapestry carpet, probably Kashan, second piece
 met 451184 Floral and cloudband carpet
 met 451375 Silk carpet dated 1863
 met 447526 Vase carpet, Isfahan or Kerman
-met 447534 Shrub carpet
 met 450528 Portuguese carpet with ships
 met 451028 The Doria carpet
 met 452186 Fragment with cartouche border
 met 452190 Blue-ground fragment with floral vines, Kirman
-met 447528 Harshang carpet fragment
 met 447525 Northwest Persian medallion fragment
 met 829962 Shrub carpet fragment
 met 453323 Khurasan carpet fragment
@@ -57,17 +48,14 @@ met 681539 Bakhtiari saddle cover
 met 451062 Tapestry carpet, probably Kashan, third piece
 met 454032 Fragment of a Safavid carpet
 met 453358 Silk carpet, late 18th century
-met 445361 Carpet from Iran or Azerbaijan, 18th century
 met 451027 Polonaise carpet, probably Isfahan
 met 451024 Polonaise carpet, Isfahan or Kashan
-met 451350 Polonaise carpet, 17th century
 met 451669 Turkmen carpet, early 19th century
 met 452828 Carpet from northwestern Iran or the Caucasus
 met 446632 Carpet from Iran, 17th century, all wool
 met 447535 Carpet from Iran, mid-16th century
 met 448459 Carpet fragment, Iran, 17th century
 met 452188 Carpet fragment, Iran, 17th to 18th century
-met 451060 Carpet fragment, Iran, 17th century, all wool
 # Greater Iran
 met 452312 Dragon soumak carpet, Azerbaijan
 met 452596 Yomut main carpet, late 18th century

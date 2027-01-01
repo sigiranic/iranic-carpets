@@ -1,14 +1,21 @@
 {
   "id": "0079",
   "name": "Turkmen carpet, early 19th century",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/451669",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/TP333.jpg",
-    "museum_number": "451669"
+    "museum_number": "451669",
+    "turn": 90,
+    "carpet_box": [
+      0.0187,
+      0.1279,
+      0.9757,
+      0.8774
+    ]
   },
   "attribution": {
     "origin": "Attributed to Central Asia Turkmenistan or Iran",
@@ -19,14 +26,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "O",
+      "name": "Rust orange",
+      "hex": "#C4703C"
+    },
+    {
+      "code": "Y",
+      "name": "Gold",
+      "hex": "#D0A24A"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
-  "dimensions": "H. 110 in. (279.4 cm)\r\nW. 65 in. (165.1 cm)",
+  "dimensions": "H. 110 in. (279.4 cm); W. 65 in. (165.1 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "483000073b62ad5650fd46791add55a2a73bb9db3ac7465ace03e63622e41d57"
+      "chart/weaving-chart.pdf": "c3903cbc7311e9545736a696774bd0c0e3dd7f0b9278c5cf5009c7a2fcc7b403",
+      "map/knot-map.png": "722458f44b64b08b1816cc0716afce70cf0102c29f7fb9ce9a157746883fef8d",
+      "original/photo.jpg": "483000073b62ad5650fd46791add55a2a73bb9db3ac7465ace03e63622e41d57",
+      "restored/restored.jpg": "636459f61a8580cd25785b15b13d37df7b5fa9530841d7b4add3510d6b547b15"
     },
-    "original_dhash": "0d55656969697dcc"
+    "original_dhash": "0d55656969697dcc",
+    "map_sha256": "112d70d1a02c4bd92f5e392a75a0be1a693171ef5b6c2f74f73590c3565913f3",
+    "knots_wide": 527,
+    "rows": 922,
+    "knots_total": 485894,
+    "knots_per_colour": {
+      "R": 217735,
+      "W": 86339,
+      "D": 109776,
+      "O": 22434,
+      "Y": 39716,
+      "I": 79,
+      "C": 9358,
+      "P": 457
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

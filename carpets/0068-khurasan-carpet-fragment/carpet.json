@@ -1,14 +1,21 @@
 {
   "id": "0068",
   "name": "Khurasan carpet fragment",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/453323",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP230000.jpg",
-    "museum_number": "453323"
+    "museum_number": "453323",
+    "carpet_box": [
+      0.0078,
+      0.0022,
+      0.9905,
+      0.9973
+    ],
+    "straight": "matched/straightened.jpg"
   },
   "attribution": {
     "origin": "Made in Khurasan Northeastern Iran",
@@ -19,14 +26,86 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#8C9768"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "O",
+      "name": "Rust orange",
+      "hex": "#C4703C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Cotton (warp), silk (weft), wool (weft and pile); asymmetrically knotted pile",
   "dimensions": "Rug L. 108 11/16 in. (276 cm); W. 31 1/8 in. (79 cm); Mount H. 112 1/4 in. (285.1 cm); W. 34 5/8 in. (87.9 cm); D. 2 1/4 in. (5.7 cm); Wt. 121 lbs. (54.9 kg)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "f8a8c620e3f3c56cd9b5f131c5e6f66f575c0cde0f9178bed9ce3e0b80c0b28d"
+      "chart/weaving-chart.pdf": "a7fefd77a41a2228a3a98163fe90c2b37881e1e89cdeef0da2452f47a69decf6",
+      "map/knot-map.png": "45c1af2954c7b137914c760edc59d1d519fd748276198ecbc27e9661bc9e85a8",
+      "matched/straightened.jpg": "b1998591c9a9ff580db5f496064e6b7dd862c7e9cbb92433532b2d6f65172a80",
+      "original/photo.jpg": "f8a8c620e3f3c56cd9b5f131c5e6f66f575c0cde0f9178bed9ce3e0b80c0b28d",
+      "restored/restored.jpg": "f491cbf4a8d24b87a5376708956c0763973bfb39f003f89a9531255545253c67"
     },
-    "original_dhash": "1f33075179695937"
+    "original_dhash": "1f33075179695937",
+    "map_sha256": "3e5347c4a8c0be2f1e9a5dcbb94104ed4f859ffbe5733b85d470be0312293e01",
+    "knots_wide": 379,
+    "rows": 1355,
+    "knots_total": 513545,
+    "knots_per_colour": {
+      "W": 156076,
+      "C": 68399,
+      "D": 50040,
+      "I": 59342,
+      "K": 60297,
+      "G": 44551,
+      "S": 31262,
+      "P": 31676,
+      "O": 11902
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

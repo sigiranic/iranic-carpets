@@ -1,14 +1,20 @@
 {
   "id": "0094",
   "name": "Lozenge medallion rug, probably Kuba",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/445363",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP217859.jpg",
-    "museum_number": "445363"
+    "museum_number": "445363",
+    "carpet_box": [
+      0.027,
+      0.0182,
+      0.9753,
+      0.9786
+    ]
   },
   "attribution": {
     "origin": "Attributed to probably Kuba present-day Azerbaijan",
@@ -19,14 +25,85 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft, and pile); symmetrically knotted pile",
-  "dimensions": "H. 158 in. (401.3 cm)\r\nW. 74 1/4 in.  (188.6 cm)",
+  "dimensions": "H. 158 in. (401.3 cm); W. 74 1/4 in. (188.6 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "ae16968636f755668f588a9d8b7171f303e69ea128b7a056d5425a31710c76bc"
+      "chart/weaving-chart.pdf": "99e666a3c9e22dc8589979641e7cc68565df372fb8a5efa5ad6594c37c821488",
+      "map/knot-map.png": "b0a028422425b43182cf1f6349dda786a7e084b791cb947d708fcb273dc39a52",
+      "original/photo.jpg": "ae16968636f755668f588a9d8b7171f303e69ea128b7a056d5425a31710c76bc",
+      "restored/restored.jpg": "34f21535231c576cac1e43e53ba7ef67fd09738f58b56b830927cc0db6cb5f82"
     },
-    "original_dhash": "0d0d0b71190d3b09"
+    "original_dhash": "0d0d0b71190d3b09",
+    "map_sha256": "57bceac1f111a287eec6e247bb319f44452c0ab327196def25516b8921d6e4af",
+    "knots_wide": 634,
+    "rows": 1373,
+    "knots_total": 870482,
+    "knots_per_colour": {
+      "R": 247369,
+      "W": 118942,
+      "I": 148089,
+      "C": 89662,
+      "D": 113045,
+      "P": 42975,
+      "K": 46682,
+      "G": 27540,
+      "E": 36178
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

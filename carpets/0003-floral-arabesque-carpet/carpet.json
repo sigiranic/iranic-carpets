@@ -1,7 +1,7 @@
 {
   "id": "0003",
   "name": "Floral arabesque carpet",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP169075.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "452066",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0471,
+      0.0172,
+      0.9697,
+      0.9838
+    ]
   },
   "attribution": {
     "origin": "Made in probably Iran",
@@ -24,12 +30,89 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "L",
+      "name": "Light blue",
+      "hex": "#86A3AE"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "V",
+      "name": "Violet brown",
+      "hex": "#5D3B4C"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "6a9b04e8944430037f560f8013e0db63c433988bab0cc6c37b9a28944ac0d8ee"
+      "chart/weaving-chart.pdf": "84872537afcd6ebc7c8e3ffe0b60e393ccba0b59729def99fb352a9e20417c3a",
+      "map/knot-map.png": "dc7bbbf913aade2f0adf23ec06c3f345d16b8323b020e4ee46b9d185a3f27f81",
+      "original/photo.jpg": "6a9b04e8944430037f560f8013e0db63c433988bab0cc6c37b9a28944ac0d8ee",
+      "restored/restored.jpg": "4d3032f4f8691d8c28a3acd61047ce2570e22e8b9ca9e0769f5039948da6aed0"
     },
-    "original_dhash": "4351514555515115"
+    "original_dhash": "4351514555515115",
+    "map_sha256": "ffcf3cf63ab8476c6984c98625ae5df077993cf4f7da89dc701b86da2e28615d",
+    "knots_wide": 412,
+    "rows": 958,
+    "knots_total": 394696,
+    "knots_per_colour": {
+      "P": 90226,
+      "C": 57922,
+      "R": 79901,
+      "D": 24621,
+      "W": 16045,
+      "L": 31197,
+      "K": 39420,
+      "I": 27143,
+      "N": 21071,
+      "V": 7150
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

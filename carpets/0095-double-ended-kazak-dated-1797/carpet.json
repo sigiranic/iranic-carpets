@@ -1,14 +1,21 @@
 {
   "id": "0095",
   "name": "Double-ended Kazak dated 1797",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/452315",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/wb-1971.263.8.JPG",
-    "museum_number": "452315"
+    "museum_number": "452315",
+    "straight": "matched/straightened.jpg",
+    "carpet_box": [
+      0.0058,
+      0.0044,
+      0.9923,
+      0.9951
+    ]
   },
   "attribution": {
     "origin": "Attributed to Caucasus",
@@ -19,14 +26,92 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "V",
+      "name": "Violet brown",
+      "hex": "#5D3B4C"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "L",
+      "name": "Light blue",
+      "hex": "#86A3AE"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "B",
+      "name": "Blue",
+      "hex": "#3C6590"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (warp, weft, and pile); symmetrically woven pile",
-  "dimensions": "H. 87 15/16 in. (223.4 cm)\r\nW. 73 in. (185.4 cm)",
+  "dimensions": "H. 87 15/16 in. (223.4 cm); W. 73 in. (185.4 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "82b5b5b38f0dd99ede6200e1e65d0e78b8180508cead72cf4d9e0288692da2e0"
+      "chart/weaving-chart.pdf": "0de2a258abe7c0a3602ef800f8edcfbd6f9529fd47eb81790d86cc0ddd80c34d",
+      "map/knot-map.png": "d3e97b8310f97849281d6540d02f5e5dad67a47505bc14ff65ce9ba9a552a965",
+      "matched/straightened.jpg": "e1e1e66db55a1cc23626f6da428dc0e72d811edcb53836e4dc49c676f46ef7e1",
+      "original/photo.jpg": "82b5b5b38f0dd99ede6200e1e65d0e78b8180508cead72cf4d9e0288692da2e0",
+      "restored/restored.jpg": "1ff72574141b92df3e835518e774e92a5d5007e5bde86b3cc4797b32f8131644"
     },
-    "original_dhash": "0121614149612101"
+    "original_dhash": "0121614149612101",
+    "map_sha256": "5b29ecf3ba9f7131b232eff65c7148b815a919b18828e4727ddff7623fd26a05",
+    "knots_wide": 512,
+    "rows": 673,
+    "knots_total": 344576,
+    "knots_per_colour": {
+      "V": 63224,
+      "I": 57260,
+      "M": 38665,
+      "N": 44093,
+      "R": 42562,
+      "L": 28543,
+      "W": 17522,
+      "K": 27727,
+      "B": 14983,
+      "C": 9997
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

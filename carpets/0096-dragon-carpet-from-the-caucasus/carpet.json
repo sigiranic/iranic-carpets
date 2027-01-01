@@ -1,14 +1,20 @@
 {
   "id": "0096",
   "name": "Dragon carpet from the Caucasus",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/447580",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP331153.jpg",
-    "museum_number": "447580"
+    "museum_number": "447580",
+    "carpet_box": [
+      0.0798,
+      0.0424,
+      0.9165,
+      0.948
+    ]
   },
   "attribution": {
     "origin": "Attributed to Caucasus",
@@ -19,14 +25,79 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool (weft and pile); cotton (warp); symmetrically knotted pile",
-  "dimensions": "H. 170 in. (431.8 cm)\r\nW.  90.00 in. (228.6 cm)",
+  "dimensions": "H. 170 in. (431.8 cm); W. 90.00 in. (228.6 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "06541e3ba76c4014ecdeae39d07af267fd87c19767e741a48f2342c947ef5da7"
+      "chart/weaving-chart.pdf": "a71457a02fe1c9ee126731ab5ed5e49e6519bdec95deebcb31a1ef979ebe1a84",
+      "map/knot-map.png": "08a2953a4ff7dceb15e64a21c6190d27e43b07d2abac5d2dc7be48f4a3c2e278",
+      "original/photo.jpg": "06541e3ba76c4014ecdeae39d07af267fd87c19767e741a48f2342c947ef5da7",
+      "restored/restored.jpg": "50023c2a474ea956c1b1edaaf157d2891677573b06c8648087e5caf972928ad9"
     },
-    "original_dhash": "110f230f23334f4b"
+    "original_dhash": "110f230f23334f4b",
+    "map_sha256": "a7129ee36f32ed11d7a96194425ca4cc7539e4f8a0d2488691fa7cab72717dbd",
+    "knots_wide": 588,
+    "rows": 1133,
+    "knots_total": 666204,
+    "knots_per_colour": {
+      "C": 113859,
+      "W": 109561,
+      "R": 141883,
+      "I": 116512,
+      "P": 58337,
+      "E": 49292,
+      "K": 50177,
+      "D": 26583
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

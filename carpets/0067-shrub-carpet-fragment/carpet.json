@@ -1,14 +1,21 @@
 {
   "id": "0067",
   "name": "Shrub carpet fragment",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/829962",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/LC-2019_404.jpg",
-    "museum_number": "829962"
+    "museum_number": "829962",
+    "carpet_box": [
+      0.0073,
+      0.003,
+      0.9909,
+      0.9961
+    ],
+    "straight": "matched/straightened.jpg"
   },
   "attribution": {
     "origin": "Made in Iran",
@@ -19,14 +26,92 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "L",
+      "name": "Light blue",
+      "hex": "#86A3AE"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "V",
+      "name": "Violet brown",
+      "hex": "#5D3B4C"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#8C9768"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Cotton (warp and weft), wool (pile); asymmetrically knotted pile",
   "dimensions": "L. 63 in. (160 cm); W. 25 1/2 in. (64.9 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "5a989a816aa4e9eea2eebdf9db975fe1ddb8f371650529a204d555f8631286a7"
+      "chart/weaving-chart.pdf": "7ef36f80a6c6bd17d3867013f53681d4c9e4c193f64a2c76be44becb62d43ea6",
+      "map/knot-map.png": "397700e044e4d81a52148574121e9798bbda34cfdb42472c48cbf7425b65b1d1",
+      "matched/straightened.jpg": "800df3a11440884225a61a8ae19305093f468c528dddbefa4ec1645600d808b5",
+      "original/photo.jpg": "5a989a816aa4e9eea2eebdf9db975fe1ddb8f371650529a204d555f8631286a7",
+      "restored/restored.jpg": "23961ecd1332d96e0e45204f118ea930125b7e696e31b948cd98f53c7b90e00f"
     },
-    "original_dhash": "273333516975332f"
+    "original_dhash": "273333516975332f",
+    "map_sha256": "eedf468427055b325b4481ca6ae05b67f95348f78b395d8e20d7fecad37d827d",
+    "knots_wide": 406,
+    "rows": 1009,
+    "knots_total": 409654,
+    "knots_per_colour": {
+      "K": 194778,
+      "P": 54899,
+      "C": 53185,
+      "I": 37615,
+      "L": 21482,
+      "W": 14023,
+      "V": 14622,
+      "G": 6861,
+      "D": 5646,
+      "S": 6543
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

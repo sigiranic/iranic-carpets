@@ -1,7 +1,7 @@
 {
   "id": "0002",
   "name": "Red trellis carpet from Lahore",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP330736.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "446998",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.0687,
+      0.0312,
+      0.9217,
+      0.9725
+    ]
   },
   "attribution": {
     "origin": "Made in Lahore, Pakistan",
@@ -24,12 +30,83 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "O",
+      "name": "Rust orange",
+      "hex": "#C4703C"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "13ae2dc511304bc894c147cc7b17a0cd976502d0b9927afd078a5058025705a5"
+      "chart/weaving-chart.pdf": "b823c6adb87c721111ea25c4af452c021dbc8bbc546d44b41706fef724e2d712",
+      "map/knot-map.png": "86c9f49cf774cd22affb882827273b2af7ed6142c3ad8c8f3347b5fc4a3cb051",
+      "original/photo.jpg": "13ae2dc511304bc894c147cc7b17a0cd976502d0b9927afd078a5058025705a5",
+      "restored/restored.jpg": "91bc550265ff6eff98f0f4901d76f130612b036ea55e93469184a956bfc75481"
     },
-    "original_dhash": "170f071707171715"
+    "original_dhash": "170f071707171715",
+    "map_sha256": "fb56f76015015b38760c61968584e78762f0b60cc22cfd1ec9062422e24a53c8",
+    "knots_wide": 535,
+    "rows": 1507,
+    "knots_total": 806245,
+    "knots_per_colour": {
+      "R": 256042,
+      "W": 149837,
+      "I": 451,
+      "C": 155122,
+      "M": 79886,
+      "D": 86276,
+      "O": 34381,
+      "P": 8002,
+      "K": 36248
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

@@ -1,14 +1,20 @@
 {
   "id": "0086",
   "name": "Dragon soumak carpet, Azerbaijan",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/452312",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP211665.jpg",
-    "museum_number": "452312"
+    "museum_number": "452312",
+    "carpet_box": [
+      0.0517,
+      0.063,
+      0.959,
+      0.961
+    ]
   },
   "attribution": {
     "origin": "Attributed to present-day Azerbaijan",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "L",
+      "name": "Light blue",
+      "hex": "#86A3AE"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid. The original is flat-woven, so it has no knots.",
+    "redrawn_by_rule": []
+  },
   "medium": "Wool, cotton; plain weave with supplementary-weft embroidery (Soumak)",
-  "dimensions": "L. 90 in. (228.6 cm)\r\nW. 70 3/4 in. (179.7 cm)",
+  "dimensions": "L. 90 in. (228.6 cm); W. 70 3/4 in. (179.7 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "e428424ff8f66775dc9402478c3abf559b6b517705363a923a14fed0b2158223"
+      "chart/weaving-chart.pdf": "69d939c2d5fa41959ca88c8e7af8ceb078f5589d2eba331911495258b142eb38",
+      "map/knot-map.png": "a16b16d9d77e7d544da20626aff4f626806bd9757edb02911f5f887abbe5004c",
+      "original/photo.jpg": "e428424ff8f66775dc9402478c3abf559b6b517705363a923a14fed0b2158223",
+      "restored/restored.jpg": "ed86c11da406b488d8248faed0e74ad67f54b70451107f26529d96fcbd872089"
     },
-    "original_dhash": "7167595967675919"
+    "original_dhash": "7167595967675919",
+    "map_sha256": "9dc331f945184e728817f1489b8ff6dd65f615bc5b128b11ede406e8c50a4cc5",
+    "knots_wide": 703,
+    "rows": 899,
+    "knots_total": 631997,
+    "knots_per_colour": {
+      "P": 149742,
+      "I": 125061,
+      "R": 101050,
+      "K": 103597,
+      "W": 38946,
+      "D": 54150,
+      "C": 17007,
+      "N": 32482,
+      "L": 1467,
+      "E": 8495
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

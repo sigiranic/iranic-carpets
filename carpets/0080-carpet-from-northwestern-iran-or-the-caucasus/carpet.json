@@ -1,14 +1,20 @@
 {
   "id": "0080",
   "name": "Carpet from northwestern Iran or the Caucasus",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "source_url": "https://www.metmuseum.org/art/collection/search/452828",
     "holder": "The Metropolitan Museum of Art",
     "rights": "CC0",
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP344684.jpg",
-    "museum_number": "452828"
+    "museum_number": "452828",
+    "carpet_box": [
+      0.0698,
+      0.0416,
+      0.932,
+      0.9639
+    ]
   },
   "attribution": {
     "origin": "Attributed to Northwestern Iran or Caucasus",
@@ -19,14 +25,91 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "N",
+      "name": "Navy",
+      "hex": "#1E2D47"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "L",
+      "name": "Light blue",
+      "hex": "#86A3AE"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "medium": "Cotton (warp and weft), wool (pile); symmetrically knotted pile",
-  "dimensions": "L. 158 1/4 in. (402 cm) \r\nW. 78 1/2 in. (199.4 cm)",
+  "dimensions": "L. 158 1/4 in. (402 cm); W. 78 1/2 in. (199.4 cm)",
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "78673271eb5341c62eac2925448e78649d8fd938dd072d89d51a1e3047652b29"
+      "chart/weaving-chart.pdf": "ed641b27dab639de9494b8c440c2b4e2bb67b8abd3f8e3db63cb901d195698c5",
+      "map/knot-map.png": "5d3948c6d518dddf79ce9f702ff4aae0ca496cd0913ec58ae19fcbc09fa0b857",
+      "original/photo.jpg": "78673271eb5341c62eac2925448e78649d8fd938dd072d89d51a1e3047652b29",
+      "restored/restored.jpg": "650c1f0f9113ce4905ec71f69eaedd0ddcf5c04757bfed3d6d0d9d44c861e8d9"
     },
-    "original_dhash": "79755d4d59554d71"
+    "original_dhash": "79755d4d59554d71",
+    "map_sha256": "f3a9616995e378ed3a81b45df5e02c03e9df8be559c3904058d1709054d174cf",
+    "knots_wide": 643,
+    "rows": 1288,
+    "knots_total": 828184,
+    "knots_per_colour": {
+      "R": 256579,
+      "P": 179827,
+      "C": 118287,
+      "I": 123390,
+      "N": 66876,
+      "E": 36925,
+      "K": 13445,
+      "L": 19991,
+      "W": 5181,
+      "D": 7683
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "0013",
   "name": "Palmette carpet from Herat",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,14 @@
     "image_url": "https://openaccess-cdn.clevelandart.org/1962.263/1962.263_print.jpg",
     "holder": "The Cleveland Museum of Art",
     "museum_number": "1962.263",
-    "rights": "CC0"
+    "rights": "CC0",
+    "turn": 90,
+    "carpet_box": [
+      0.0206,
+      0.0413,
+      0.9839,
+      0.9754
+    ]
   },
   "attribution": {
     "origin": "Iran, Herat",
@@ -24,12 +31,89 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "O",
+      "name": "Rust orange",
+      "hex": "#C4703C"
+    },
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "S",
+      "name": "Sage",
+      "hex": "#8C9768"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    },
+    {
+      "code": "M",
+      "name": "Crimson",
+      "hex": "#8C1F38"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "7a4c2dfeedc93a5c5d1d4d1cc147b99225ffa463aaee9688e119b7e7b5ab782c"
+      "chart/weaving-chart.pdf": "4078f78ea3bbd136e7416423f01fb5dc6b1cdae4ca29da08726daed4c175f385",
+      "map/knot-map.png": "3c029d01d3697612d96fafb903d91ac64e9d97f2ec81bfb45a7e08bcf34f6612",
+      "original/photo.jpg": "7a4c2dfeedc93a5c5d1d4d1cc147b99225ffa463aaee9688e119b7e7b5ab782c",
+      "restored/restored.jpg": "490e2be735e249f0381b570a6c3c1c069236b5c8ff61deeaf2681873814b7805"
     },
-    "original_dhash": "6361616969616171"
+    "original_dhash": "6361616969616171",
+    "map_sha256": "cee3b0ceb0a683e1d61f342e6651445f08162e79053ac42b6c7660d3a899fbdf",
+    "knots_wide": 494,
+    "rows": 1214,
+    "knots_total": 599716,
+    "knots_per_colour": {
+      "W": 123391,
+      "C": 137724,
+      "O": 89924,
+      "P": 65041,
+      "D": 47751,
+      "S": 28490,
+      "K": 35499,
+      "G": 23884,
+      "M": 25383,
+      "R": 22629
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }

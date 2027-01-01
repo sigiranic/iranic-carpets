@@ -10,13 +10,16 @@ settings.json
   follow_columns  false if the threads cannot be followed; the grid is then straight
   follow_rows   false if the rows are too faint to follow; then they are spaced evenly
   lines         points along design lines that should be level, only with follow_rows false
-  wools         {letter: [name, weaving colour, [[L, a, b], ...]]}, colours as seen in the photo
+  wools         (left out: chosen by carpetkit/wools.py and written here) {letter: [name, weaving colour, [[L, a, b], ...]]}, colours as seen in the photo
   trim          knots to cut off: [top, right, bottom, left], for fringes and woven ends
   flecks        [[from letters, to letter, largest size, share], ...] worn spots given back to the ground
   areas         the same, inside [left, top, right, bottom] in knots of the finished map
   dark          true if the ground is nearly black, so that only the studio background is cut away
   smallest      stray patches below this size take their neighbours' colour (default 2)
   from_edge     [[letters, to letter, largest], ...] patches touching the rim, where the woven end shows
+  corners       [[x, y] x 4] top left, top right, bottom right, bottom left of the part to read, in the turned photo.
+                Straightens a photo taken at a slant, or picks one part of it. Saved as matched/straightened.jpg
+  size          [width, height] in pixels of that straightened part (default: the size between the corners)
   edge          letter for the outermost knot line (optional)
 """
 import argparse
@@ -33,6 +36,7 @@ sys.path.insert(0, str(ROOT))
 from carpetkit import io
 from carpetkit.fuse import load_lab
 from carpetkit.knots import clean, drop_flecks
+from carpetkit.wools import auto_wools
 from carpetkit.weave import best_pitch, carpet_edges, count_field, nearest, read_carpet, square_up
 
 
@@ -40,6 +44,18 @@ def load(folder, turn=0):
     photo = folder / io.load(folder)['original']['file']
     im, lab = cv2.imread(str(photo)), load_lab(photo)
     return np.ascontiguousarray(np.rot90(im, -turn)), np.ascontiguousarray(np.rot90(lab, -turn))
+
+
+def straighten(folder, im, corners, size=None):
+    P = np.float32(corners)
+    if size is None:
+        d = lambda a, b: float(np.hypot(*(P[a] - P[b])))
+        size = [round((d(0, 1) + d(3, 2)) / 2), round((d(0, 3) + d(1, 2)) / 2)]
+    w, h = size
+    im = cv2.warpPerspective(im, cv2.getPerspectiveTransform(P, np.float32([[0, 0], [w, 0], [w, h], [0, h]])), (w, h), flags=cv2.INTER_AREA)
+    (folder / 'matched').mkdir(exist_ok=True)
+    cv2.imwrite(str(folder / 'matched' / 'straightened.jpg'), im, [cv2.IMWRITE_JPEG_QUALITY, 92])
+    return im, load_lab(folder / 'matched' / 'straightened.jpg')
 
 
 def background(lab):
@@ -83,6 +99,13 @@ def build(folder):
     s = json.loads((folder / 'pipeline' / 'settings.json').read_text(encoding='utf-8'))
     rec = io.load(folder)
     im, lab = load(folder, s.get('turn', 0))
+    rec['original'].pop('straight', None)
+    if s.get('corners'):
+        im, lab = straighten(folder, im, s['corners'], s.get('size'))
+        rec['original']['straight'] = 'matched/straightened.jpg'
+    if 'wools' not in s:
+        s['wools'] = auto_wools(lab, ~background(lab))
+        (folder / 'pipeline' / 'settings.json').write_text(json.dumps(s, indent=1) + '\n', encoding='utf-8')
     code = list(s['wools'])
     anchors = [(i, *a) for i, k in enumerate(code) for a in s['wools'][k][2]]
     lines = s.get('lines')
@@ -90,9 +113,10 @@ def build(folder):
         h, w = im.shape[:2]
         lines = [[(0, y), (w, y)] for y in (0, h)]
     knots, inside, X, Y = read_carpet(im, lab, s['column'], s['row'], lines, fill=True, straight=not s.get('follow_columns', True),
-                                      mask=~background(lab) if s.get('dark') else None)
+                                      mask=np.ones(lab.shape[:2], bool) if s.get('corners') else ~background(lab) if s.get('dark') else None)
     c = nearest(knots, inside, anchors)
-    c[cv2.remap(background(lab).astype(np.float32), np.float32(X), np.float32(Y), cv2.INTER_LINEAR, borderValue=1) > .3] = -1
+    if not s.get('corners'):
+        c[cv2.remap(background(lab).astype(np.float32), np.float32(X), np.float32(Y), cv2.INTER_LINEAR, borderValue=1) > .3] = -1
     c, (top, left) = square_up(c)
     t, r, b, l = s.get('trim', [0, 0, 0, 0])
     c = c[t:c.shape[0] - b, l:c.shape[1] - r]
@@ -118,7 +142,9 @@ def build(folder):
                   'grid': s.get('grid', 'The real knots: columns and rows were followed one by one in the photo.'), 'redrawn_by_rule': s.get('redrawn', [])}
     h, w = im.shape[:2]
     box = [float(np.median(X[:, 0])) / w, float(np.median(Y[0])) / h, float(np.median(X[:, -1])) / w, float(np.median(Y[-1])) / h]
-    turn = s.get('turn', 0) % 4
+    turn = 0 if s.get('corners') else s.get('turn', 0) % 4
+    if not turn:
+        rec['original'].pop('turn', None)
     if turn == 1:  # back to the photo as it is stored
         box = [box[1], 1 - box[2], box[3], 1 - box[0]]
     if turn:

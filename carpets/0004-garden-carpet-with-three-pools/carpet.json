@@ -1,7 +1,7 @@
 {
   "id": "0004",
   "name": "Garden carpet with three pools",
-  "status": "collected",
+  "status": "charted",
   "original": {
     "file": "original/photo.jpg",
     "full_size": [
@@ -12,7 +12,13 @@
     "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP221151.jpg",
     "holder": "The Metropolitan Museum of Art",
     "museum_number": "451940",
-    "rights": "CC0"
+    "rights": "CC0",
+    "carpet_box": [
+      0.047,
+      0.0157,
+      0.9727,
+      0.9928
+    ]
   },
   "attribution": {
     "origin": "Made in Northwestern Iran or Kurdistan",
@@ -24,12 +30,83 @@
     ],
     "compare_with": []
   },
-  "palette": [],
-  "map": null,
+  "palette": [
+    {
+      "code": "P",
+      "name": "Rose",
+      "hex": "#CC8272"
+    },
+    {
+      "code": "K",
+      "name": "Blue black",
+      "hex": "#1B1E26"
+    },
+    {
+      "code": "W",
+      "name": "Brown",
+      "hex": "#6A4836"
+    },
+    {
+      "code": "R",
+      "name": "Madder red",
+      "hex": "#A2332F"
+    },
+    {
+      "code": "I",
+      "name": "Ivory",
+      "hex": "#EBDDB9"
+    },
+    {
+      "code": "D",
+      "name": "Dark brown",
+      "hex": "#3D2A23"
+    },
+    {
+      "code": "C",
+      "name": "Camel",
+      "hex": "#C3A273"
+    },
+    {
+      "code": "E",
+      "name": "Teal",
+      "hex": "#3F7274"
+    },
+    {
+      "code": "G",
+      "name": "Dark green",
+      "hex": "#37594A"
+    }
+  ],
+  "map": {
+    "file": "map/knot-map.png",
+    "rows_per_column": 1.0,
+    "grid": "Design grid with a likely knot size. Single knots are not clearly visible in the photo.",
+    "redrawn_by_rule": []
+  },
   "computed": {
     "files_sha256": {
-      "original/photo.jpg": "014fe13a9ceb3a94f3bf6c9af83eba0aabb2e6b54d128936cbf37258a4fb8d08"
+      "chart/weaving-chart.pdf": "bd1acd80f93883e2e86005fb9736958d4d3b3e8ddbd611a9a29acf9479254780",
+      "map/knot-map.png": "f6670693ad12ec1986a645afe35d64eea46fb8117c747eeb0b76959873f2b12f",
+      "original/photo.jpg": "014fe13a9ceb3a94f3bf6c9af83eba0aabb2e6b54d128936cbf37258a4fb8d08",
+      "restored/restored.jpg": "f90fac494e2bed28b9a8806dd861c934ed2e3699bc2c4d9cf0b499d045de451f"
     },
-    "original_dhash": "45574d554d554d4d"
+    "original_dhash": "45574d554d554d4d",
+    "map_sha256": "4c03f72a94a8cb40663e8d43d45851ab942cc45fb3cc8eca64b087a54a716bdf",
+    "knots_wide": 612,
+    "rows": 1491,
+    "knots_total": 912492,
+    "knots_per_colour": {
+      "P": 182083,
+      "K": 208181,
+      "W": 127287,
+      "R": 156430,
+      "I": 103416,
+      "D": 39105,
+      "C": 36817,
+      "E": 43091,
+      "G": 16082
+    },
+    "mirror_left_right": false,
+    "mirror_top_bottom": false
   }
 }
