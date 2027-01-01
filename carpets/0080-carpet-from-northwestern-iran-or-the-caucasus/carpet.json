@@ -1,0 +1,32 @@
+{
+  "id": "0080",
+  "name": "Carpet from northwestern Iran or the Caucasus",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/452828",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP344684.jpg",
+    "museum_number": "452828"
+  },
+  "attribution": {
+    "origin": "Attributed to Northwestern Iran or Caucasus",
+    "date": "18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Cotton (warp and weft), wool (pile); symmetrically knotted pile",
+  "dimensions": "L. 158 1/4 in. (402 cm) \r\nW. 78 1/2 in. (199.4 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "78673271eb5341c62eac2925448e78649d8fd938dd072d89d51a1e3047652b29"
+    },
+    "original_dhash": "79755d4d59554d71"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0072",
+  "name": "Tapestry carpet, probably Kashan, third piece",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/451062",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP-14132-001.jpg",
+    "museum_number": "451062"
+  },
+  "attribution": {
+    "origin": "Attributed to probably Kashan Iran",
+    "date": "late 16th–early 17th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Silk, metal wrapped thread; tapestry weave",
+  "dimensions": "L. 91 in. (231.1 cm)\r\nW. 55 in. (139.7 cm)\r\nWt. in mount 137 lbs. (62.1 kg)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "3a6a91887ad69aba0dd4e96961865f3476af2f4038bd1c52dbad4077ad13807c"
+    },
+    "original_dhash": "5555553317072b17"
+  }
+}

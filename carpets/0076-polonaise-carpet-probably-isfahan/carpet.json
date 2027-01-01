@@ -1,0 +1,32 @@
+{
+  "id": "0076",
+  "name": "Polonaise carpet, probably Isfahan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/451027",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP220849.jpg",
+    "museum_number": "451027"
+  },
+  "attribution": {
+    "origin": "Attributed to probably Isfahan Iran",
+    "date": "17th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Cotton (warp and weft), silk (weft and pile), metal wrapped thread; asymmetrically knotted pile, brocaded",
+  "dimensions": "Rug: L. 158 in. (401.3 cm)\r\n          W. 70 in. (177.8 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "f362c99575b1aca97c144016fa0ac457ac8b5742b8497a06b57485cf4e56a8ab"
+    },
+    "original_dhash": "5155333337557151"
+  }
+}

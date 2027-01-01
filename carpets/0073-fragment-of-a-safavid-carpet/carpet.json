@@ -1,0 +1,32 @@
+{
+  "id": "0073",
+  "name": "Fragment of a Safavid carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/454032",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP272842.jpg",
+    "museum_number": "454032"
+  },
+  "attribution": {
+    "origin": "Made in Iran",
+    "date": "late 16th–early 17th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Cotton and silk (foundation), wool (pile); asymmetrically knotted pile",
+  "dimensions": "Mount: \r\nH. 51 1/2 in. (130.8 cm)\r\nW. 18 in. (45.7 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "abd97484d16d38715394834fd3e68f64951b8cf724a5a0e727e884fec96b0fb4"
+    },
+    "original_dhash": "66474e5b46474643"
+  }
+}

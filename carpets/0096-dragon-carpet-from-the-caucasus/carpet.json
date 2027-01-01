@@ -1,0 +1,32 @@
+{
+  "id": "0096",
+  "name": "Dragon carpet from the Caucasus",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447580",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP331153.jpg",
+    "museum_number": "447580"
+  },
+  "attribution": {
+    "origin": "Attributed to Caucasus",
+    "date": "17th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (weft and pile); cotton (warp); symmetrically knotted pile",
+  "dimensions": "H. 170 in. (431.8 cm)\r\nW.  90.00 in. (228.6 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "06541e3ba76c4014ecdeae39d07af267fd87c19767e741a48f2342c947ef5da7"
+    },
+    "original_dhash": "110f230f23334f4b"
+  }
+}

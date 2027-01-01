@@ -1,0 +1,32 @@
+{
+  "id": "0094",
+  "name": "Lozenge medallion rug, probably Kuba",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/445363",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP217859.jpg",
+    "museum_number": "445363"
+  },
+  "attribution": {
+    "origin": "Attributed to probably Kuba present-day Azerbaijan",
+    "date": "17th–18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft, and pile); symmetrically knotted pile",
+  "dimensions": "H. 158 in. (401.3 cm)\r\nW. 74 1/4 in.  (188.6 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "ae16968636f755668f588a9d8b7171f303e69ea128b7a056d5425a31710c76bc"
+    },
+    "original_dhash": "0d0d0b71190d3b09"
+  }
+}

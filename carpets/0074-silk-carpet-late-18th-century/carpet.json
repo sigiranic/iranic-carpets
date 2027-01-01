@@ -1,0 +1,32 @@
+{
+  "id": "0074",
+  "name": "Silk carpet, late 18th century",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/453358",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/wb-1995.157.JPG",
+    "museum_number": "453358"
+  },
+  "attribution": {
+    "origin": "Attributed to Iran",
+    "date": "late 18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Silk pile on silk and cotton foundation",
+  "dimensions": "H. 69 11/16 in. (177 cm)\r\nW. 51 9/16 in. (131 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "bfe37a03c2bdb2800f4f10fe2176d26f85f28fc3f3391eea470a01916c5e95c3"
+    },
+    "original_dhash": "73616c692969697b"
+  }
+}

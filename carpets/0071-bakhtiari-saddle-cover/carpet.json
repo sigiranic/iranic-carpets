@@ -1,0 +1,32 @@
+{
+  "id": "0071",
+  "name": "Bakhtiari saddle cover",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/681539",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP700911.jpg",
+    "museum_number": "681539"
+  },
+  "attribution": {
+    "origin": "From Bakhtiari tribe Western Iran",
+    "date": "last quarter 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, ground weft, and pile); symmetrically knotted pile",
+  "dimensions": "H. 29 in. (73.7 cm)\r\nW. 44 in. (111.8 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "580ab3ebd7b03fd0d6980e8719322b991b26a42002190e7fc5d4a5fb48e92892"
+    },
+    "original_dhash": "cc8e2b3335555571"
+  }
+}

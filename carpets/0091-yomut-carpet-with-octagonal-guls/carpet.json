@@ -1,0 +1,32 @@
+{
+  "id": "0091",
+  "name": "Yomut carpet with octagonal guls",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447505",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/TP292.jpg",
+    "museum_number": "447505"
+  },
+  "attribution": {
+    "origin": "Attributed to Central Asia Western Turkmenistan",
+    "date": "probably early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); asymmetrical knotted pile",
+  "dimensions": "H. 97 in. (246.4 cm)\r\nW. 57 in. (144.8 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "ca1a56210e22665032ba549e4148f3a4667505653ed7efca56034eb1382a7704"
+    },
+    "original_dhash": "231717171707170f"
+  }
+}

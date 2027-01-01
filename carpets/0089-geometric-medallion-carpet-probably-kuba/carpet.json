@@ -1,0 +1,32 @@
+{
+  "id": "0089",
+  "name": "Geometric medallion carpet, probably Kuba",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/448422",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP220794.jpg",
+    "museum_number": "448422"
+  },
+  "attribution": {
+    "origin": "Attributed to probably Kuba present-day Azerbaijan",
+    "date": "18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "Rug: L. 125 1/8 in. (317.8 cm)\r\n         W. 66 1/4 in. (168.3 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "ce87b3161c5c0f6f4f3e4bf49f1e3ba2c3f972a31586d6e623b070437d69c21c"
+    },
+    "original_dhash": "6323333333133333"
+  }
+}

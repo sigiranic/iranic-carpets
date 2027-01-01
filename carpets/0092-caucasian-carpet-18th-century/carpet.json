@@ -1,0 +1,32 @@
+{
+  "id": "0092",
+  "name": "Caucasian carpet, 18th century",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447578",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP218742.jpg",
+    "museum_number": "447578"
+  },
+  "attribution": {
+    "origin": "Attributed to Caucasus",
+    "date": "18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool; symmetrically knotted pile",
+  "dimensions": "H. 156  in. (396.2 cm)\r\nW. 34 in. (86.4 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "7702d711aa7aa7b5361ac10207b247dffaff5423c2652c64c79d994f59600812"
+    },
+    "original_dhash": "171705170717171d"
+  }
+}

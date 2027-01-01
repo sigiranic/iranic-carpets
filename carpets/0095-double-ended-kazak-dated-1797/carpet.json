@@ -1,0 +1,32 @@
+{
+  "id": "0095",
+  "name": "Double-ended Kazak dated 1797",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/452315",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/wb-1971.263.8.JPG",
+    "museum_number": "452315"
+  },
+  "attribution": {
+    "origin": "Attributed to Caucasus",
+    "date": "dated 1212 AH/1797 CE",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft, and pile); symmetrically woven pile",
+  "dimensions": "H. 87 15/16 in. (223.4 cm)\r\nW. 73 in. (185.4 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "82b5b5b38f0dd99ede6200e1e65d0e78b8180508cead72cf4d9e0288692da2e0"
+    },
+    "original_dhash": "0121614149612101"
+  }
+}

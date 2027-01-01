@@ -1,0 +1,32 @@
+{
+  "id": "0079",
+  "name": "Turkmen carpet, early 19th century",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/451669",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/TP333.jpg",
+    "museum_number": "451669"
+  },
+  "attribution": {
+    "origin": "Attributed to Central Asia Turkmenistan or Iran",
+    "date": "first half 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "H. 110 in. (279.4 cm)\r\nW. 65 in. (165.1 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "483000073b62ad5650fd46791add55a2a73bb9db3ac7465ace03e63622e41d57"
+    },
+    "original_dhash": "0d55656969697dcc"
+  }
+}

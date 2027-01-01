@@ -1,0 +1,32 @@
+{
+  "id": "0087",
+  "name": "Yomut main carpet, late 18th century",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/452596",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP282000.jpg",
+    "museum_number": "452596"
+  },
+  "attribution": {
+    "origin": "Attributed to Central Asia Western Turkmenistan",
+    "date": "probably late 18th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool pile on wool and cotton foundation",
+  "dimensions": "H. 108 1/2 in. (275.6 cm)\r\nW. 69 in. (175.2 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "9f79b75af66763a5743bd88896f40a2d8d2236c691f452d642333c65acb4b160"
+    },
+    "original_dhash": "2b2b332b33230b1f"
+  }
+}

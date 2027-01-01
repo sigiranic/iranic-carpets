@@ -1,0 +1,32 @@
+{
+  "id": "0088",
+  "name": "Caucasian carpet, early 19th century",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/448419",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP343441.jpg",
+    "museum_number": "448419"
+  },
+  "attribution": {
+    "origin": "Attributed to Caucasus",
+    "date": "probably early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "dimensions": "Rug: L. 122 1/2 in. (311.2 cm)\r\n         W. 65 in. (165.1 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "afbaae159c99ef9ad01861748bb6189c02ffbec7d0494b2b273276c4ca1e12c8"
+    },
+    "original_dhash": "631d134b171f3349"
+  }
+}

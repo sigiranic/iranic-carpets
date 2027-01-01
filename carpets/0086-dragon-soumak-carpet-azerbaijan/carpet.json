@@ -1,0 +1,32 @@
+{
+  "id": "0086",
+  "name": "Dragon soumak carpet, Azerbaijan",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/452312",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP211665.jpg",
+    "museum_number": "452312"
+  },
+  "attribution": {
+    "origin": "Attributed to present-day Azerbaijan",
+    "date": "late 18th–early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool, cotton; plain weave with supplementary-weft embroidery (Soumak)",
+  "dimensions": "L. 90 in. (228.6 cm)\r\nW. 70 3/4 in. (179.7 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "e428424ff8f66775dc9402478c3abf559b6b517705363a923a14fed0b2158223"
+    },
+    "original_dhash": "7167595967675919"
+  }
+}

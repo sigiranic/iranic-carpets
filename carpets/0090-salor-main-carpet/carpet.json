@@ -1,0 +1,32 @@
+{
+  "id": "0090",
+  "name": "Salor main carpet",
+  "status": "collected",
+  "original": {
+    "file": "original/photo.jpg",
+    "source_url": "https://www.metmuseum.org/art/collection/search/452598",
+    "holder": "The Metropolitan Museum of Art",
+    "rights": "CC0",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/original/DP331125.jpg",
+    "museum_number": "452598"
+  },
+  "attribution": {
+    "origin": "Attributed to Central Asia Sothern Turkmenistan",
+    "date": "late 18th–early 19th century",
+    "confidence": "documented",
+    "reasons": [
+      "The museum's own attribution"
+    ],
+    "compare_with": []
+  },
+  "palette": [],
+  "map": null,
+  "medium": "Wool (warp, weft, and pile), silk; asymmetrically knotted pile",
+  "dimensions": "Rug: H. 127 1/4 in. (323.2 cm)\r\n         W. 97 3/4 in. (248.3 cm)",
+  "computed": {
+    "files_sha256": {
+      "original/photo.jpg": "744b6e723e6a71867c46238028e4c83f2d6956e9e98d4a190062e621a9810d74"
+    },
+    "original_dhash": "495d45454d4d5949"
+  }
+}
